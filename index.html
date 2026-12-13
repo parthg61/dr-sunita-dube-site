@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dr. Sunita Dube — Medical &amp; Humanitarian Archive</title>
+  <meta
+    name="description"
+    content="The archival digital portal celebrating Dr. Sunita Dube: MD Radiologist, Founder & Chairperson of MedscapeIndia, Aryan Medical & Educational Trust, and Aryan Hospital."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:wght@300;400;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="path-frontpage">
+  <!-- Top Institutional Strip (41px, #ffffff) -->
+  <div id="trust-banner" role="region" aria-label="Institutional Trust Banner">
+    <div class="trust-banner-inner container">
+      <div class="trust-brand">
+        <!-- Emerald Institutional Emblem SVG -->
+        <svg class="trust-emblem" viewBox="0 0 36 36" width="24" height="24" aria-hidden="true">
+          <circle cx="18" cy="18" r="16" fill="none" stroke="#164E46" stroke-width="1.5" />
+          <circle cx="18" cy="18" r="12.5" fill="none" stroke="#9A5413" stroke-width="0.75" stroke-dasharray="2 1.5" />
+          <path d="M18 8v20M15 11.5c0-1.5 6-1.5 6 0s-6 3-6 4.5 6 1.5 6 3-6 3-6 4.5" fill="none" stroke="#164E46" stroke-width="1.5" stroke-linecap="round" />
+          <path d="M11 13c2.5-1 5 0 7 2 2-2 4.5-3 7-2" fill="none" stroke="#164E46" stroke-width="1.3" stroke-linecap="round" />
+        </svg>
+        <span class="trust-wordmark">ARYAN MEDICAL &amp; EDUCATIONAL TRUST</span>
+      </div>
+      <a href="#medscape-banner" class="trust-pill-link" data-open-dossier="medscape-awards">
+        Explore MedscapeIndia
+      </a>
+    </div>
+  </div>
+
+  <!-- Fixed Site Header (transparent -> dark rgba(0,0,0,0.85) .shrink on scroll) -->
+  <header id="header" class="site-header" role="banner">
+    <div class="header-inner container">
+      <div class="header-top-row">
+        <a href="#hero" class="site-wordmark" aria-label="Dr. Sunita Dube Archive Home">
+          <span class="wordmark-primary">DR. SUNITA DUBE</span>
+          <span class="wordmark-secondary">MEDICAL &amp; HUMANITARIAN ARCHIVE</span>
+        </a>
+
+        <div class="header-utilities">
+          <form id="archive-search-form" class="archive-search-form" role="search">
+            <label for="archive-search-input" class="sr-only">Search the archive</label>
+            <input
+              id="archive-search-input"
+              type="search"
+              placeholder="SEARCH ARCHIVE"
+              autocomplete="off"
+            />
+            <button type="submit" aria-label="Submit search">
+              <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true">
+                <circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2" />
+                <line x1="15.5" y1="15.5" x2="21" y2="21" stroke="currentColor" stroke-width="2" stroke-linecap="square" />
+              </svg>
+            </button>
+          </form>
+
+          <button
+            id="mobile-menu-toggle"
+            class="mobile-menu-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="main-menu"
+            aria-label="Toggle navigation menu"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+
+      <nav id="main-menu" class="navbar" aria-label="Primary Navigation">
+        <form id="mobile-search-form" class="mobile-search-form" role="search">
+          <label for="mobile-search-input" class="sr-only">Search the archive</label>
+          <input
+            id="mobile-search-input"
+            type="search"
+            placeholder="SEARCH ARCHIVE"
+            autocomplete="off"
+          />
+          <button type="submit" aria-label="Submit mobile search">
+            <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true">
+              <circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2" />
+              <line x1="15.5" y1="15.5" x2="21" y2="21" stroke="currentColor" stroke-width="2" stroke-linecap="square" />
+            </svg>
+          </button>
+        </form>
+        <ul>
+          <li><a href="#collections" data-open-dossier="biography">BIOGRAPHY</a></li>
+          <li><a href="#timeline-section">TIMELINE</a></li>
+          <li><a href="#collections" data-open-dossier="save-girl-child">INITIATIVES</a></li>
+          <li><a href="#collections" data-open-dossier="medscape-awards">AWARDS</a></li>
+          <li><a href="#medscape-banner">MEDSCAPEINDIA</a></li>
+          <li><a href="#gallery">GALLERY</a></li>
+          <li><a href="#footer-contact" data-open-contact="true">CONTACT</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Band 1: Full-Viewport Editorial Hero -->
+    <section id="hero" class="hero-section" aria-label="Featured Portrait and Mission Statement">
+      <div class="hero-media">
+        <img
+          id="hero-img"
+          src="assets/images/hero-portrait.jpg"
+          alt="Archival portrait of Dr. Sunita Dube"
+          class="hero-photo"
+          decoding="async"
+        />
+        <div class="hero-placeholder-overlay" id="hero-placeholder" aria-hidden="true">
+          <div class="placeholder-frame">
+            <span class="placeholder-kicker">RIGHT-WEIGHTED HERO PHOTOGRAPH SLOT</span>
+            <span class="placeholder-file">assets/images/hero-portrait.jpg</span>
+            <span class="placeholder-spec">16:9 Landscape · min 1920×1080 · Subject on right half, dark backdrop on left</span>
+          </div>
+        </div>
+        <div class="hero-scrim" aria-hidden="true"></div>
+      </div>
+
+      <div class="hero-content container">
+        <div class="hero-quote-wrap" id="hero-quote-wrap">
+          <blockquote id="hero-statement">
+            “Helping people live the healthiest lives—building a healthy nation physically, intellectually, and mentally through responsible community awareness and affirming the intrinsic value of every individual.”
+          </blockquote>
+          <div class="hero-signature" aria-label="Dr. Sunita Dube signature">
+            <svg viewBox="0 0 310 72" width="285" height="66" role="img" aria-label="Dr. Sunita Dube">
+              <path
+                d="M18 48 C20 28, 34 15, 44 18 C52 20, 48 45, 29 50 C20 52, 16 44, 24 38 C32 32, 46 35, 52 44 C56 49, 63 38, 68 38 C71 38, 70 46, 75 45 C80 44, 86 24, 94 20 C99 17, 96 34, 103 44 C108 50, 117 34, 123 36 C128 38, 126 46, 134 45 C140 44, 146 36, 152 37 C157 38, 156 46, 164 44 C170 42, 174 23, 176 23 C178 23, 173 46, 182 45 C188 44, 194 35, 200 37 C204 38, 204 45, 212 44 C223 43, 232 18, 241 19 C249 20, 244 45, 256 45 C265 45, 272 34, 279 36 C284 37, 286 45, 298 42"
+                fill="none"
+                stroke="rgba(255,255,255,0.88)"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M158 31 L188 30 M62 56 C115 51, 195 49, 286 52"
+                fill="none"
+                stroke="rgba(255,255,255,0.55)"
+                stroke-width="1.2"
+                stroke-linecap="round"
+              />
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <a href="#anchor-section" id="down-arrow" class="down-arrow" aria-label="Scroll to Career Timeline">
+        <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true">
+          <path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" />
+        </svg>
+      </a>
+
+      <div class="hero-caption" id="hero-caption">
+        Dr. Sunita Dube — MD Radiologist, Founder &amp; Chairperson, MedscapeIndia &amp; Aryan Medical &amp; Educational Trust
+      </div>
+    </section>
+
+    <div id="anchor-section"></div>
+
+    <!-- Band 1B: Rolling Grayscale Missions, Institutions & Initiatives Marquee -->
+    <section id="initiatives-marquee" class="initiatives-marquee" aria-label="Missions, Institutions and Initiatives">
+      <div class="container">
+        <p class="marquee-eyebrow">MISSIONS, INSTITUTIONS &amp; INITIATIVES</p>
+      </div>
+      <div class="marquee-viewport">
+        <div class="marquee-track" id="marquee-track">
+          <!-- Two duplicated .marquee-group lists rendered by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Band 2: Interactive Career Timeline (Authentic TimelineJS Split + Proportional Scrubber) -->
+    <section id="timeline-section" class="timeline-section" aria-label="Career and Milestones Timeline">
+      <div class="timeline-wrapper">
+        <div class="timeline-story-slider" id="timeline-story-slider">
+          <button
+            type="button"
+            class="tl-nav-btn tl-nav-prev"
+            id="tl-prev-btn"
+            aria-label="Previous milestone"
+          >
+            <span class="tl-nav-chevron" aria-hidden="true">‹</span>
+            <span class="tl-nav-meta">
+              <span class="tl-nav-title" id="tl-prev-title"></span>
+              <span class="tl-nav-date" id="tl-prev-date"></span>
+            </span>
+          </button>
+
+          <div class="tl-slide-viewport" id="tl-slide-viewport" aria-live="polite">
+            <div class="tl-media-col">
+              <div class="tl-slide-media" id="tl-slide-media">
+                <!-- Populated by app.js -->
+              </div>
+              <div class="tl-media-meta-bar">
+                <p class="tl-media-caption" id="tl-media-caption"></p>
+                <span class="tl-media-credit" id="tl-media-credit"></span>
+              </div>
+            </div>
+            <div class="tl-slide-text">
+              <div class="tl-date-eyebrow" id="tl-date-eyebrow"></div>
+              <h2 class="tl-headline" id="tl-headline"></h2>
+              <p class="tl-subhead" id="tl-subhead"></p>
+              <p class="tl-body" id="tl-body"></p>
+              <div class="tl-tags" id="tl-tags"></div>
+            </div>
+          </div>
+
+          <button
+            type="button"
+            class="tl-nav-btn tl-nav-next"
+            id="tl-next-btn"
+            aria-label="Next milestone"
+          >
+            <span class="tl-nav-meta">
+              <span class="tl-nav-title" id="tl-next-title"></span>
+              <span class="tl-nav-date" id="tl-next-date"></span>
+            </span>
+            <span class="tl-nav-chevron" aria-hidden="true">›</span>
+          </button>
+        </div>
+
+        <!-- Lower Proportional Chronological Scrubber (180px, TimelineJS-inspired) -->
+        <div class="tl-timenav">
+          <div class="tl-menubar" aria-label="Timeline zoom and reset controls">
+            <button type="button" id="tl-zoom-in" title="Zoom in timeline" aria-label="Zoom in timeline">+</button>
+            <button type="button" id="tl-zoom-out" title="Zoom out timeline" aria-label="Zoom out timeline">−</button>
+            <button type="button" id="tl-reset" title="Reset timeline to 2003" aria-label="Reset timeline">↺</button>
+          </div>
+
+          <div class="tl-track-container" id="tl-track-container">
+            <div class="tl-timenav-slider" id="tl-timenav-slider">
+              <div class="tl-era-bands" id="tl-era-bands"></div>
+              <div class="tl-markers-row" id="tl-markers-row"></div>
+              <div class="tl-timeaxis-bar" id="tl-timeaxis-bar"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Band 3: Featured Collections & Info Portal Grid (2 Rows x 3 Columns, 1140px) -->
+    <section id="collections" class="collections-section container" aria-label="Featured Collections and Dossiers">
+      <div class="portal-grid" id="portal-grid">
+        <!-- 6 .portal-card items rendered by app.js -->
+      </div>
+    </section>
+
+    <!-- Band 4: Full-Bleed Windows Live-Tile Archival Photo Mosaic -->
+    <section id="gallery" class="mosaic-section" aria-label="Archival Photo Mosaic">
+      <div class="container">
+        <h2 class="mosaic-heading">Moments from the Archive</h2>
+        <p class="mosaic-subhint">Live archival tiles — hover any tile to flip and read; click to enlarge.</p>
+      </div>
+
+      <div class="mosaic-grid" id="mosaic-grid">
+        <!-- Populated by app.js -->
+      </div>
+
+      <div class="mosaic-actions">
+        <button type="button" id="mosaic-load-more" class="btn-load-more">
+          Load more
+        </button>
+      </div>
+    </section>
+
+    <!-- Band 4B: Scrollable Live Social Media Gallery (Instagram, Facebook, LinkedIn) -->
+    <section id="social-gallery" class="social-gallery-section" aria-label="Live Social Media Gallery">
+      <div class="container">
+        <div class="social-header-bar">
+          <div class="social-title-group">
+            <span class="social-eyebrow">LATEST UPDATES</span>
+            <h2 class="social-heading">Live Social Gallery</h2>
+            <span class="social-sync-status" id="social-sync-status">
+              <span class="sync-dot" aria-hidden="true"></span>
+              <span class="sync-text">Curated Archive · Ready for Live Feed</span>
+            </span>
+          </div>
+
+          <div class="social-controls">
+            <div class="social-filters" role="group" aria-label="Filter posts by platform">
+              <button type="button" class="social-filter-btn is-active" data-platform="all">ALL</button>
+              <button type="button" class="social-filter-btn" data-platform="instagram">INSTAGRAM</button>
+              <button type="button" class="social-filter-btn" data-platform="facebook">FACEBOOK</button>
+              <button type="button" class="social-filter-btn" data-platform="linkedin">LINKEDIN</button>
+            </div>
+
+            <div class="social-nav-arrows">
+              <button type="button" id="social-prev-btn" class="social-arrow-btn" aria-label="Scroll social gallery left">‹</button>
+              <button type="button" id="social-next-btn" class="social-arrow-btn" aria-label="Scroll social gallery right">›</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="curator-feed-default-feed-layout" class="curator-feed-slot" hidden></div>
+
+        <div
+          id="social-scroll-track"
+          class="social-scroll-track"
+          tabindex="0"
+          aria-label="Scrollable social media posts"
+        >
+          <!-- Populated by app.js (live feed or curated fallback posts) -->
+        </div>
+
+        <div class="social-profile-links" aria-label="Official Social Profiles">
+          <span class="social-profile-label">Follow Dr. Sunita Dube:</span>
+          <a href="https://www.instagram.com/drsunitadube_official/" target="_blank" rel="noopener">
+            Instagram (@drsunitadube_official) ↗
+          </a>
+          <a href="https://www.linkedin.com/in/drsunitadube/" target="_blank" rel="noopener">
+            LinkedIn (/in/drsunitadube) ↗
+          </a>
+          <a href="https://www.facebook.com/Dr.sunita.dube.31" target="_blank" rel="noopener">
+            Facebook (Dr.sunita.dube.31) ↗
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Band 5: Institutional Promo Banner (Deep Medical Emerald #164E46, 80px desktop height) -->
+    <section id="medscape-banner" class="archived-site-banner" aria-label="MedscapeIndia and Aryan Medical Trust Portal">
+      <div class="banner-watermark" aria-hidden="true"></div>
+      <div class="container banner-inner">
+        <div class="banner-copy">
+          <h2>
+            <a href="#collections" data-open-dossier="medscape-awards">
+              Explore MedscapeIndia &amp; the Aryan Medical Trust
+            </a>
+          </h2>
+        </div>
+
+        <a
+          href="#collections"
+          class="banner-preview-card"
+          data-open-dossier="medscape-awards"
+          aria-label="Preview MedscapeIndia Archive Dossier"
+        >
+          <div class="preview-card-inner">
+            <img
+              src="assets/images/banner-medscape-preview.jpg"
+              alt="MedscapeIndia National Awards and Trust preview"
+              class="preview-photo"
+              decoding="async"
+            />
+            <div class="preview-fallback">
+              <span class="preview-kicker">MEDSCAPEINDIA.IN · AMET</span>
+              <span class="preview-title">21 Medical Specialties<br />National Awards Archive</span>
+              <span class="preview-file">assets/images/banner-medscape-preview.jpg</span>
+            </div>
+          </div>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- 3-Zone Institutional Footer (#F1EFEA) -->
+  <footer id="footer-contact" class="footer-site" role="contentinfo">
+    <div class="container footer-inner">
+      <div class="footer-seal-col">
+        <a href="#hero" class="footer-seal-link" aria-label="Aryan Medical and Educational Trust Seal">
+          <svg viewBox="0 0 100 100" width="84" height="84" aria-hidden="true">
+            <circle cx="50" cy="50" r="46" fill="none" stroke="#164E46" stroke-opacity="0.55" stroke-width="2" />
+            <circle cx="50" cy="50" r="39" fill="none" stroke="#9A5413" stroke-opacity="0.45" stroke-width="1" />
+            <circle cx="50" cy="50" r="24" fill="none" stroke="#164E46" stroke-opacity="0.4" stroke-width="1" />
+            <path d="M50 30v40M44 37c0-3 12-3 12 0s-12 6-12 9 12 3 12 6-12 6-12 9" fill="none" stroke="#164E46" stroke-opacity="0.7" stroke-width="2" stroke-linecap="round" />
+            <path d="M36 40c5-2 10 0 14 4 4-4 9-6 14-4" fill="none" stroke="#164E46" stroke-opacity="0.7" stroke-width="1.8" stroke-linecap="round" />
+            <text x="50" y="19" text-anchor="middle" font-family="Merriweather, serif" font-size="7" fill="#66665C" letter-spacing="1.2">ARYAN TRUST</text>
+            <text x="50" y="85" text-anchor="middle" font-family="Source Sans Pro, sans-serif" font-size="6.5" fill="#66665C" letter-spacing="1">MUMBAI · EST. 2003</text>
+          </svg>
+        </a>
+      </div>
+
+      <div class="footer-center-col">
+        <ul class="menu--footer">
+          <li><a href="#collections" data-open-dossier="biography">BIOGRAPHY</a></li>
+          <li><a href="#timeline-section">TIMELINE</a></li>
+          <li><a href="#collections" data-open-dossier="save-girl-child">INITIATIVES</a></li>
+          <li><a href="#collections" data-open-dossier="medscape-awards">MEDSCAPEINDIA</a></li>
+          <li><a href="#collections" data-open-dossier="aryan-hospital">ARYAN HOSPITAL</a></li>
+          <li><a href="IMAGE_CHECKLIST.md" target="_blank" rel="noopener">IMAGE GUIDE</a></li>
+          <li><a href="#footer-contact" data-open-contact="true">CONTACT</a></li>
+        </ul>
+
+        <p class="copyright-block">
+          The Dr. Sunita Dube Medical &amp; Humanitarian Archive chronicles the clinical leadership,
+          national health awards, and community initiatives led through Aryan Hospital &amp; Medical Centre
+          (Kurla, Mumbai), the Aryan Medical &amp; Educational Trust (AMET), Dolphiin Healthcare LLP, and
+          MedscapeIndia. · 1102, Sri Krishna Complex, New Link Road, Andheri (West), Mumbai 400053 · +91 - (022) 26740000
+        </p>
+      </div>
+
+      <div class="footer-social-col">
+        <p class="connect-heading">CONNECT WITH US</p>
+        <div class="social-icons">
+          <a href="https://www.instagram.com/drsunitadube_official/" target="_blank" rel="noopener" title="Instagram (@drsunitadube_official)" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="4" fill="none" stroke="currentColor" stroke-width="1.8" />
+              <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8" />
+              <circle cx="17.5" cy="6.5" r="1" fill="currentColor" />
+            </svg>
+          </a>
+          <a href="https://www.linkedin.com/in/drsunitadube/" target="_blank" rel="noopener" title="LinkedIn (/in/drsunitadube)" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8" />
+              <path d="M8 10.5v6M8 7.8v.2M12 16.5v-6m0 1.4c.7-.9 1.6-1.4 2.7-1.4 1.8 0 2.3 1.2 2.3 2.9v3.1" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+            </svg>
+          </a>
+          <a href="https://www.facebook.com/Dr.sunita.dube.31" target="_blank" rel="noopener" title="Facebook (Dr.sunita.dube.31)" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8" />
+              <path d="M14.5 9.5h-1.7c-.7 0-1 .4-1 1.1v1.4h2.6l-.4 2.5h-2.2V21h-2.6v-6.5H7.5V12h1.7v-1.6c0-2 1.2-3.4 3.4-3.4h1.9v2.5z" fill="currentColor" />
+            </svg>
+          </a>
+          <a href="https://www.youtube.com/watch?v=zZol-pvXxiQ" target="_blank" rel="noopener" title="MedScapeIndia Doctor's Anthem (YouTube)" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" width="23" height="23" aria-hidden="true">
+              <rect x="2.5" y="5" width="19" height="14" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.8" />
+              <polygon points="10,9 16,12 10,15" fill="currentColor" />
+            </svg>
+          </a>
+          <a href="http://drsunitadube.com/" target="_blank" rel="noopener" title="Official Website (drsunitadube.com)" aria-label="Official Website">
+            <svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true">
+              <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8" />
+              <ellipse cx="12" cy="12" rx="4" ry="9" fill="none" stroke="currentColor" stroke-width="1.5" />
+              <line x1="3" y1="12" x2="21" y2="12" stroke="currentColor" stroke-width="1.5" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Dossier Modal (Portal Cards, Biography, Contact) -->
+  <div id="dossier-modal" class="archive-modal" role="dialog" aria-modal="true" aria-labelledby="dossier-title" hidden>
+    <div class="modal-backdrop" data-close-modal="dossier-modal"></div>
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" data-close-modal="dossier-modal" aria-label="Close dossier">×</button>
+      <div class="modal-hero-media" id="dossier-media"></div>
+      <div class="modal-body">
+        <div class="modal-eyebrow" id="dossier-eyebrow"></div>
+        <h2 class="modal-title" id="dossier-title"></h2>
+        <p class="modal-lead" id="dossier-lead"></p>
+        <div class="modal-facts" id="dossier-facts"></div>
+        <div class="modal-sections" id="dossier-sections"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Search Results Modal -->
+  <div id="search-modal" class="archive-modal" role="dialog" aria-modal="true" aria-labelledby="search-modal-title" hidden>
+    <div class="modal-backdrop" data-close-modal="search-modal"></div>
+    <div class="modal-dialog modal-dialog-search">
+      <button type="button" class="modal-close" data-close-modal="search-modal" aria-label="Close search results">×</button>
+      <div class="modal-body">
+        <div class="modal-eyebrow">ARCHIVE SEARCH RESULTS</div>
+        <h2 class="modal-title" id="search-modal-title"></h2>
+        <div class="search-results-list" id="search-results-list"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Gallery Lightbox Modal -->
+  <div id="lightbox-modal" class="archive-modal" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+    <div class="modal-backdrop" data-close-modal="lightbox-modal"></div>
+    <div class="modal-dialog modal-dialog-lightbox">
+      <button type="button" class="modal-close" data-close-modal="lightbox-modal" aria-label="Close image preview">×</button>
+      <div class="lightbox-media" id="lightbox-media"></div>
+      <div class="lightbox-caption">
+        <span class="modal-eyebrow" id="lightbox-meta"></span>
+        <h3 id="lightbox-title"></h3>
+        <p class="lightbox-filename" id="lightbox-filename"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
