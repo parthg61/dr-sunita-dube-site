@@ -467,7 +467,7 @@
     const stops = [0];
     let total = 0;
     for (let y = SCALE_MIN_Y; y < SCALE_MAX_Y; y += 1) {
-      const weight = 0.6 + 0.95 * counts[y];
+      const weight = 1.0 + 1.15 * counts[y];
       total += weight;
       stops.push(total);
     }
@@ -476,7 +476,7 @@
 
   function getCanvasWidth() {
     const viewportW = tlTrackContainer ? tlTrackContainer.clientWidth : 1680;
-    const baseWidth = Math.max(viewportW, 4600);
+    const baseWidth = Math.max(viewportW, 7600);
     return Math.round(baseWidth * zoomLevel);
   }
 
@@ -517,15 +517,20 @@
     tlMarkersRow.innerHTML = '';
     const rowTops = [2, 34, 66, 98];
     const rowLastRight = rowTops.map(() => -Infinity);
+    let lastDotX = -Infinity;
     const pressGlyphSvg =
       '<svg viewBox="0 0 16 16" width="11" height="11" aria-hidden="true"><rect x="2" y="2.5" width="12" height="11" rx="1.2" fill="none" stroke="currentColor" stroke-width="1.3"/><line x1="4.5" y1="6" x2="11.5" y2="6" stroke="currentColor" stroke-width="1.3"/><line x1="4.5" y1="8.8" x2="11.5" y2="8.8" stroke="currentColor" stroke-width="1.3"/><line x1="4.5" y1="11.4" x2="8.5" y2="11.4" stroke="currentColor" stroke-width="1.3"/></svg>';
 
     unifiedTimelineItems.forEach((item, idx) => {
       const isPress = Boolean(item.isPressArticle);
       const flagWidth = isPress ? 146 : 154;
-      const flagGap = 8;
+      const flagGap = 12;
       const eraColor = (ERA_MAP[item.era] && ERA_MAP[item.era].color) || '#164E46';
-      const x = yearToX(item.startYear, canvasWidth);
+      let x = yearToX(item.startYear, canvasWidth);
+      if (x < lastDotX + 14) {
+        x = lastDotX + 14;
+      }
+      lastDotX = x;
 
       // Greedy row selection so adjacent flags never collide
       let chosenRow = rowLastRight.findIndex((endX) => x >= endX);
@@ -614,14 +619,18 @@
       const tickX = yearToX(yr, canvasWidth);
       const tick = document.createElement('div');
       const isMajor = majorYears.has(yr);
-      tick.className = 'tl-axis-tick' + (isMajor ? ' is-major' : '');
+      const showLabel = tickX >= lastLabelRight;
+      tick.className =
+        'tl-axis-tick' +
+        (isMajor ? ' is-major' : '') +
+        (!showLabel ? ' is-minor-notch' : '');
       tick.style.left = `${tickX}px`;
-      if (tickX >= lastLabelRight) {
+      if (showLabel) {
         const label = document.createElement('span');
         label.className = 'tl-axis-label';
         label.textContent = String(yr);
         tick.appendChild(label);
-        lastLabelRight = tickX + 42;
+        lastLabelRight = tickX + 70;
       }
       tlTimeaxisBar.appendChild(tick);
     }
@@ -1718,6 +1727,7 @@
       window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
     const groups = [
+      { selector: '.impact-stat-card', step: 55, mod: 6 },
       { selector: '.timeline-header', step: 0 },
       { selector: '.timeline-viewport', step: 0 },
       { selector: '.collections-header', step: 0 },
@@ -1765,6 +1775,48 @@
     targets.forEach((el) => revealObserver.observe(el));
   }
 
+  function initImpactCounters() {
+    const nums = Array.from(document.querySelectorAll('.impact-num[data-count-target]'));
+    if (!nums.length) return;
+
+    const prefersReduced =
+      window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (prefersReduced || !('IntersectionObserver' in window)) return;
+
+    const animateNum = (el) => {
+      if (el.dataset.counted === '1') return;
+      el.dataset.counted = '1';
+      const target = Number(el.dataset.countTarget || 0);
+      const suffix = el.dataset.countSuffix || '';
+      const duration = 1150;
+      const start = performance.now();
+
+      const step = (now) => {
+        const elapsed = Math.min(1, (now - start) / duration);
+        const eased = elapsed === 1 ? 1 : 1 - Math.pow(2, -10 * elapsed);
+        const val = Math.round(eased * target);
+        el.textContent = val.toLocaleString('en-US') + suffix;
+        if (elapsed < 1) {
+          requestAnimationFrame(step);
+        }
+      };
+      requestAnimationFrame(step);
+    };
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          animateNum(entry.target);
+          observer.unobserve(entry.target);
+        });
+      },
+      { threshold: 0.25 }
+    );
+
+    nums.forEach((el) => observer.observe(el));
+  }
+
   /* --------------------------------------------------------------------------
      Initialize
      -------------------------------------------------------------------------- */
@@ -1781,4 +1833,5 @@
   initSocialGallery();
   initPressArchive();
   initScrollReveals();
+  initImpactCounters();
 })();
