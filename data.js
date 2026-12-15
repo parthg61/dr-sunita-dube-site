@@ -948,5 +948,638 @@ window.ARCHIVE_DATA = {
       url: 'https://www.linkedin.com/in/drsunitadube/',
       ctaLabel: 'View on LinkedIn ↗'
     }
+  ],
+
+  pressArchive: [
+    {
+      id: 'pr-01',
+      year: '2026',
+      date: '3 Jan 2026',
+      publication: 'A Journalist Reveals',
+      title: 'Bringing Medical Practitioners Together for Human Good — Dr. Sunita Dube',
+      topic: 'profiles',
+      url: 'https://ajournalistreveals.com/bringing-medical-practitioners-together-for-human-good-dr-sunita-dube/'
+    },
+    {
+      id: 'pr-02',
+      year: '2025',
+      date: '12 Feb 2025',
+      publication: 'Business Standard',
+      title: 'India’s Medical Tourism Poised for Expansion with Relaxed Visa Rules',
+      topic: 'policy',
+      url: 'https://www.business-standard.com/industry/news/india-s-medical-tourism-poised-for-expansion-with-relaxed-visa-rules-125020200488_1.html'
+    },
+    {
+      id: 'pr-03',
+      year: '2025',
+      date: '1 Feb 2025',
+      publication: 'The Week',
+      title: 'Union Budget 2025: Key Takeaways for the Health Sector — Experts’ Views',
+      topic: 'policy',
+      url: 'https://www.theweek.in/news/health/2025/02/01/union-budget-2025-key-takeaways-for-health-sector-experts-views.amp.html'
+    },
+    {
+      id: 'pr-04',
+      year: '2025',
+      date: 'Feb 2025',
+      publication: 'Mid-Day',
+      title: 'Budget 2025: Experts Welcome Customs Duty Exemption on Life-Saving Drugs & Daycare Cancer Centres',
+      topic: 'policy',
+      url: 'https://www.mid-day.com/news/india-news/article/budget-2025-experts-welcome-exemption-of-basic-customs-duty-on-life-saving-drugs-plans-for-daycare-cancer-centres-23476263'
+    },
+    {
+      id: 'pr-05',
+      year: '2025',
+      date: '31 Jan 2025',
+      publication: 'Mid-Day',
+      title: 'Budget 2025: Experts Urge Government to Focus on Tech-Driven Healthcare & Insurance Expansion',
+      topic: 'policy',
+      url: 'https://www.mid-day.com/mumbai/mumbai-news/article/budget-2025-experts-urge-govt-to-focus-on-tech-driven-healthcare-sector-insurance-expansion-23475740'
+    },
+    {
+      id: 'pr-06',
+      year: '2024',
+      date: '8 Mar 2024',
+      publication: 'BollywoodKiBaten',
+      title: 'Dr. Sunita Dube: A Beacon of Leadership for Women in Indian Healthcare',
+      topic: 'profiles',
+      url: 'https://www.bollywoodkibaten.in/tech/dr-sunita-dube-a-beacon-of-leadership-for-women-in-indian-healthcare/47683/'
+    },
+    {
+      id: 'pr-07',
+      year: '2024',
+      date: '3 Feb 2024',
+      publication: 'News9 Live',
+      title: 'Health for All: Bridging the Gap Between Rural and Urban Areas to Ensure Quality Care',
+      topic: 'policy',
+      url: 'https://www.news9live.com/health/health-conditions/health-for-all-bridging-the-gap-between-rural-and-urban-areas-to-ensure-quality-2427480'
+    },
+    {
+      id: 'pr-08',
+      year: '2024',
+      date: '2024',
+      publication: 'Healthcare Radius',
+      title: '30 Lakh Doctors Demand Safety for Healthcare Workers (#RedFlag & Central Law)',
+      topic: 'safety',
+      url: 'https://www.healthcareradius.in/awareness-and-promotion/30-lakh-doctors-demand-safety-for-healthcare-workers'
+    },
+    {
+      id: 'pr-09',
+      year: '2024',
+      date: '2024',
+      publication: 'Dilli Patrika',
+      title: 'MedscapeIndia Pushes Forward Healthcare Protection Bill Discussion',
+      topic: 'safety',
+      url: 'https://www.dillipatrika.com/medscapeindia-govt-move-discussion-on-healthcare-protection-bill-govt-reiterates-medscapeindias-doctors-bill/'
+    },
+    {
+      id: 'pr-10',
+      year: '2024',
+      date: '2024',
+      publication: 'Asar News',
+      title: 'MedscapeIndia Driving India’s National Movement for Healthcare Safety Under Dr. Sunita Dube',
+      topic: 'safety',
+      url: 'https://asarnews.com/medscapeindia-driving-indias-national-movement-for-healthcare-safety-under-the-visionary-leadership-of-dr-sunita-dube/'
+    },
+    {
+      id: 'pr-11',
+      year: '2023',
+      date: '5 Jul 2023',
+      publication: 'The Indian Practitioner',
+      title: '“I Want to Empower Women Radiologists and Raise Awareness About Preventive Radiology” — Dr. Sunita Dube',
+      topic: 'womens-health',
+      url: 'https://theindianpractitioner.com/i-want-to-empower-women-radiologists-and-raise-awareness-about-preventive-radiology-dr-sunita-dube/'
+    },
+    {
+      id: 'pr-12',
+      year: '2023',
+      date: '5 Jul 2023',
+      publication: 'The Week (PTI Wire)',
+      title: 'Health Experts & Political Leaders Pitch for Increased Fitness Awareness at 6th Fit India Conclave',
+      topic: 'fit-india',
+      url: 'https://www.theweek.in/wire-updates/national/2023/07/05/des58-health-experts-fitness.html'
+    },
+    {
+      id: 'pr-13',
+      year: '2023',
+      date: '5 Jul 2023',
+      publication: 'The Print (PTI Wire)',
+      title: 'Experts, Political Leaders Pitch for Increased Awareness on Health and Fitness at Vigyan Bhavan',
+      topic: 'fit-india',
+      url: 'https://theprint.in/india/experts-political-leaders-pitch-for-increased-awareness-on-health-and-fitness/1656459/'
+    },
+    {
+      id: 'pr-14',
+      year: '2023',
+      date: '9 Apr 2023',
+      publication: 'The Indian Express',
+      title: 'World Health Day 2023: Everyday Mistakes, Health Risks & Healthy Habits',
+      topic: 'fit-india',
+      url: 'https://indianexpress.com/article/lifestyle/health/world-health-day-2023-everyday-mistakes-health-risks-healthy-habits-8543983/'
+    },
+    {
+      id: 'pr-15',
+      year: '2023',
+      date: '9 Apr 2023',
+      publication: 'Hindustan Times',
+      title: '6 Health Problems That Women Should Watch Out For in 2023 and Tips to Prevent Them',
+      topic: 'womens-health',
+      url: 'https://www.hindustantimes.com/lifestyle/health/6-health-problems-that-women-should-watch-out-for-in-2023-tips-to-prevent-them-101681026912350.html'
+    },
+    {
+      id: 'pr-16',
+      year: '2023',
+      date: '6 Apr 2023',
+      publication: 'TheHealthSite',
+      title: 'Role of Radiology in the Diagnosis and Treatment of Infertility',
+      topic: 'womens-health',
+      url: 'https://www.thehealthsite.com/pregnancy/infertility/role-of-radiology-in-diagnosis-and-treatment-of-infertility-967962'
+    },
+    {
+      id: 'pr-17',
+      year: '2023',
+      date: '8 Mar 2023',
+      publication: 'Express Healthcare',
+      title: 'Diagnostics for Women’s Health Coming of Age',
+      topic: 'womens-health',
+      url: 'https://www.expresshealthcare.in/news/diagnostics-for-womens-health-coming-of-age/438383/'
+    },
+    {
+      id: 'pr-18',
+      year: '2023',
+      date: '7 Feb 2023',
+      publication: 'Times of India (VOICES)',
+      title: 'AI in Radiology — Author Column by Dr. Sunita Dube',
+      topic: 'womens-health',
+      url: 'https://timesofindia.indiatimes.com/blogs/voices/ai-in-radiology/'
+    },
+    {
+      id: 'pr-19',
+      year: '2023',
+      date: '2 Feb 2023',
+      publication: 'TheHealthSite',
+      title: 'Health Budget 2023: Analysis of Provisions for Women’s Healthcare',
+      topic: 'policy',
+      url: 'https://www.thehealthsite.com/news/health-budget-2023-theres-nothing-much-for-womens-healthcare-950079/'
+    },
+    {
+      id: 'pr-20',
+      year: '2023',
+      date: '29 Jan 2023',
+      publication: 'Hindustan Times',
+      title: 'Cervical Cancer: Causes, Risk Factors, Symptoms, Diagnosis & Prevention Tips',
+      topic: 'womens-health',
+      url: 'https://www.hindustantimes.com/lifestyle/health/cervical-cancer-causes-risk-factors-symptoms-diagnosis-prevention-tips-101675005161299.html'
+    },
+    {
+      id: 'pr-21',
+      year: '2023',
+      date: '26 Jan 2023',
+      publication: 'Modern MediHealth',
+      title: 'Pre-Budget Healthcare Expectations 2023',
+      topic: 'policy',
+      url: 'https://modernmedihealth.com/pre-budget-expectations-2023/'
+    },
+    {
+      id: 'pr-22',
+      year: '2023',
+      date: 'Jan 2023',
+      publication: 'ET Healthworld',
+      title: 'Union Budget 2023–24: Will Communicable Diseases Be One of the Focal Points?',
+      topic: 'policy',
+      url: 'https://health.economictimes.indiatimes.com/news/industry/union-budget-2023-24-will-communicable-diseases-be-one-of-the-focal-points/97316327'
+    },
+    {
+      id: 'pr-23',
+      year: '2023',
+      date: '18 Jan 2023',
+      publication: 'ABP Live Marathi',
+      title: 'What Is Sonomammography, Who Requires It, and What Are Its Benefits?',
+      topic: 'womens-health',
+      url: 'https://marathi.abplive.com/lifestyle/health/health-news-what-is-sonomammography-who-requires-it-how-it-is-done-what-are-the-benefits-of-sonomammography-1142543'
+    },
+    {
+      id: 'pr-24',
+      year: '2023',
+      date: '17 Jan 2023',
+      publication: 'Maharashtra Times',
+      title: 'Sonomammography Test for Breast Cancer Screening — Expert Advice',
+      topic: 'womens-health',
+      url: 'https://maharashtratimes.com/lifestyle-news/health-news/sonomammography-test-for-breast-cancer-experts-advice/articleshow/97048625.cms?story=5'
+    },
+    {
+      id: 'pr-25',
+      year: '2023',
+      date: 'Jan 2023',
+      publication: 'Health Shots',
+      title: 'New Year Wellness: 5 Reasons Why Health Resolutions Fail',
+      topic: 'fit-india',
+      url: 'https://www.healthshots.com/mind/mental-health/new-year-2023-5-reasons-why-resolutions-fail/'
+    },
+    {
+      id: 'pr-26',
+      year: '2023',
+      date: '2023',
+      publication: 'Medium Profile',
+      title: 'Top 10 Famous Indian Doctors Who Revolutionized Healthcare',
+      topic: 'profiles',
+      url: 'https://medium.com/@thetrendztracker/2023-the-top-10-most-well-known-famous-indian-doctors-who-revolutionized-healthcare-bb2aefe99be5'
+    },
+    {
+      id: 'pr-27',
+      year: '2022',
+      date: '23 Dec 2022',
+      publication: 'Hindustan Times',
+      title: 'Expert on How to Manage Breast Cancer & Prevention Tips to Keep It Away',
+      topic: 'womens-health',
+      url: 'https://www.hindustantimes.com/lifestyle/health/expert-on-how-to-manage-breast-cancer-prevention-tips-to-keep-it-away-101671762969048.html'
+    },
+    {
+      id: 'pr-28',
+      year: '2022',
+      date: '22 Dec 2022',
+      publication: 'Femina',
+      title: 'Pregnancy Guide: Get a Healthy Start with Pre-Neonatal Screenings',
+      topic: 'womens-health',
+      url: 'https://www.femina.in/wellness/health/pregnancy-guide-get-a-healthy-start-with-these-pre-neonatal-screenings-250771.html'
+    },
+    {
+      id: 'pr-29',
+      year: '2022',
+      date: '21 Dec 2022',
+      publication: 'Express Healthcare',
+      title: 'Budget 2023: What Does the Healthcare Industry Want? — Dr. Sunita Dube',
+      topic: 'policy',
+      url: 'https://www.expresshealthcare.in/budget-2023/budget-2023-what-does-the-industry-want/437382/'
+    },
+    {
+      id: 'pr-30',
+      year: '2022',
+      date: '7 Apr 2022',
+      publication: 'The Times of India',
+      title: 'Aditya Thackeray, Rajesh Tope & Ajit Pawar Launch Fit Maharashtra Balloon Festival on World Health Day',
+      topic: 'fit-india',
+      url: 'https://timesofindia.indiatimes.com/entertainment/events/mumbai/aditya-thackeray-rajesh-tope-ajit-pawar-launch-fit-maharashtra-balloon-festival-on-world-health-day/articleshow/90702412.cms'
+    },
+    {
+      id: 'pr-31',
+      year: '2022',
+      date: '7 Apr 2022',
+      publication: 'Bombay Times',
+      title: 'Fit Maharashtra Balloon Festival Marks World Health Day at Gateway of India',
+      topic: 'fit-india',
+      url: 'https://www.bombaytimes.com/events/aditya-thackeray-rajesh-tope-ajit-pawar-launch-fit-maharashtra-balloon-festival-on-world-health-day/articleshow/90702794.cms'
+    },
+    {
+      id: 'pr-32',
+      year: '2022',
+      date: '7 Apr 2022',
+      publication: 'The Statesman',
+      title: 'Balloon Festival Launched to Commemorate Fit Maharashtra Campaign',
+      topic: 'fit-india',
+      url: 'https://www.thestatesman.com/india/balloon-festival-launched-commemorate-fit-maharashtra-campaign-1503058179.html'
+    },
+    {
+      id: 'pr-33',
+      year: '2022',
+      date: '7 Apr 2022',
+      publication: 'Mumbai Live',
+      title: 'Health Minister Rajesh Tope Promotes Fit Maharashtra on World Health Day',
+      topic: 'fit-india',
+      url: 'https://www.mumbailive.com/en/health/rajesh-tope-to-promote-for-fit-maharashtra-on-world-health-day-72607'
+    },
+    {
+      id: 'pr-34',
+      year: '2022',
+      date: '7 Apr 2022',
+      publication: 'Social News XYZ',
+      title: 'MedscapeIndia & Maharashtra Health Ministries’ Balloon Festival for Fit Maharashtra',
+      topic: 'fit-india',
+      url: 'https://www.socialnews.xyz/2022/04/07/medscapeindia-and-maharashtra-health-ministries-balloon-festival-has-been-a-remarkable-one-for-fit-maharashtra/amp/'
+    },
+    {
+      id: 'pr-35',
+      year: '2022',
+      date: '6 Apr 2022',
+      publication: 'SBJ News',
+      title: 'MedscapeIndia Fit Maharashtra Balloon Festival Coverage on World Health Day',
+      topic: 'fit-india',
+      url: 'https://sbjnews.com/2022/04/06/medescape-india-fit-maharashtra-balloon-festival-on-world-health-day/'
+    },
+    {
+      id: 'pr-36',
+      year: '2022',
+      date: '8 Mar 2022',
+      publication: 'E-Times (TOI)',
+      title: 'International Women’s Day: Doctors Share Inspiring Mantras & Stress Coping Strategies',
+      topic: 'profiles',
+      url: 'https://timesofindia.indiatimes.com/life-style/spotlight/international-womens-day-doctors-share-their-inspiring-mantras-and-how-they-cope-with-stress/articleshow/90062268.cms'
+    },
+    {
+      id: 'pr-37',
+      year: '2022',
+      date: '2022',
+      publication: 'City Women Magazine',
+      title: 'Save the Girl Child Pledge Spearheaded by Dr. Sunita Dube',
+      topic: 'womens-health',
+      url: 'https://citywomenmagazine.com/english/save-the-girl-child-pledge-spearheaded-by-dr-sunita-dube/'
+    },
+    {
+      id: 'pr-38',
+      year: '2022',
+      date: '2022',
+      publication: 'Femina',
+      title: 'Pregnancy Diet & Maternal Health Guidance — Expert Commentary',
+      topic: 'womens-health',
+      url: 'https://m.femina.in/relationships/parenting/pregnancy-diet-chart-165681.amp'
+    },
+    {
+      id: 'pr-39',
+      year: '2021',
+      date: 'Jul 2021',
+      publication: 'Hindustan Times',
+      title: 'Doctors’ Day Declared as Immunity Day Amid Coronavirus Pandemic',
+      topic: 'covid',
+      url: 'https://www.hindustantimes.com/lifestyle/health/doctors-day-declared-as-immunity-day-amid-coronavirus-pandemic-101625122861144.html'
+    },
+    {
+      id: 'pr-40',
+      year: '2021',
+      date: '13 May 2021',
+      publication: 'Indulge Express',
+      title: 'Stories of Hope & Frontline Support Featuring Dr. Sunita Dube’s Relief Work',
+      topic: 'covid',
+      url: 'https://www.indulgexpress.com/msociety/2021/may/13/sunny-leones-husband-musician-daniel-weber-reaches-out-to-his-fans-with-stories-of-hope-33570.html'
+    },
+    {
+      id: 'pr-41',
+      year: '2021',
+      date: '2021',
+      publication: 'Observer Research Foundation (ORF)',
+      title: 'Policy Challenges Amidst Modern Medicine & AYUSH: What Solution?',
+      topic: 'policy',
+      url: 'https://www.orfonline.org/expert-speak/policy-challenges-amidst-modern-medicine-ayush-what-solution/'
+    },
+    {
+      id: 'pr-42',
+      year: '2020',
+      date: '25 Aug 2020',
+      publication: 'Express Healthcare',
+      title: 'Doctors Should Constantly Communicate with Loved Ones to Cope with Stress During COVID-19',
+      topic: 'covid',
+      url: 'https://www.expresshealthcare.in/interviews/doctors-should-constantly-communicate-with-their-loved-ones-to-cope-up-with-stress-during-covid-19-pandemic/421264/'
+    },
+    {
+      id: 'pr-43',
+      year: '2020',
+      date: '20 Aug 2020',
+      publication: '4Ps News',
+      title: 'Renowned MD Radiologist Dr. Sunita Dube Launches Mission Wellness 2030 Plan in India',
+      topic: 'fit-india',
+      url: 'https://www.4psnews.com/guest%20authors/story/renowned--md-radiologist-and-healthcare-entrepreneur-drsunita-dube-launches-mission-wellness-2030-plan-in-india-'
+    },
+    {
+      id: 'pr-44',
+      year: '2020',
+      date: '19 Aug 2020',
+      publication: 'PNI News',
+      title: 'Dr. Sunita Dube Launches Mission Wellness 2030 Plan in India',
+      topic: 'fit-india',
+      url: 'https://www.pninews.com/dr-sunita-dube-launches-mission-wellness-2030-plan-in-india/'
+    },
+    {
+      id: 'pr-45',
+      year: '2020',
+      date: '19 Aug 2020',
+      publication: 'Mumbai News Express',
+      title: 'Mission Wellness 2030 Preventive Healthcare Initiative Unveiled',
+      topic: 'fit-india',
+      url: 'http://mumbainewsexpress.com/renowned-md-radiologist-and-healthcare-entrepreneur-dr-sunita-dube-launches-mission-wellness-2030-plan-in-india/'
+    },
+    {
+      id: 'pr-46',
+      year: '2020',
+      date: '15 Aug 2020',
+      publication: 'ET Government',
+      title: 'Maharashtra Launches First Tech-Backed Tele-ICU for COVID-19 Patients',
+      topic: 'covid',
+      url: 'https://government.economictimes.indiatimes.com/news/healthcare/maharashtra-launches-first-tech-backed-tele-icu-for-covid-19-patients/77559084'
+    },
+    {
+      id: 'pr-47',
+      year: '2020',
+      date: '15 Aug 2020',
+      publication: 'The Times of India',
+      title: 'Health Minister Launches Maharashtra’s First Tele-ICU Facility at Bhiwandi Hospital',
+      topic: 'covid',
+      url: 'https://timesofindia.indiatimes.com/city/mumbai/health-minister-launches-maharashtras-first-tele-icu-facility-at-bhiwandi-hospital/articleshow/77558841.cms'
+    },
+    {
+      id: 'pr-48',
+      year: '2020',
+      date: '14 Aug 2020',
+      publication: 'Deccan Herald',
+      title: 'Maharashtra’s First Tele-ICU Unit Starts Operations During Pandemic',
+      topic: 'covid',
+      url: 'https://www.deccanherald.com/national/west/maharashtras-first-tele-icu-unit-starts-873295.html'
+    },
+    {
+      id: 'pr-49',
+      year: '2020',
+      date: '14 Aug 2020',
+      publication: 'ANI News',
+      title: 'Dr. Sunita Dube Introduces We Doctors Digi Health Card',
+      topic: 'covid',
+      url: 'https://www.aninews.in/news/business/dr-sunita-dube-introduces-we-doctors-digi-health-card20200814141711/'
+    },
+    {
+      id: 'pr-50',
+      year: '2020',
+      date: '14 Aug 2020',
+      publication: 'Business World',
+      title: 'Dr. Sunita Dube Introduces WE DOCTORS DIGI HEALTH CARD',
+      topic: 'covid',
+      url: 'http://businessworld.in/article/Dr-Sunita-Dube-introduces-WE-DOCTORS-DIGI-HEALTH-CARD/14-08-2020-308626'
+    },
+    {
+      id: 'pr-51',
+      year: '2020',
+      date: '14 Aug 2020',
+      publication: 'India Education Diary',
+      title: 'Radiologist Dr. Sunita Dube & 5,000 Doctors Introduce We Doctors Digi Health Card',
+      topic: 'covid',
+      url: 'https://indiaeducationdiary.in/renowned-md-radiologist-dr-sunita-dube-along-with-a-team-of-5000-doctors-will-be-introducing-we-doctors-digi-health-card-in-india/'
+    },
+    {
+      id: 'pr-52',
+      year: '2020',
+      date: '14 Aug 2020',
+      publication: 'Lokmat English',
+      title: 'Dr. Sunita Dube Introduces We Doctors Digi Health Card',
+      topic: 'covid',
+      url: 'https://english.lokmat.com/business/dr-sunita-dube-introduces-we-doctors-digi-health-card/amp/'
+    },
+    {
+      id: 'pr-53',
+      year: '2020',
+      date: '14 Aug 2020',
+      publication: 'PNI News',
+      title: 'Radiologist Dr. Sunita Dube with 5,000 Doctors to Introduce We Doctors Digi Health Card',
+      topic: 'covid',
+      url: 'https://www.pninews.com/radiologist-dr-sunita-dube-with-5000-doctors-to-introduce-we-doctors-digi-health-card-in-india/'
+    },
+    {
+      id: 'pr-54',
+      year: '2020',
+      date: '14 Aug 2020',
+      publication: 'eTurboNews',
+      title: 'Dr. Sunita Dube Introduces We Doctors Digi Health Card for Rapid Medical Coordination',
+      topic: 'covid',
+      url: 'https://www.eturbonews.com/579131/dr-sunita-dube-introduces-we-doctors-digi-health-card/'
+    },
+    {
+      id: 'pr-55',
+      year: '2020',
+      date: '14 Aug 2020',
+      publication: 'Yahoo News India',
+      title: 'Dr. Sunita Dube Introduces We Doctors Digi Health Card',
+      topic: 'covid',
+      url: 'https://in.news.yahoo.com/dr-sunita-dube-introduces-doctors-084711438.html'
+    },
+    {
+      id: 'pr-56',
+      year: '2020',
+      date: '9 Jun 2020',
+      publication: 'The New Indian Express',
+      title: 'Healthcare System Has to Be Revamped: Medic Starts “We Doctors” Campaign for COVID-19 Warriors',
+      topic: 'safety',
+      url: 'https://www.newindianexpress.com/cities/delhi/2020/jun/09/healthcare-system-has-to-be-revamped-medic-starts-we-doctors-campaign-for-covid-19-warriors-2154133.html'
+    },
+    {
+      id: 'pr-57',
+      year: '2020',
+      date: '8 Jun 2020',
+      publication: 'Pinkvilla',
+      title: 'Exclusive: Dr. Sunita Dube Opens Up on Doctors’ Safety, Necessary Reforms & Government Hospitals',
+      topic: 'safety',
+      url: 'https://www.pinkvilla.com/lifestyle/health-fitness/exclusive-dr-sunita-dube-opens-doctors-safety-necessary-reforms-and-government-hospitals-539589'
+    },
+    {
+      id: 'pr-58',
+      year: '2020',
+      date: '3 Jun 2020',
+      publication: 'Arya Chetana News',
+      title: 'We Doctors Campaign Initiated for COVID-19 Frontline Medical Fraternity',
+      topic: 'covid',
+      url: 'https://aryachetana.com/2020/06/03/we-doctors-campaign-started/'
+    },
+    {
+      id: 'pr-59',
+      year: '2020',
+      date: '19 May 2020',
+      publication: 'Local Samosa',
+      title: 'Meet Dr. Sunita Dube, Whose Campaign “We Doctors” Helps Protect Doctors During COVID-19',
+      topic: 'covid',
+      url: 'https://www.localsamosa.com/2020/05/19/meet-dr-sunita-dube-whose-campaign-we-doctors-is-helping-protect-doctors-from-the-deadly-virus/'
+    },
+    {
+      id: 'pr-60',
+      year: '2020',
+      date: '2020',
+      publication: 'MyGov · Transforming India',
+      title: 'Dr. Sunita Dube, MD Radiologist, Mobilises Frontline Community Care & PPE Drives',
+      topic: 'profiles',
+      url: 'https://transformingindia.mygov.in/dr-sunita-dube-md-radiologist-by-profession-takes-time-off-from-her-work-and-un/'
+    },
+    {
+      id: 'pr-61',
+      year: '2020',
+      date: 'Author Column',
+      publication: 'Entrepreneur India',
+      title: 'Contributor Profile & Healthcare Leadership Columns — Dr. Sunita Dube',
+      topic: 'profiles',
+      url: 'https://www.entrepreneur.com/author/dr-sunita-dube'
+    },
+    {
+      id: 'pr-62',
+      year: '2020',
+      date: 'Guest Author',
+      publication: 'Business World',
+      title: 'Opinion & Policy Articles — Dr. Sunita Dube (MedscapeIndia)',
+      topic: 'profiles',
+      url: 'http://www.businessworld.in/author/Guest-Author/Dr.-Sunita-Dube-88822/'
+    },
+    {
+      id: 'pr-63',
+      year: '2020',
+      date: 'Leadership Profile',
+      publication: 'HealthManagement.org',
+      title: 'International Executive Leadership Directory — Dr. Sunita Dube',
+      topic: 'profiles',
+      url: 'https://healthmanagement.org/viewProfile/118050/Sunita_Dube'
+    },
+    {
+      id: 'pr-64',
+      year: '2016',
+      date: '13 Feb 2016',
+      publication: 'The Times of India',
+      title: 'Foods That Can Trigger Headaches & Everyday Migraine Triggers',
+      topic: 'fit-india',
+      url: 'https://timesofindia.indiatimes.com/life-style/health-fitness/diet/foods-that-can-give-you-a-headache/articleshow/11154706.cms'
+    },
+    {
+      id: 'pr-65',
+      year: '2015',
+      date: '30 Jun 2015',
+      publication: 'The Economic Times',
+      title: 'Nutritional Awareness: Foods That Can Contribute to Headaches',
+      topic: 'fit-india',
+      url: 'https://economictimes.indiatimes.com/magazines/panache/foods-that-can-give-you-a-headache/articleshow/47877591.cms'
+    },
+    {
+      id: 'pr-66',
+      year: '2015',
+      date: '28 Feb 2015',
+      publication: 'APN News',
+      title: '1,000 School Kids Participate in Anokhee Pahal Initiated by MedscapeIndia',
+      topic: 'profiles',
+      url: 'http://www.apnnews.com/2015/02/28/1000-school-kids-participated-in-anokheepahalimitated-by-medscapeindia/'
+    },
+    {
+      id: 'pr-67',
+      year: '2015',
+      date: '6 Jan 2015',
+      publication: 'Zee News',
+      title: 'Nobel Laureate Kailash Satyarthi Backs Dr. Sunita Dube’s Save the Girl Child Initiative',
+      topic: 'womens-health',
+      url: 'https://zeenews.india.com/news/india/kailash-satyarthi-backs-save-the-girl-child-initiative_1526001.html'
+    },
+    {
+      id: 'pr-68',
+      year: '2015',
+      date: '2015',
+      publication: 'Indiablooms',
+      title: 'Doctors from Maharashtra Join Dr. Sunita Dube to Raise Funds for Cancer Patients',
+      topic: 'womens-health',
+      url: 'https://www.indiablooms.com/health-details/H/4285/many-doctors-from-maharashtra-join-dr-sunita-dube-to-raise-funds-for-cancer-patients.html'
+    },
+    {
+      id: 'pr-69',
+      year: '2014',
+      date: '4 Jun 2014',
+      publication: 'Bollywood Dhamaka',
+      title: 'His Holiness the Dalai Lama Meets MedscapeIndia Chairperson Dr. Sunita Dube',
+      topic: 'profiles',
+      url: 'http://www.bollywooddhamaka.in/news/dalai-lama-meets-dr-sunita-dube-chairperson-medscapeindia/2846'
+    },
+    {
+      id: 'pr-70',
+      year: '2012',
+      date: '31 Oct 2012',
+      publication: 'The Times of India',
+      title: 'Clinical Case Alert: 40gm Hair Mass Diagnosed and Removed from Young Patient’s Stomach',
+      topic: 'profiles',
+      url: 'https://timesofindia.indiatimes.com/city/mumbai/40gm-hair-removed-from-girls-stomach/articleshow/17026523.cms'
+    }
   ]
 };

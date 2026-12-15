@@ -100,6 +100,7 @@
           <li><a href="#collections" data-open-dossier="medscape-awards">AWARDS</a></li>
           <li><a href="#medscape-banner">MEDSCAPEINDIA</a></li>
           <li><a href="#gallery">GALLERY</a></li>
+          <li><a href="#press-archive">PRESS ARCHIVE</a></li>
           <li><a href="#footer-contact" data-open-contact="true">CONTACT</a></li>
         </ul>
       </nav>
@@ -334,6 +335,41 @@
       </div>
     </section>
 
+    <!-- Band 4C: Searchable National & International Press Archive -->
+    <section id="press-archive" class="press-archive-section" aria-label="National and International Press Archive">
+      <div class="container">
+        <div class="press-header-bar">
+          <div>
+            <span class="press-eyebrow">IN THE NEWS · 2012–2026</span>
+            <h2 class="press-heading">Press &amp; Media Archive</h2>
+            <p class="press-subtitle" id="press-count-label">Verified features, columns, and interviews across national and international media.</p>
+          </div>
+          <div class="press-search-wrap">
+            <label for="press-filter-input" class="sr-only">Filter press articles</label>
+            <input id="press-filter-input" type="search" class="press-search-input" placeholder="Search publication, year, or topic..." autocomplete="off" />
+          </div>
+        </div>
+
+        <div class="press-topic-filters" id="press-topic-filters" role="group" aria-label="Filter articles by topic">
+          <button type="button" class="press-topic-btn is-active" data-topic="all">ALL</button>
+          <button type="button" class="press-topic-btn" data-topic="policy">POLICY &amp; BUDGET</button>
+          <button type="button" class="press-topic-btn" data-topic="safety">DOCTORS’ SAFETY</button>
+          <button type="button" class="press-topic-btn" data-topic="womens-health">WOMEN’S HEALTH &amp; RADIOLOGY</button>
+          <button type="button" class="press-topic-btn" data-topic="fit-india">FIT INDIA &amp; MAHARASHTRA</button>
+          <button type="button" class="press-topic-btn" data-topic="covid">COVID-19 &amp; TELE-ICU</button>
+          <button type="button" class="press-topic-btn" data-topic="profiles">PROFILES &amp; COLUMNS</button>
+        </div>
+
+        <div class="press-list" id="press-list">
+          <!-- Populated by app.js -->
+        </div>
+
+        <div class="press-actions">
+          <button type="button" id="press-toggle-all" class="btn-load-more">Show all articles</button>
+        </div>
+      </div>
+    </section>
+
     <!-- Band 5: Institutional Promo Banner (Deep Medical Emerald #164E46, 80px desktop height) -->
     <section id="medscape-banner" class="archived-site-banner" aria-label="MedscapeIndia and Aryan Medical Trust Portal">
       <div class="banner-watermark" aria-hidden="true"></div>
@@ -395,6 +431,7 @@
           <li><a href="#collections" data-open-dossier="medscape-awards">MEDSCAPEINDIA</a></li>
           <li><a href="#collections" data-open-dossier="aryan-hospital">ARYAN HOSPITAL</a></li>
           <li><a href="#gallery">GALLERY</a></li>
+          <li><a href="#press-archive">PRESS ARCHIVE</a></li>
           <li><a href="#footer-contact" data-open-contact="true">CONTACT</a></li>
         </ul>
 

@@ -1117,6 +1117,125 @@
   }
 
   /* --------------------------------------------------------------------------
+     Band 4C: Searchable National & International Press Archive
+     -------------------------------------------------------------------------- */
+  function initPressArchive() {
+    const listEl = document.getElementById('press-list');
+    const countEl = document.getElementById('press-count-label');
+    const searchEl = document.getElementById('press-filter-input');
+    const toggleBtn = document.getElementById('press-toggle-all');
+    const topicBtns = Array.from(document.querySelectorAll('.press-topic-btn'));
+    const articles = Array.isArray(data.pressArchive) ? data.pressArchive : [];
+    if (!listEl || articles.length === 0) return;
+
+    let activeTopic = 'all';
+    let query = '';
+    let showAll = false;
+
+    function renderPressList() {
+      listEl.innerHTML = '';
+      const q = query.trim().toLowerCase();
+      const filtered = articles.filter((a) => {
+        const matchesTopic = activeTopic === 'all' || a.topic === activeTopic;
+        const matchesQuery =
+          !q ||
+          `${a.publication} ${a.title} ${a.date} ${a.year} ${a.topic}`.toLowerCase().includes(q);
+        return matchesTopic && matchesQuery;
+      });
+
+      const isDefaultUnfiltered = activeTopic === 'all' && !q;
+      const visible =
+        isDefaultUnfiltered && !showAll ? filtered.slice(0, 12) : filtered;
+
+      if (countEl) {
+        if (isDefaultUnfiltered && !showAll && filtered.length > 12) {
+          countEl.textContent = `Showing ${visible.length} of ${filtered.length} verified national & international articles (2012–2026).`;
+        } else {
+          countEl.textContent = `Showing ${visible.length} ${visible.length === 1 ? 'article' : 'articles'} across verified publications.`;
+        }
+      }
+
+      if (toggleBtn) {
+        if (isDefaultUnfiltered && filtered.length > 12) {
+          toggleBtn.hidden = false;
+          toggleBtn.textContent = showAll
+            ? 'Show fewer articles'
+            : `Show all ${filtered.length} articles`;
+        } else {
+          toggleBtn.hidden = true;
+        }
+      }
+
+      if (visible.length === 0) {
+        const empty = document.createElement('div');
+        empty.className = 'press-empty-state';
+        empty.textContent = `No press articles matched “${query.trim()}”. Try clearing the filter or searching a publication like Times of India, Hindustan Times, ANI, or Mid-Day.`;
+        listEl.appendChild(empty);
+        return;
+      }
+
+      visible.forEach((article) => {
+        const card = document.createElement('article');
+        card.className = 'press-item';
+
+        const meta = document.createElement('div');
+        meta.className = 'press-item-meta';
+
+        const pub = document.createElement('span');
+        pub.className = 'press-item-pub';
+        pub.textContent = article.publication;
+
+        const date = document.createElement('span');
+        date.className = 'press-item-date';
+        date.textContent = article.date || article.year;
+
+        meta.appendChild(pub);
+        meta.appendChild(date);
+
+        const title = document.createElement('h3');
+        title.className = 'press-item-title';
+        title.textContent = article.title;
+
+        const link = document.createElement('a');
+        link.className = 'press-item-link';
+        link.href = article.url;
+        link.target = '_blank';
+        link.rel = 'noopener';
+        link.textContent = 'Read Article ↗';
+
+        card.appendChild(meta);
+        card.appendChild(title);
+        card.appendChild(link);
+        listEl.appendChild(card);
+      });
+    }
+
+    topicBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeTopic = btn.dataset.topic || 'all';
+        topicBtns.forEach((b) => b.classList.toggle('is-active', b === btn));
+        renderPressList();
+      });
+    });
+
+    if (searchEl) {
+      searchEl.addEventListener('input', () => {
+        query = searchEl.value || '';
+        renderPressList();
+      });
+    }
+
+    if (toggleBtn) {
+      toggleBtn.addEventListener('click', () => {
+        showAll = !showAll;
+        renderPressList();
+      });
+    }
+
+    renderPressList();
+  }
+
+  /* --------------------------------------------------------------------------
      Modals: Dossier, Contact, Search, Lightbox (with Focus Restoration)
      -------------------------------------------------------------------------- */
   function anyModalOpen() {
@@ -1278,15 +1397,30 @@
     });
 
     data.mosaic.forEach((m) => {
-      const hay = `${m.title} ${m.year} ${m.category}`.toLowerCase();
+      const hay = `${m.title} ${m.year} ${m.category} ${m.excerpt || ''}`.toLowerCase();
       if (hay.includes(q)) {
         results.push({
           type: `Archive Photo · ${m.year}`,
           title: m.title,
-          snippet: `Category: ${m.category} (${m.image})`,
+          snippet: m.excerpt || `Category: ${m.category}`,
           action: () => {
             closeModal(searchModal);
             openLightbox(m);
+          }
+        });
+      }
+    });
+
+    (data.pressArchive || []).forEach((p) => {
+      const hay = `${p.publication} ${p.title} ${p.date} ${p.year} ${p.topic}`.toLowerCase();
+      if (hay.includes(q)) {
+        results.push({
+          type: `Press · ${p.publication} · ${p.year}`,
+          title: p.title,
+          snippet: `Published ${p.date || p.year} — click to open external article.`,
+          action: () => {
+            closeModal(searchModal);
+            window.open(p.url, '_blank', 'noopener');
           }
         });
       }
@@ -1355,4 +1489,5 @@
   renderPortalGrid();
   renderMosaic();
   initSocialGallery();
+  initPressArchive();
 })();
