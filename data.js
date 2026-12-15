@@ -1,7 +1,8 @@
 /**
  * Archival Data for Dr. Sunita Dube — Medical & Humanitarian Archive
- * Researched facts from drsunitadube.com, aryanhospitals.com, dolphiin.in,
- * entrepreneur.com, medgatetoday.com, healthshots.com, and public records.
+ * Grounded in primary records: Master Record of Achievements (2003–2026),
+ * National Healthcare Leadership Profile, Work Profile Deck, Prevention of
+ * Assault National Charter (July 2026), and verified press archives.
  */
 
 /**
@@ -27,7 +28,7 @@ window.ARCHIVE_DATA = {
       'Helping people live the healthiest lives—building a healthy nation physically, intellectually, and mentally through responsible community awareness and affirming the intrinsic value of every individual.',
     signatureName: 'Dr. Sunita Dube',
     attribution:
-      'Dr. Sunita Dube — MD Radiologist, Founder & Chairperson, MedscapeIndia & Aryan Medical & Educational Trust',
+      'Dr. Sunita Dube — MD Radiologist · Founder & Chairperson, MedscapeIndia–AMET · Managing Director, Aryan Hospital · President, World Medical Commission (UK)',
     image: 'assets/images/hero-portrait.jpg',
     placeholderTitle: 'Hero Portrait — Right-Weighted Editorial Frame',
     placeholderHint: 'Studio Portrait · Subject right, deep emerald backdrop left'
@@ -62,52 +63,52 @@ window.ARCHIVE_DATA = {
       id: 'aryan-hospital-2003',
       year: '2003',
       startYear: 2003.2,
-      dateLabel: '2003',
+      dateLabel: '2003–2005',
       era: 'clinical',
-      shortTitle: 'Aryan Hospital Founded',
-      title: 'Founding of Aryan Hospital & Medical Centre',
-      subtitle: 'Kurla, Mumbai · Healthcare Entrepreneurship',
+      shortTitle: 'Aryan Medical & Hospital',
+      title: 'Founding & Expansion of Aryan Hospital & Medical Centre',
+      subtitle: 'Kurla East, Mumbai · Accessible Diagnostics & Community Care',
       body:
-        'Following clinical training and service at Bombay Hospital & Medical Research Centre, K. J. Somaiya Medical College, and Dr. D. Y. Patil Medical College, Dr. Sunita Dube established Aryan Hospital & Medical Centre in Kurla, Mumbai. As Managing Director, she built a community-first facility delivering affordable diagnostics and medical care to underserved urban and local slum neighborhoods.',
+        'An alumna of KLE – J. N. Medical College and K. J. Somaiya Medical College with clinical training across Bombay Hospital, Nair Hospital, and Sion Medical College (Women’s Imaging, Breast Imaging, Infertility, X-Ray, and CT), Dr. Sunita Dube established Aryan Medical Centre in Kurla East in 2003 while pursuing postgraduate Radiology studies, expanding it in 2005 into an integrated hospital delivering affordable care to underserved neighborhoods.',
       image: 'assets/images/timeline-2003-aryan-hospital.jpg',
-      placeholderLabel: 'Aryan Hospital & Medical Centre (Kurla, 2003)',
-      caption: 'Aryan Hospital & Medical Centre in Kurla, Mumbai—delivering accessible diagnostics and care since 2003.',
+      placeholderLabel: 'Aryan Hospital & Medical Centre (Kurla East, 2003)',
+      caption: 'Clinical and diagnostic care delivered through Aryan Hospital & Medical Centre in Kurla East, Mumbai.',
       credit: 'Aryan Hospital Archive',
-      tags: ['Aryan Hospital', 'Mumbai', 'Accessible Care']
+      tags: ['Aryan Hospital', 'Kurla East', 'MD Radiology']
     },
     {
       id: 'amet-trust-2007',
       year: '2007',
       startYear: 2007.0,
-      dateLabel: '2007–2008',
+      dateLabel: '2006–2007',
       era: 'clinical',
-      shortTitle: 'Aryan Medical Trust',
-      title: 'Aryan Medical & Educational Trust (AMET)',
-      subtitle: 'Institutional Philanthropy & Community Outreach',
+      shortTitle: 'AMET & MedscapeIndia Born',
+      title: 'Aryan Medical & Educational Trust (AMET) & MedscapeIndia Genesis',
+      subtitle: 'Institutional Philanthropy · Unite For Care',
       body:
-        'Recognizing that clinical care alone could not address systemic health disparities, Dr. Dube founded the Aryan Medical & Educational Trust (AMET). The trust created the institutional backbone for free medical camps, preventive screenings, slum rehabilitation drives, and cross-specialty physician mobilization across Maharashtra and India.',
+        'Establishing the Aryan Medical & Educational Trust (2006–2007) as an institutional vehicle for medical education, free diagnostics, and social outreach, Dr. Dube initiated MedscapeIndia in 2007—a national platform connecting physicians, medical specialties, institutions, and citizens around preventive healthcare and shared civic responsibility.',
       image: 'assets/images/timeline-2007-amet-trust.jpg',
       placeholderLabel: 'Early AMET Community Medical Camp',
-      caption: 'Early outreach medical camp organized under the Aryan Medical & Educational Trust.',
+      caption: 'AMET volunteer physicians conducting preventive health and diabetes screening camps.',
       credit: 'AMET Collection',
-      tags: ['AMET', 'Philanthropy', 'Preventive Health']
+      tags: ['AMET', 'MedscapeIndia', 'Community Camps']
     },
     {
       id: 'save-girl-child-2008',
       year: '2008',
       startYear: 2008.3,
-      dateLabel: '2008–2011',
+      dateLabel: '2008–2012',
       era: 'movements',
       shortTitle: 'Save the Girl Child',
-      title: 'Launch of the “Save the Girl Child” Movement',
-      subtitle: 'Womb to Tomb · Ethical Radiology Campaign',
+      title: '“Save the Girl Child: From Womb to Tomb” & Mass Fraternity Pledge',
+      subtitle: '17 Districts of Maharashtra · Betiyon Ka Jaikara Anthem',
       body:
-        'Appalled by declining child sex ratios and sex-selective practices, Dr. Dube launched the “Save the Girl Child” campaign—rallying radiologists, gynaecologists, and general practitioners to uphold strict medical ethics and counsel families against female foeticide. Scaled nationally in 2011, the movement earned appreciation from President Pranab Mukherjee and Nobel Laureate Kailash Satyarthi.',
+        'Pioneered in 2008 against female foeticide across 17 districts of Maharashtra, the movement expanded from ethical radiology practice into lifelong education and dignity. In 2012, Dr. Dube mobilised radiologists, cardiologists, dentists, and homeopathic doctors into a National Medical Fraternity Mass Pledge alongside the Girl Child Anthem (“Betiyon Ka Jaikara” with Sahil Sultanpuri and Shaan), winning appreciation from Former President Pranab Mukherjee and Nobel Laureate Kailash Satyarthi.',
       image: 'assets/images/timeline-2008-save-girl-child.jpg',
-      placeholderLabel: 'Save the Girl Child Rally & Physician Pledge',
-      caption: 'Doctors and radiologists joining Dr. Dube’s ethical pledge under the Save the Girl Child campaign.',
-      credit: 'MedscapeIndia Archive',
-      tags: ['Save the Girl Child', 'Medical Ethics', 'IRIA']
+      placeholderLabel: 'Save the Girl Child Handprint Pledge & Community Outreach',
+      caption: 'Schoolchildren and doctors participating in the Save the Girl Child awareness and education drive.',
+      credit: 'MedscapeIndia–AMET Archive',
+      tags: ['Save the Girl Child', '17 Districts', 'Betiyon Ka Jaikara']
     },
     {
       id: 'state-honors-2009',
@@ -117,48 +118,65 @@ window.ARCHIVE_DATA = {
       era: 'movements',
       shortTitle: 'UP Ratna & MH Gaurav',
       title: 'Uttar Pradesh Ratna & Maharashtra Gaurav Honors',
-      subtitle: 'State & Cultural Recognition',
+      subtitle: 'State & Civic Recognition Across Two Home States',
       body:
-        'Raised in a conservative family with roots in Uttar Pradesh before making Mumbai her home, Dr. Dube was honored with the Uttar Pradesh Ratna (2008) and the Maharashtra Gaurav Award (2009) in recognition of her medical entrepreneurship, women’s upliftment efforts, and tireless civic health initiatives.',
+        'Honored with the Uttar Pradesh Ratna (2008) and Maharashtra Gaurav Award (2009), Dr. Dube bridged her family roots in Uttar Pradesh with her clinical and humanitarian service in Mumbai—laying the groundwork for cross-state educational and healthcare philanthropy.',
       image: 'assets/images/timeline-2009-state-honors.jpg',
-      placeholderLabel: 'Uttar Pradesh Ratna / Maharashtra Gaurav Ceremony',
-      caption: 'Honored with the Uttar Pradesh Ratna and Maharashtra Gaurav awards for medical and civic service.',
+      placeholderLabel: 'Honors & Institutional Recognition',
+      caption: 'Dr. Sunita Dube receiving institutional recognition for medical entrepreneurship and civic service.',
       credit: 'Personal Archive',
       tags: ['Uttar Pradesh Ratna', 'Maharashtra Gaurav']
     },
     {
       id: 'medscapeindia-2011',
-      year: '2011',
+      year: '2011–2012',
       startYear: 2011.2,
-      dateLabel: '2011',
+      dateLabel: '2011–2012',
       era: 'movements',
-      shortTitle: 'MedscapeIndia Awards',
-      title: 'MedscapeIndia & World’s First Unique Health Awards',
-      subtitle: '6,000-Doctor National Survey · Allopathy, AYUSH & Paramedical Unity',
+      shortTitle: 'Awards, Radiology MSI & SMART DOC',
+      title: 'MedscapeIndia National Awards, 21 Medical Bodies & Patient Safety',
+      subtitle: 'Radiology MSI (6,000+ Radiologists) · Legible Handwriting Campaign',
       body:
-        'After surveying 6,000 doctors across India and witnessing widespread apathy toward medical professionals, Dr. Dube founded MedscapeIndia under AMET—bringing together Allopathy, Dental, Homeopathy, Physiotherapy, Ayurveda, and Paramedical fraternities. In 2011, she instituted the MedscapeIndia National Awards to honor clinical excellence and socio-scientific responsibility.',
+        'Uniting 21 distinct medical bodies across Allopathy, Dental, Homeopathy, Ayurveda, and Paramedical fields, Dr. Dube instituted the 1st Socio-Scientific MedscapeIndia National Awards (2011) dedicated to Save the Girl Child. She also built Radiology MSI (growing to 6,000+ Indian radiologists for CT/MRI/sonography learning), launched the 2012 Doctors’ Legible Handwriting Campaign to prevent prescription errors, initiated SMART DOC medico-legal empowerment, and started the Fit India Cricket League for organ-donation awareness.',
       image: 'assets/images/timeline-2011-medscape-awards.jpg',
-      placeholderLabel: 'Inaugural MedscapeIndia National Awards Stage',
-      caption: 'MedscapeIndia National Awards uniting medical and paramedical fraternities across India since 2011.',
+      placeholderLabel: 'MedscapeIndia National Awards Red Carpet',
+      caption: 'MedscapeIndia National Awards honoring clinical integrity and unsung healthcare contributors.',
       credit: 'MedscapeIndia Media',
-      tags: ['MedscapeIndia', '6,000-Doctor Survey', 'National Awards']
+      tags: ['21 Medical Bodies', 'Radiology MSI', 'Legible Handwriting']
     },
     {
       id: 'aids-rally-2012',
-      year: '2012–2015',
-      startYear: 2013.2,
-      dateLabel: '2012–2015',
+      year: '2012–2013',
+      startYear: 2012.9,
+      dateLabel: '2012–2013',
       era: 'movements',
-      shortTitle: '5,000-Doc AIDS Rally',
-      title: '5,000-Doctor AIDS Rally, Cancer Rehab & Anokhee Pahal',
-      subtitle: 'HIV Go Away Campaign · Mother-to-Child Prevention',
+      shortTitle: '5,000-Doc AIDS Walk & Anokhee Pahal',
+      title: '“HIV Go Away” 5,000-Doctor Walk & Anokhee Pahal Slum Clinics',
+      subtitle: 'Stigma Elimination (NACO Acknowledged) · Community Hygiene',
       body:
-        'In 2012, Dr. Dube led India’s largest AIDS Day awareness rally in Mumbai with 5,000 doctors to prevent mother-to-child HIV transmission, alongside the celebrity-backed “HIV Go Away” campaign. She also organized a Cancer Survival Rehabilitation Art Exhibition empowering breast cancer survivors and launched Anokhee Pahal slum clinics in Kurla.',
+        'Mobilising 5,000+ doctors for the “HIV Go Away” awareness march to prevent mother-to-child transmission and combat stigma among transgender communities, truck drivers, and vulnerable groups—receiving correspondence from NACO—Dr. Dube followed in 2013 by founding Anokhee Pahal to deliver sanitation, hygiene education, and preventive screenings in Mumbai’s underserved slums.',
       image: 'assets/images/timeline-2014-anokhee-pahal.jpg',
-      placeholderLabel: '5,000-Doctor AIDS Rally & Anokhee Pahal Outreach',
-      caption: 'Public health rallies, HIV Go Away awareness drives, and Anokhee Pahal community medical camps.',
+      placeholderLabel: '5,000-Doctor HIV Go Away Awareness Rally',
+      caption: 'Doctors marching under the HIV Go Away campaign for testing, prevention, and zero stigma.',
       credit: 'AMET Outreach Archive',
-      tags: ['AIDS Day Rally', 'HIV Go Away', 'Cancer Rehab', 'Anokhee Pahal']
+      tags: ['HIV Go Away', 'NACO', 'Anokhee Pahal']
+    },
+    {
+      id: 'bharat-lifesaver-2014',
+      year: '2014',
+      startYear: 2014.4,
+      dateLabel: '2014 Onward',
+      era: 'movements',
+      shortTitle: 'Fit India & Bharat Lifesaver',
+      title: 'Fit India Movement, Bharat Lifesaver Mission & Doctors’ Anthem',
+      subtitle: '25 Lakh+ (2.5M+) Citizens Trained in CPR · World’s First Doctors’ Anthem',
+      body:
+        'Launching Fit India through MedscapeIndia alongside the Train India CPR initiative in 2014, Dr. Dube scaled a Train-the-Trainer model across schools, colleges, and civic institutions—training more than 25 lakh (2.5 million+) citizens in basic life support and advancing a vision to raise CPR literacy from 2% to 25% by 2030. In 2014 she also produced the World’s First Doctors’ Anthem celebrating medical service.',
+      image: 'assets/images/timeline-2014-bharat-lifesaver.jpg',
+      placeholderLabel: 'National Fit India Stage CPR Training',
+      caption: 'Mass hands-on CPR training under the Fit India and Bharat Lifesaver Mission.',
+      credit: 'MedscapeIndia Archive',
+      tags: ['Bharat Lifesaver', '2.5M+ CPR Trained', 'Doctors Anthem']
     },
     {
       id: 'fit-india-2016',
@@ -166,33 +184,33 @@ window.ARCHIVE_DATA = {
       startYear: 2016.2,
       dateLabel: '2016',
       era: 'leadership',
-      shortTitle: 'Dr. Kalam & CPR Mission',
-      title: 'World Women Leadership & Dr. A.P.J. Abdul Kalam’s Vision',
-      subtitle: 'Preventive Wellness & National CPR Advocacy',
+      shortTitle: 'Dr. Kalam & Global Leadership',
+      title: 'Dr. A.P.J. Abdul Kalam’s Mentorship, Paris Award & International Delegations',
+      subtitle: 'World Women Leadership (Paris) · Defence Forces · Vietnam Delegation',
       body:
-        'Honored with the World Women Leadership Award in 2016, Dr. Dube carried forward the preventive health encouragement of former President Dr. A.P.J. Abdul Kalam—integrating MedscapeIndia’s medical network into grassroots fitness and emergency CPR readiness across schools, roads, and communities.',
+        'Mentored by former President Dr. A.P.J. Abdul Kalam, Dr. Dube won the World Women Leadership Award (Paris, 2016), partnered with the Indian Army and Territorial Army on national-benefit health initiatives, and represented Indian healthcare across Europe, China, the Middle East, and with the President of India’s delegation in Vietnam (chairing a healthcare session).',
       image: 'assets/images/timeline-2016-fit-india-cpr.jpg',
       placeholderLabel: 'Dr. Sunita Dube with Dr. A.P.J. Abdul Kalam',
-      caption: 'Dr. Sunita Dube greeting former President Prof. A.P.J. Abdul Kalam at a MedscapeIndia forum.',
+      caption: 'Dr. Sunita Dube greeting former President Dr. A.P.J. Abdul Kalam at a MedscapeIndia forum.',
       credit: 'MedscapeIndia Archive',
-      tags: ['Prof. APJ Kalam', 'World Women Leadership', 'CPR Mission']
+      tags: ['Dr. APJ Kalam', 'World Women Leadership', 'Defence Outreach']
     },
     {
       id: 'mumbai-marathon-2019',
-      year: '2019',
-      startYear: 2018.9,
-      dateLabel: 'January 2019',
+      year: '2018–2019',
+      startYear: 2018.8,
+      dateLabel: '2018–2019',
       era: 'leadership',
-      shortTitle: 'Mumbai Marathon & CPR',
-      title: 'Tata Mumbai Marathon Launch & Kurla East CPR Training',
-      subtitle: 'Fit India Movement · Jan 20, 2019',
+      shortTitle: 'FitIndia Conclave & Uttarakhand',
+      title: 'Annual FitIndia Conclave, Tata Mumbai Marathon & Fit Uttarakhand',
+      subtitle: 'Gangotri · Yamunotri · Kedarnath · Badrinath · Harshil',
       body:
-        'Advocating “Fit India” from hospital corridors to city streets, Dr. Dube participated in the Tata Mumbai Marathon launched on 20 January 2019 and led hands-on CPR training workshops alongside school students and citizens in Kurla East, Mumbai under the Fit India and MedscapeIndia banners.',
+        'Institutionalizing the annual Doctors’ Day FitIndia Conclave & Hero Awards from 2018 onward, Dr. Dube championed the Tata Mumbai Marathon launch (20 Jan 2019), Kurla East school CPR workshops, and high-altitude Fit Uttarakhand medical aid camps serving pilgrims and local communities across Gangotri, Yamunotri, Kedarnath, Badrinath, Harshil, Joshimath, and Rishikesh.',
       image: 'assets/images/timeline-2019-mumbai-marathon.jpg',
       placeholderLabel: 'Tata Mumbai Marathon Launch (20 Jan 2019)',
-      caption: 'Dr. Sunita Dube at the Tata Mumbai Marathon launch on 20 January 2019 championing Fit India.',
+      caption: 'Dr. Sunita Dube at the Tata Mumbai Marathon launch promoting Fit India preventive cardiology.',
       credit: 'drsunitadube.com Archive',
-      tags: ['Tata Mumbai Marathon', 'Fit India', 'Kurla East CPR']
+      tags: ['FitIndia Conclave', 'Mumbai Marathon', 'Fit Uttarakhand']
     },
     {
       id: 'we-doctors-2020',
@@ -200,33 +218,33 @@ window.ARCHIVE_DATA = {
       startYear: 2020.4,
       dateLabel: '2020',
       era: 'leadership',
-      shortTitle: 'We Doctors & COVID Helpline',
-      title: '“We Doctors”, 1 Million Mask Mission & Helpline Seva',
-      subtitle: 'COVID-19 Frontline Support · @NamoApp Recognition',
+      shortTitle: 'Fight Corona & We Doctors Tele-ICU',
+      title: 'Fight Corona Relief, Million Smiles Masks & “We Doctors” Tele-ICU',
+      subtitle: '17 States · Maharashtra’s 1st Tele-ICU (Bhiwandi) · Statue of Immunity',
       body:
-        'During the 2020 COVID-19 pandemic, Dr. Dube launched MedscapeIndia’s Helpline Seva (phone, WhatsApp, and video counseling), the 1 Million Mask Mission, and the “We Doctors” PPE/hazmat drive at Aryan Hospital. Her team’s continuous service was featured in @NamoApp Social Media Corner (5 May 2020) and Navbharat Times (NBT).',
+        'During COVID-19, Dr. Dube ran three parallel humanitarian operations: Fight Corona (patient medicine guidance, GiveIndia relief, and food rations for stranded Mumbai migrants), Million Smiles (cloth-mask distribution to citizens and police), and We Doctors (a 17-state telemedicine network, Maharashtra’s first tech-backed Tele-ICU at Bhiwandi Hospital in Aug 2020, PPE supply, and uninterrupted care at Aryan Hospital including a documented delivery of triplets). She also proposed a COVID War Memorial and the Statue of Immunity research landmark.',
       image: 'assets/images/timeline-2020-we-doctors.jpg',
-      placeholderLabel: 'We Doctors COVID-19 Frontline Team',
-      caption: 'Dr. Sunita Dube’s frontline medical team in full PPE kits supporting the We Doctors campaign.',
+      placeholderLabel: 'We Doctors COVID-19 Frontline Medical Team',
+      caption: 'Frontline clinicians in PPE supporting the We Doctors campaign and Aryan Hospital COVID services.',
       credit: 'MedscapeIndia / FightCorona',
-      tags: ['We Doctors', 'Helpline Seva', '1M Mask Mission', '@NamoApp']
+      tags: ['Fight Corona', 'Tele-ICU Bhiwandi', 'Million Smiles', 'We Doctors']
     },
     {
       id: 'fit-india-conclave-2021',
       year: '2021',
       startYear: 2021.5,
-      dateLabel: 'May–July 2021',
+      dateLabel: '2021',
       era: 'leadership',
-      shortTitle: 'Fit India & GCN-India',
-      title: 'National Fit India Recognition & Doctors Day Conclave',
-      subtitle: 'Supported by Union Health Minister Dr. Harsh Vardhan · GCN-India',
+      shortTitle: 'Immunity Day & Thursday Insight',
+      title: 'Immunity Day, Thursday Insight Radiology & National Dialogues',
+      subtitle: 'Preventive Radiology Education · Doctors’ Day FitIndia Conclave',
       body:
-        'Recognized nationally for successfully implementing Hon’ble PM Narendra Modi’s Fit India Movement, Dr. Dube convened the Doctors Day–FitIndia Conclave supported by Union Health Minister Dr. Harsh Vardhan and addressed the 15th National Convention of GCN-India alongside leadership discussions with RSS Chief Shri Mohan Bhagwat.',
+        'Marking Doctors’ Day 2021 as Immunity Day (Hindustan Times), Dr. Dube launched Thursday Insight—demystifying CT, MRI, ultrasound, and sonomammography for the public so citizens pursue early screening without fear. She convened the Doctors’ Day FitIndia Conclave supported by Union Health Minister Dr. Harsh Vardhan and engaged RSS Chief Shri Mohan Bhagwat on Wellness Mission 2030.',
       image: 'assets/images/timeline-present-million-smiles.jpg',
       placeholderLabel: 'FitIndia Discussion with Shri Mohan Bhagwat',
-      caption: 'FitIndia leadership discussion with Shri Mohan Bhagwat and Dr. Sunita Dube.',
+      caption: 'FitIndia wellness and preventive healthcare dialogue with Shri Mohan Bhagwat.',
       credit: 'MedscapeIndia / AMET',
-      tags: ['Fit India Recognition', 'Dr. Harsh Vardhan', 'GCN-India']
+      tags: ['Immunity Day', 'Thursday Insight', 'Dr. Harsh Vardhan']
     },
     {
       id: 'digi-health-2022',
@@ -234,33 +252,33 @@ window.ARCHIVE_DATA = {
       startYear: 2022.4,
       dateLabel: '2022',
       era: 'leadership',
-      shortTitle: 'Digi Health Card & Crisis Care',
-      title: 'We Doctors Digi Health Card & Student Crisis Support',
-      subtitle: 'Digital Health IDs · Ukraine Crisis Counseling',
+      shortTitle: 'Fit Maharashtra & Fit Kashmir',
+      title: 'Fit Maharashtra (34 Districts), Fit Kashmir, Amrit Dhara & Digi Health',
+      subtitle: '7 April World Health Day (Gateway of India) · Directorate of Health Kashmir',
       body:
-        'Expanding digital healthcare access under MedscapeIndia, Dr. Dube introduced the We Doctors Digi Health Card to provide unique health IDs and connect patients with doctors seamlessly. During the 2022 Russia-Ukraine conflict, she also spearheaded dedicated counseling and mental health support programs for impacted Indian medical students.',
+        'On 7 April 2022, Dr. Dube launched the two-year Fit Maharashtra movement & Balloon Festival at the Gateway of India across 34 districts alongside Dy. CM Ajit Pawar, Rajesh Tope, Aditya Thackeray, and Amit Deshmukh. She also extended Fit India to the Kashmir Valley (Fit Kashmir & White Balloon Peace Release with Directorate of Health Services Kashmir), launched Amrit Dhara tele-consultations for rural girl students in UP, led Assam Flood Relief, and counseled Indian students displaced by the Ukraine crisis.',
       image: 'assets/images/timeline-2022-digi-health.jpg',
-      placeholderLabel: 'We Doctors Digi Health Card Launch (2022)',
-      caption: 'Digital healthcare outreach and medical student crisis counseling reported by ANI and India Education Diary.',
-      credit: 'ANI / India Education Diary',
-      tags: ['Digi Health Card', 'Student Counseling', 'Digital Health']
+      placeholderLabel: 'Fit Maharashtra Gateway of India Launch (7 April 2022)',
+      caption: 'Statewide Fit Maharashtra launch bringing government leaders, physicians, and citizens together.',
+      credit: 'Government of Maharashtra / MedscapeIndia',
+      tags: ['Fit Maharashtra', 'Fit Kashmir', 'Amrit Dhara', 'Digi Health Card']
     },
     {
       id: 'vigyan-bhavan-2023',
       year: '2023',
       startYear: 2023.5,
-      dateLabel: 'July 2023',
+      dateLabel: '2023',
       era: 'leadership',
-      shortTitle: '6th Conclave · Vigyan Bhavan',
-      title: '6th Fit India Conclave at Vigyan Bhavan, New Delhi',
-      subtitle: 'Doctors’ Safety Bill Signature Campaign · Save the Girl Child Year 13',
+      shortTitle: 'Vigyan Bhavan & Assault Bill',
+      title: '6th Fit India Conclave (Vigyan Bhavan) & Doctors’ Assault Bill Drive',
+      subtitle: 'National Signature Campaign · Times of India Voices & HT Health',
       body:
-        'Hosting the 6th Fit India Conclave & Hero Awards at Vigyan Bhavan, New Delhi around National Doctors’ Day, Dr. Dube spearheaded a national signature campaign demanding central legislation for the Prevention of Assault on Doctors Bill while marking over 13 years of the Save the Girl Child movement.',
+        'Hosting the 6th Fit India Conclave at Vigyan Bhavan, New Delhi, Dr. Dube spearheaded a nationwide signature campaign demanding central legislation for the Prevention of Assault on Doctors Bill, presenting policy proposals to Union Ministers Dr. Mansukh Mandaviya and Shri Sarbananda Sonowal alongside influential columns on AI in radiology, women’s diagnostics, and preventive screening in The Times of India, Hindustan Times, and Indian Express.',
       image: 'assets/images/timeline-2023-vigyan-bhavan.jpg',
-      placeholderLabel: '6th Fit India Conclave at Vigyan Bhavan (2023)',
-      caption: '6th Fit India Conclave at Vigyan Bhavan advancing the Doctors’ Safety Bill signature campaign.',
-      credit: 'ANI / MedscapeIndia',
-      tags: ['Vigyan Bhavan', 'Doctors Safety Bill', 'Fit India Conclave']
+      placeholderLabel: 'Prevention of Doctors Assault Bill Signature Mobilisation',
+      caption: 'Physicians and delegates backing the Prevention of Doctors’ Assault Bill signature campaign.',
+      credit: 'MedscapeIndia Archive',
+      tags: ['Vigyan Bhavan', 'Assault Bill', 'AI in Radiology']
     },
     {
       id: 'red-flag-2024',
@@ -268,16 +286,16 @@ window.ARCHIVE_DATA = {
       startYear: 2024.8,
       dateLabel: '2024–2025',
       era: 'leadership',
-      shortTitle: '#RedFlag & One Nation One Safety',
-      title: '#RedFlag Campaign & “One Nation, One Safety” Advocacy',
-      subtitle: 'Rajya Sabha Backing · Times of India Voices & ET Healthworld',
+      shortTitle: '#RedFlag & TARA Cancer AI',
+      title: '#RedFlag Campaign, MP Forum (100+ MPs) & TARA Cancer AI',
+      subtitle: '62+ Medical Bodies · 8,000+ Institutions · 25+ Parliamentary Mentions',
       body:
-        'Driving the #RedFlag campaign and “One Nation, One Safety” framework through 2024–2025, Dr. Dube rallied medical associations and garnered parliamentary support—including backing from Rajya Sabha MP Dr. Fauzia Khan—for uniform protection of healthcare workers, alongside regular op-eds in The Times of India (TOI Voices) and ET Healthworld.',
+        'Mobilising 62+ medical bodies, 8,000+ institutions, and 100+ Members of Parliament via the MP Forum for Safety of Healthcare Professionals and #RedFlag Campaign (redflagcampaign.org), Dr. Dube’s advocacy drove 25–27+ parliamentary mentions and 4 Private Members’ Bills for a uniform central protection law. Simultaneously, she launched TARA Cancer AI & Nutrition 360 to connect women to AI-enabled breast cancer screening and holistic support, plus Doctors for Democracy.',
       image: 'assets/images/timeline-2024-red-flag.jpg',
-      placeholderLabel: '#RedFlag & One Nation One Safety Forum (2024–2025)',
-      caption: 'Advocating uniform healthcare safety legislation and contributing national health columns.',
-      credit: 'ANI / TOI Voices / ET Healthworld',
-      tags: ['#RedFlag', 'One Nation One Safety', 'TOI Voices']
+      placeholderLabel: '#RedFlag Healthcare Safety & Conclave Mobilisation',
+      caption: 'Medical leaders uniting under the #RedFlag and Fit India banner for healthcare-worker protection.',
+      credit: 'MedscapeIndia / RedFlag Archive',
+      tags: ['#RedFlag Campaign', 'MP Forum', 'TARA Cancer AI', 'Nutrition 360']
     },
     {
       id: 'fit-india-2026',
@@ -285,16 +303,16 @@ window.ARCHIVE_DATA = {
       startYear: 2026.2,
       dateLabel: '2026',
       era: 'leadership',
-      shortTitle: 'FitIndia 2.0 & White Paper',
-      title: '9th Fit India Conclave & FitIndia 2.0 White Paper',
-      subtitle: 'Constitution Club of India · Grant Thornton Bharat · Medical Sainik',
+      shortTitle: 'National Charter & GRD 10',
+      title: '9th Fit India Conclave, Assault Prevention Charter & GRD 10 Legacy',
+      subtitle: 'Grant Thornton Bharat White Paper · Medical Sainik · 135-Country Alignment',
       body:
-        'At the 9th Fit India Conclave at the Constitution Club of India alongside NMC leadership, Dr. Dube launched FitIndia 2.0 and unveiled a joint White Paper with Grant Thornton Bharat on healthcare workplace violence—introducing the Red Alert De-Escalation and Medical Sainik safety architecture covered by ANI, The Tribune, and Devdiscourse.',
+        'At the 9th Fit India Conclave & FitIndia 2.0 launch (July 2026), MedscapeIndia and Grant Thornton Bharat unveiled a 52-page National Charter on the Prevention of Assault on Healthcare Professionals & Health Tribunal—endorsed by 58+ medical associations and introducing the Medical Sainik preparedness framework. Dr. Dube also launched GRD 10 (in memory of Shri Ghanshyam Raj Narayan Dube) honoring achievers across traditional akhada wrestling, education, medical research, journalism, and social service.',
       image: 'assets/images/timeline-2026-fit-india-2.jpg',
-      placeholderLabel: '9th Fit India Conclave — Constitution Club (2026)',
-      caption: 'Launching FitIndia 2.0 and the Grant Thornton Bharat workplace safety White Paper in New Delhi.',
-      credit: 'ANI / The Tribune / Devdiscourse',
-      tags: ['FitIndia 2.0', 'Grant Thornton Bharat', 'Medical Sainik']
+      placeholderLabel: '9th Fit India Conclave & National Healthcare Charter (2026)',
+      caption: 'Launching FitIndia 2.0 and the Grant Thornton Bharat workplace safety charter.',
+      credit: 'MedscapeIndia / Grant Thornton Bharat',
+      tags: ['National Charter 2026', 'FitIndia 2.0', 'Medical Sainik', 'GRD 10']
     }
   ],
 
@@ -307,170 +325,185 @@ window.ARCHIVE_DATA = {
       placeholderLabel: 'Formal Studio / Clinical Coat Portrait',
       eyebrow: 'CURRICULUM VITAE & CLINICAL FOUNDATIONS',
       lead:
-        'Dr. Sunita Dube is a Mumbai-based MD Radiologist, healthcare entrepreneur, social reformer, and philanthropist whose career bridges clinical medicine, hospital administration, and nationwide public health advocacy.',
+        'Dr. Sunita Dube is an accomplished Mumbai-based MD Radiologist, healthcare reformer, entrepreneur, and philanthropist who bridges bedside clinical medicine with nationwide preventive health and policy reform.',
       sections: [
         {
-          heading: 'Academic & Medical Qualifications',
+          heading: 'Academic & Clinical Training',
           text:
-            'Her extensive credentials span diagnostic radiology, public health, hospital administration, and clinical nutrition: MBBS, MD (Radiology), DMRE, FRHS, FCCP, ADHA, PG.DND, and DCH.'
+            'Credentials span MBBS, MD (Radiology), DMRE, FRHS, FCCP, ADHA, PG.DND, and DCH. An alumna of KLE – J. N. Medical College and K. J. Somaiya Medical College, she brings deep clinical experience from Bombay Hospital, Nair Hospital, and Sion Medical College with specialized expertise in Women’s Imaging, Breast Imaging, Infertility, X-Ray, and CT.'
         },
         {
-          heading: 'Hospital Training & Leadership',
+          heading: 'Institutional & Global Leadership',
           text:
-            'Coming from a humble, conservative background with roots in Uttar Pradesh, Dr. Dube honed her radiological expertise at premier Mumbai institutions including Bombay Hospital & Medical Research Centre, K. J. Somaiya Medical College & Research Centre, and Dr. D. Y. Patil Medical College.'
+            'She serves as Founder & Chairperson of MedscapeIndia–AMET, Managing Director of Aryan Hospital & Medical Centre and Dolphiin Healthcare LLP, Trustee of G. D. Degree College / Sewa Shram Inter College, President / General Secretary of the World Medical Commission (UK), Distinguished Member of the International Council of Jurists (UK), Chair of the IMC Health Committee, and President of KEDA—and chaired a healthcare session with the Hon’ble President of India’s delegation in Vietnam.'
         },
         {
-          heading: 'Executive Roles',
+          heading: 'Preventive Radiology & Digital Peer Networks',
           text:
-            'She serves as Managing Director of Aryan Hospital & Medical Centre (established in Kurla, Mumbai in 2003) and Dolphiin Healthcare LLP, and is the Founder & Chairperson of both MedscapeIndia and the Aryan Medical & Educational Trust (AMET).'
+            'In 2011 she founded Radiology MSI—growing into an educational network of 6,000+ Indian radiologists—followed by Thursday Insight (2021 onward) to explain CT, MRI, ultrasound, and early screening clearly to everyday citizens.'
         }
       ],
       facts: [
-        { label: 'Primary Specialty', value: 'MD Radiologist' },
-        { label: 'Credentials', value: 'MBBS, MD, DMRE, FRHS, FCCP, ADHA, PG.DND, DCH' },
-        { label: 'Base', value: 'Mumbai, Maharashtra (Roots in Uttar Pradesh)' },
-        { label: 'Organizations', value: 'MedscapeIndia · AMET · Aryan Hospital · Dolphiin Healthcare LLP' }
+        { label: 'Credentials', value: 'MBBS, MD (Radiology), DMRE, FRHS, FCCP, ADHA, PG.DND, DCH' },
+        { label: 'Global Roles', value: 'President, World Medical Commission (UK) · Distinguished Member, ICJ (UK)' },
+        { label: 'Measurable Reach', value: '1,000+ Medical Camps · 2.5M+ CPR Trained · 135 Countries Aligned' },
+        { label: 'Organizations', value: 'MedscapeIndia–AMET · Aryan Hospital · Dolphiin Healthcare LLP' }
       ]
     },
     {
       id: 'save-girl-child',
-      title: 'Save the Girl Child',
+      title: 'Save the Girl Child & Women’s Health',
       scrimLabel: 'EXPLORE CAMPAIGN',
       image: 'assets/images/card-save-girl-child.jpg',
       placeholderLabel: 'Save the Girl Child Campaign Event',
-      eyebrow: 'SOCIAL REFORM · INITIATED 2008 / SCALED 2011',
+      eyebrow: 'SOCIAL REFORM · 2008 ONWARD · TARA CANCER AI & AMRIT DHARA',
       lead:
-        'Launched to combat female foeticide and gender inequality across India, “Save the Girl Child” (from womb to tomb) placed medical practitioners at the moral center of social change.',
+        'From stopping female foeticide across 17 districts of Maharashtra to building AI-assisted cancer detection and rural student telemedicine, women’s dignity anchors Dr. Dube’s mission.',
       sections: [
         {
-          heading: 'Ethical Radiology Pledge',
+          heading: 'Save the Girl Child (From Womb to Tomb) & Mass Pledge',
           text:
-            'As a practicing radiologist, Dr. Dube recognized the pivotal role of diagnostic imaging professionals, gynaecologists, and general practitioners. The campaign rallied thousands of clinicians to strictly uphold ethical practice and counsel patients against sex-selective abortion.'
+            'Launched in 2008 and scaled through the 2012 National Medical Fraternity Mass Pledge uniting radiologists, cardiologists, dentists, and homeopathic doctors, the campaign sparked the Girl Child Anthem (“Betiyon Ka Jaikara” with Sahil Sultanpuri & Shaan) and received formal appreciation from Former President Pranab Mukherjee and Nobel Laureate Kailash Satyarthi.'
         },
         {
-          heading: 'National Moral Support',
+          heading: 'TARA Cancer AI, Nutrition 360 & Million Smiles',
           text:
-            'The movement drew widespread national attention and formal appreciation from eminent leaders including former President of India Pranab Mukherjee and Nobel Peace Prize Laureate Kailash Satyarthi.'
+            'Extending clinical radiology to community screening, Dr. Dube leads Breast Cancer Early Detection camps, TARA Cancer AI digital screening guidance, Nutrition 360 supportive wellbeing, and Million Smiles self-defence and women’s empowerment programs.'
+        },
+        {
+          heading: 'Amrit Dhara — Remote Girl Student Telemedicine',
+          text:
+            'Partnering with MBA student volunteers and local medicine providers across remote regions of Uttar Pradesh, Amrit Dhara connects college-going young women and their families to free or subsidized online medical consultations and prescriptions.'
         }
       ],
       facts: [
-        { label: 'Scope', value: 'Nationwide Ethical Medical & Civic Movement' },
-        { label: 'Key Allies', value: 'Radiologists, Gynaecologists & General Practitioners' },
-        { label: 'Recognized By', value: 'Former President Pranab Mukherjee · Kailash Satyarthi' }
+        { label: 'Campaign Reach', value: '17 Districts of Maharashtra · National Medical Fraternity Pledge' },
+        { label: 'Women & Cancer', value: 'TARA Cancer AI · Nutrition 360 · Million Smiles' },
+        { label: 'Student Telemedicine', value: 'Amrit Dhara (Remote College Outreach in UP)' }
       ]
     },
     {
       id: 'medscape-awards',
-      title: 'MedscapeIndia National Awards',
+      title: 'MedscapeIndia & National Awards',
       scrimLabel: 'VIEW ARCHIVE',
       image: 'assets/images/card-medscape-awards.jpg',
       placeholderLabel: 'MedscapeIndia National Awards Ceremony',
-      eyebrow: 'INSTITUTIONAL PLATFORM · EST. 2011',
+      eyebrow: 'INSTITUTIONAL PLATFORM · EST. 2007 / AWARDS EST. 2011',
       lead:
-        'Instituted by Dr. Sunita Dube under the Aryan Medical & Educational Trust, MedscapeIndia unites 21 distinct medical specialties—and hosts one of India’s premier televised healthcare awards.',
+        'Created under AMET with the motto “Unite For Care”, MedscapeIndia brings 21 medical bodies onto one shared civic and socio-scientific platform.',
       sections: [
         {
-          heading: 'Honoring Medical Integrity (6,000-Doctor Survey)',
+          heading: 'MedscapeIndia National Awards & Unsung Heroes',
           text:
-            'After surveying 6,000 doctors across India, Dr. Dube found widespread apathy toward medical professionals’ contributions. In 2011, she instituted the world’s first unique televised health awards to honor doctors and paramedical communities across Allopathy, Dental, Homeopathy, Physiotherapy, and Ayurveda.'
+            'Following her 6,000-doctor survey, Dr. Dube instituted India’s first Socio-Scientific National Awards in 2011—honoring Allopathy, Dental, Homeopathy, Physiotherapy, Ayurveda, and Paramedical practitioners alongside grassroots social contributors on a televised Red Carpet platform.'
         },
         {
-          heading: 'Wellness Mission 2030 & Doctor’s Anthem',
+          heading: 'Patient Safety, Conclaves & National Voices',
           text:
-            'Beyond the annual awards (medscapeindia.com/award/), MedscapeIndia leads the MedScapeIndia Doctor’s Anthem, Wellness Mission 2030, and FitIndia Conclave—earning participation and appreciation from former Presidents Dr. A.P.J. Abdul Kalam, Pranab Mukherjee, Ram Nath Kovind, and Union Health Minister Dr. Harsh Vardhan.'
+            'Programs span SMART DOC medico-legal empowerment, the 2012 Doctors’ Legible Handwriting Campaign, World’s First Doctors’ Anthem (2014), MedscapeIndia Magazine, and annual FitIndia Conclave White Papers (2018–2026)—honored by Former Presidents Dr. A.P.J. Abdul Kalam, Pranab Mukherjee, Ram Nath Kovind, His Holiness the Dalai Lama, and Dr. Harsh Vardhan.'
         }
       ],
       facts: [
-        { label: 'Specialties United', value: 'Allopathy, Dental, Homeopathy, Physiotherapy, Ayurveda & Paramedical' },
-        { label: 'Flagship Event', value: 'Annual MedscapeIndia National Awards (medscapeindia.com/award/)' },
-        { label: 'Portals', value: 'medscapeindia.com · conclave.medscapeindia.com' }
+        { label: 'Specialties United', value: '21 Medical Bodies (Allopathy, AYUSH, Dental & Paramedical)' },
+        { label: 'Key Programs', value: 'National Awards (2011) · SMART DOC · Legible Handwriting · Doctors’ Anthem' },
+        { label: 'Portals', value: 'medscapeindia.com · awards.medscapeindia.com · conclave.medscapeindia.com' }
       ]
     },
     {
       id: 'aryan-hospital',
-      title: 'Aryan Hospital & Trust',
+      title: 'Aryan Hospital, AMET & GRD 10',
       scrimLabel: 'EXPLORE INSTITUTIONS',
       image: 'assets/images/card-aryan-hospital.jpg',
       placeholderLabel: 'Aryan Hospital & Community Outreach',
       eyebrow: 'HEALTHCARE & PHILANTHROPY · EST. 2003',
       lead:
-        'Founded in Kurla, Mumbai in 2003, Aryan Hospital & Medical Centre—paired with the Aryan Medical & Educational Trust—anchors Dr. Dube’s mission to make quality care affordable for underserved communities.',
+        'Rooted in Kurla East since 2003, Aryan Hospital, AMET, Anokhee Pahal, Fight Corona, and GRD 10 translate clinical compassion into long-term community institutions.',
       sections: [
         {
-          heading: 'Accessible Urban Care',
+          heading: 'Aryan Hospital, Anokhee Pahal & HIV Go Away',
           text:
-            'Under Dr. Dube’s stewardship as Managing Director, Aryan Hospital serves densely populated neighborhoods and nearby slum settlements with ethical diagnostics, primary medicine, and patient-first care, complemented by industry solutions via Dolphiin Healthcare LLP.'
+            'Expanded in 2005 with Dolphiin Healthcare LLP complementing diagnostic innovation, Aryan Hospital anchored maternity and emergency COVID services—including delivering triplets during lockdown. Through AMET’s Anokhee Pahal (2013) and the 5,000-doctor HIV Go Away march (acknowledged by NACO), Dr. Dube built slum clinics, hygiene drives, and 1,000+ free medical camps.'
         },
         {
-          heading: 'Anokhee Pahal & HIV Go Away',
+          heading: 'Fight Corona & Assam Flood Relief',
           text:
-            'Through AMET’s Anokhee Pahal program, volunteer doctors deliver free medical camps and disease eradication drives in settlements such as Thakkar Bappa slum in Kurla, alongside large-scale HIV/AIDS awareness rallies and screening camps.'
+            'Separate from We Doctors’ physician network, Fight Corona mobilized volunteer medicine counseling, GiveIndia disaster relief, and food rations for stranded Mumbai migrants, alongside emergency Assam Flood Relief drives.'
+        },
+        {
+          heading: 'GRD 10 — Legacy of Shri Ghanshyam Raj Narayan Dube',
+          text:
+            'Founded under AMET in memory of her late father (“10 Achievers · 1 Legacy · Infinite Possibilities”), GRD 10 presents the GRD National Awards across traditional akhada wrestling, education, medical research, journalism, and social service while building the GRD Circle and supporting cancer patients and girl-child education.'
         }
       ],
       facts: [
-        { label: 'Established', value: '2003 in Kurla, Mumbai' },
-        { label: 'Community Programs', value: 'Anokhee Pahal · HIV Go Away · Slum Health Camps' },
-        { label: 'Healthcare Venture', value: 'Aryan Hospital & Dolphiin Healthcare LLP' }
+        { label: 'Established', value: '2003 in Kurla East, Mumbai (Expanded 2005; AMET 2006–2007)' },
+        { label: 'Community Drives', value: '1,000+ Medical Camps · Anokhee Pahal · HIV Go Away · Assam Flood Relief' },
+        { label: 'Legacy Program', value: 'GRD 10 National Awards & GRD Circle (Shri Ghanshyam Raj Narayan Dube)' }
       ]
     },
     {
       id: 'fit-india',
-      title: 'Fit India & We Doctors',
+      title: 'Fit India, Bharat Lifesaver & We Doctors',
       scrimLabel: 'READ INITIATIVES',
       image: 'assets/images/card-fit-india.jpg',
       placeholderLabel: 'Fit India, CPR Training & We Doctors',
-      eyebrow: 'PREVENTIVE WELLNESS & PHYSICIAN ADVOCACY',
+      eyebrow: 'PREVENTIVE WELLNESS · 25 LAKH+ CPR TRAINED · COVID-19 NETWORK',
       lead:
-        'From empowering citizens with life-saving CPR skills to defending frontline healthcare workers during COVID-19, Dr. Dube’s public health drives combine preparedness with physician solidarity.',
+        'Combining grassroots fitness across states with mass emergency-response literacy and tele-health infrastructure.',
       sections: [
         {
-          heading: 'Fit India Movement, Mumbai Marathon & Kurla East CPR',
+          heading: 'Bharat Lifesaver Mission (2.5M+ CPR) & Fit India Movement',
           text:
-            'Inspired by Prof. A.P.J. Abdul Kalam and recognized nationally for implementing the Fit India Movement, Dr. Dube launched Tata Mumbai Marathon fitness drives (Jan 2019), led public CPR training workshops in Kurla East, and convened the Doctors Day FitIndia Conclave.'
+            'Started in 2014 via Train India CPR, Dr. Dube’s Train-the-Trainer model has reached more than 25 lakh (2.5 million+) citizens toward raising national CPR literacy from ~2% to 25% by 2030. Highlights span FitIndia On Wheels, Fit India Cricket League (2012+), Green India plantation drives (400–500 saplings in Ayodhya), and Indian Army / Territorial Army outreach.'
         },
         {
-          heading: '“We Doctors”, Helpline Seva & 1 Million Mask Mission',
+          heading: 'Fit Maharashtra (34 Districts), Fit Kashmir & Fit Uttarakhand',
           text:
-            'Under MedscapeIndia Against Corona (fightcorona.medscapeindia.com), voluntary doctors offered phone, WhatsApp, and video Helpline Seva counseling alongside PPE mobilization and the 1 Million Mask Mission—honored in the @NamoApp Social Media Corner (5 May 2020) while advocating for the Prevention of Doctor’s Assault Bill.'
+            'Launched the 7 April 2022 Fit Maharashtra Balloon Festival at Gateway of India across 34 districts with state ministers; brought the Fit India Conclave & White Balloon Peace Release to Kashmir with the Directorate of Health Services Kashmir; and led high-altitude aid camps at Gangotri, Yamunotri, Kedarnath, and Badrinath.'
+        },
+        {
+          heading: 'We Doctors, Tele-ICU, Digi Health Card & Statue of Immunity',
+          text:
+            'Connecting specialists across 17 states during COVID-19, We Doctors launched Maharashtra’s first tech-backed Tele-ICU at Bhiwandi Hospital (Aug 2020), the We Doctors Digi Health Card, and proposals for a COVID War Memorial and the Statue of Immunity research landmark.'
         }
       ],
       facts: [
-        { label: 'Emergency & Fitness', value: 'Kurla East CPR Workshops · Tata Mumbai Marathon' },
-        { label: 'COVID-19 Response', value: 'Helpline Seva · 1M Mask Mission · fightcorona.medscapeindia.com' },
-        { label: 'Women’s Health', value: 'Million Smiles & Cancer Survivor Rehabilitation' }
+        { label: 'CPR Reach', value: '25 Lakh+ (2.5M+) Citizens Trained · Target 25% Literacy by 2030' },
+        { label: 'State Drives', value: 'Fit Maharashtra (34 Districts) · Fit Kashmir · Fit Uttarakhand' },
+        { label: 'Digital & Emergency', value: 'We Doctors (17 States) · Bhiwandi Tele-ICU · Digi Health Card' }
       ]
     },
     {
       id: 'honors-press',
-      title: 'Honors, Committees & Press',
+      title: 'Honors, #RedFlag Law & Press',
       scrimLabel: 'VIEW RECOGNITIONS',
       image: 'assets/images/card-honors-press.jpg',
       placeholderLabel: 'Awards, Dignitaries & Media Appearances',
-      eyebrow: 'ACCOLADES · GOVERNANCE · MEDIA',
+      eyebrow: 'SAFETY LEGISLATION · 100+ MPS · GLOBAL & NATIONAL HONORS',
       lead:
-        'Dr. Sunita Dube’s medical leadership and humanitarian campaigns have earned state, national, and international honors alongside advisory appointments across India’s premier medical and industry bodies.',
+        'Championing “Safe Doctors · Safe Healthcare · Safer Patients” from state honors to Parliamentary advocacy and the July 2026 National Charter.',
       sections: [
         {
-          heading: 'Selected Awards & Accolades',
+          heading: '#RedFlag Campaign, MP Forum & July 2026 National Charter',
           text:
-            'Recipientship includes the World Women Leadership Award (2016), Pride of Nation Award, Karmveer Puraskar / Nobel Laureate Doctor Award, Maharashtra Gaurav Award (2009), Uttar Pradesh Ratna (2008), and multiple Women Achiever Awards.'
+            'Leading the MP Forum for Safety of Healthcare Professionals and #RedFlag Campaign (redflagcampaign.org) with 62+ medical bodies, 8,000+ institutions, and 100+ MPs, Dr. Dube’s advocacy sparked 25–27+ Parliamentary mentions and 4 Private Members’ Bills—culminating in the 52-page Grant Thornton Bharat × MedscapeIndia Prevention of Assault National Charter & Medical Sainik framework (July 2026), aligned across 135 countries.'
         },
         {
-          heading: 'Institutional & Government Committees',
+          heading: 'Major National & International Honors',
           text:
-            'She actively contributes to the Indian Radiological and Imaging Association (IRIA), Indian Medical Association (IMA), Association of Medical Consultants (AMC), Confederation of Indian Industry (CII), Indian Merchants’ Chamber (IMC), and Government of Maharashtra panels (including the Sanjay Gandhi Niradhar Committee and Special Executive Officer appointments).'
+            'Named among the Top 10 Healthcare Reformers in India; recipient of the World Women Leadership Award (Paris, 2016), Nari Shakti Governor Award, Rashtriya Gaurav Samman, Karamveer Puraskar, Dr. Babasaheb Ambedkar Corona Warrior Award, Sarojini Naidu National Award, Great Indian Women Award (GIWA), Nation Pride Award, Pride of Nation Woman Entrepreneur Award, Global Peace Ambassador, Women of Impact, Maharashtra Gaurav (2009), and Uttar Pradesh Ratna (2008).'
         },
         {
-          heading: 'National Media & Op-Ed Coverage (2011–2026)',
+          heading: 'Advisory Committees & 23+ Years of Media',
           text:
-            'Regularly featured and published across The Times of India (TOI Voices), ET Healthworld, ANI, The Tribune, Express Healthcare, Medgate Today, Navbharat Times (NBT), India Education Diary, and Devdiscourse—covering the FitIndia 2.0 & Grant Thornton Bharat workplace violence White Paper, Red Alert De-Escalation / Medical Sainik safety architecture, and the One Nation, One Safety parliamentary campaign.'
+            'Active across IRIA, IMA, AMC, CII, IMC, International Scholastic Federation, and Maharashtra Government panels (Sanjay Gandhi Niradhara Committee & Special Executive Officer), and widely featured in The Times of India, Hindustan Times, The Indian Express, Express Healthcare, ET Healthworld, Deccan Herald, ANI, Femina, The Tribune, and Navbharat Times.'
         }
       ],
       facts: [
-        { label: 'Major Honors', value: 'World Women Leadership (2016) · Pride of Nation · Karmveer Puraskar' },
-        { label: 'State Awards', value: 'Maharashtra Gaurav (2009) · Uttar Pradesh Ratna (2008)' },
-        { label: 'National Media', value: 'TOI Voices · ET Healthworld · ANI · The Tribune · NBT · Express Healthcare' },
-        { label: 'Advisory Bodies', value: 'IRIA · IMA · AMC · CII · IMC · Govt. of Maharashtra' }
+        { label: 'Safety Coalition', value: '62+ Medical Bodies · 8,000+ Institutions · 100+ MPs · 25+ Parl. Mentions' },
+        { label: 'Top Recognitions', value: 'World Women Leadership (Paris) · Nari Shakti · Karmveer Puraskar' },
+        { label: 'Global Alignment', value: '135 Countries Aligned · Grant Thornton Bharat National Charter (2026)' },
+        { label: 'Media Coverage', value: 'TOI Voices · HT · Indian Express · Express Healthcare · Deccan Herald · ANI' }
       ]
     }
   ],
@@ -480,11 +513,11 @@ window.ARCHIVE_DATA = {
       id: 'm1',
       featured: true,
       tone: 'emerald',
-      title: 'Greeting Former President Prof. A.P.J. Abdul Kalam',
-      year: 'MedscapeIndia',
+      title: 'Greeting Former President Dr. A.P.J. Abdul Kalam',
+      year: 'Mentorship',
       category: 'Dignitary Archive',
       excerpt:
-        'Prof. A.P.J. Abdul Kalam’s encouragement inspired Dr. Dube’s nationwide CPR readiness missions and youth preventive health drives.',
+        'Mentored by Former President Dr. A.P.J. Abdul Kalam—inspiring Bharat Lifesaver CPR readiness and youth preventive health drives.',
       image: 'assets/images/mosaic-01.jpg',
       placeholderLabel: 'Meeting Prof. A.P.J. Abdul Kalam (2×2 Feature)'
     },
@@ -492,11 +525,11 @@ window.ARCHIVE_DATA = {
       id: 'm2',
       featured: false,
       tone: 'saffron',
-      title: 'Save the Girl Child Physicians Pledge',
-      year: '2011',
+      title: 'Save the Girl Child Handprint Pledge',
+      year: '2008–2012',
       category: 'Social Reform',
       excerpt:
-        'Mobilizing radiologists, gynaecologists, and general practitioners across India against female foeticide—from womb to tomb.',
+        'From Womb to Tomb across 17 Maharashtra districts—mobilising radiologists and communities for girl-child dignity.',
       image: 'assets/images/mosaic-02.jpg',
       placeholderLabel: 'Save the Girl Child Pledge'
     },
@@ -520,7 +553,7 @@ window.ARCHIVE_DATA = {
       year: 'MD Radiologist',
       category: 'Portrait',
       excerpt:
-        'MD Radiologist, Managing Director of Aryan Hospital & Dolphiin Healthcare, and Founder Chairperson of MedscapeIndia.',
+        'MD Radiologist, Managing Director of Aryan Hospital & Dolphiin Healthcare, and President of World Medical Commission (UK).',
       image: 'assets/images/mosaic-04.jpg',
       placeholderLabel: 'Formal Studio Portrait'
     },
@@ -529,10 +562,10 @@ window.ARCHIVE_DATA = {
       featured: false,
       tone: 'emerald',
       title: 'CPR Training at Kurla East, Mumbai',
-      year: 'Fit India',
+      year: 'Bharat Lifesaver',
       category: 'Preventive Health',
       excerpt:
-        'Training students and local citizens in emergency life-saving CPR under the MedscapeIndia and Fit India banners.',
+        'Training students and citizens in emergency CPR toward the 25 lakh+ Bharat Lifesaver Mission milestone.',
       image: 'assets/images/mosaic-05.jpg',
       placeholderLabel: 'CPR Training at Kurla East'
     },
@@ -568,7 +601,7 @@ window.ARCHIVE_DATA = {
       year: '2020',
       category: 'Frontline Support',
       excerpt:
-        'Frontline clinicians delivering Helpline Seva tele-counseling, PPE mobilization, and the 1 Million Mask Mission.',
+        'Frontline clinicians across 17 states delivering Tele-ICU care, PPE mobilization, and Fight Corona relief.',
       image: 'assets/images/mosaic-08.jpg',
       placeholderLabel: 'We Doctors PPE Mobilization'
     },
@@ -580,7 +613,7 @@ window.ARCHIVE_DATA = {
       year: '2020',
       category: 'Aryan Hospital',
       excerpt:
-        'Continuous emergency care in Kurla, Mumbai during the height of COVID-19—recognized on @NamoApp Social Media Corner.',
+        'Uninterrupted COVID and maternity services in Kurla East—recognized on @NamoApp Social Media Corner.',
       image: 'assets/images/mosaic-09.jpg',
       placeholderLabel: 'Aryan Hospital COVID-19 Care'
     },
@@ -588,13 +621,13 @@ window.ARCHIVE_DATA = {
       id: 'm10',
       featured: false,
       tone: 'saffron',
-      title: 'With Former President Pranab Mukherjee / Kailash Satyarthi',
-      year: 'New Delhi',
+      title: 'With His Holiness the Dalai Lama',
+      year: 'Peace & Compassion',
       category: 'Dignitary Archive',
       excerpt:
-        'Receiving national appreciation for the Save the Girl Child and ethical medical awareness movements.',
+        'International humanitarian and interfaith health dialogue with His Holiness the Dalai Lama celebrating compassionate care.',
       image: 'assets/images/mosaic-10.jpg',
-      placeholderLabel: 'With National Dignitaries'
+      placeholderLabel: 'With His Holiness the Dalai Lama'
     },
     {
       id: 'm11',
@@ -602,9 +635,9 @@ window.ARCHIVE_DATA = {
       tone: 'obsidian',
       title: '5,000-Doctor AIDS Day Rally & HIV Go Away',
       year: '2012',
-      category: 'Awareness',
+      category: 'Public Health',
       excerpt:
-        'India’s largest AIDS Day awareness march in Mumbai uniting 5,000 doctors to prevent mother-to-child transmission.',
+        'Uniting 5,000+ doctors to eliminate HIV stigma and champion mother-to-child prevention—acknowledged by NACO.',
       image: 'assets/images/mosaic-11.jpg',
       placeholderLabel: '5,000-Doctor AIDS Rally'
     },
@@ -624,49 +657,97 @@ window.ARCHIVE_DATA = {
       id: 'm13',
       featured: false,
       tone: 'saffron',
-      title: 'MedscapeIndia National Awards Gala Stage',
+      title: 'MedscapeIndia National Awards Red Carpet',
       year: 'Awards',
       category: 'MedscapeIndia',
       excerpt:
-        'Honoring clinical integrity across Allopathy, Dental, Homeopathy, Physiotherapy, Ayurveda, and Paramedical fields.',
+        'Celebrating clinical integrity and unsung heroes across 21 medical specialties on a national televised stage.',
       image: 'assets/images/mosaic-13.jpg',
-      placeholderLabel: 'MedscapeIndia Awards Stage'
+      placeholderLabel: 'MedscapeIndia Awards Red Carpet'
     },
     {
       id: 'm14',
       featured: false,
       tone: 'emerald',
-      title: 'Anokhee Pahal & AMET Volunteer Doctors',
-      year: 'Kurla, Mumbai',
+      title: 'Anokhee Pahal School & Community Outreach',
+      year: '2013 Onward',
       category: 'AMET',
       excerpt:
-        'Delivering sanitation drives, tuberculosis awareness, and free screening camps across underserved urban settlements.',
+        'Delivering preventive screenings, nutrition guidance, and girl-child education outreach across underserved communities.',
       image: 'assets/images/mosaic-14.jpg',
-      placeholderLabel: 'AMET Volunteer Team'
+      placeholderLabel: 'Anokhee Pahal Community Team'
     },
     {
       id: 'm15',
       featured: false,
       tone: 'indigo',
-      title: 'Cancer Survival Rehabilitation Art Exhibition',
-      year: 'Million Smiles',
+      title: 'Walking for Cancer Patients Aid — Million Smiles',
+      year: 'TARA Cancer AI',
       category: 'Women’s Health',
       excerpt:
-        'Empowering breast cancer survivors through art therapy, community solidarity, and preventive screening camps.',
+        'Raising breast cancer awareness, survival support, and AI-assisted early screening access under TARA Cancer & Nutrition 360.',
       image: 'assets/images/mosaic-15.jpg',
-      placeholderLabel: 'Cancer Survivor Art Exhibition'
+      placeholderLabel: 'Walking for Cancer Patients Aid'
     },
     {
       id: 'm16',
       featured: false,
       tone: 'obsidian',
-      title: '15th National Convention of GCN-India',
-      year: '2021',
-      category: 'Speaking',
+      title: 'Doctors’ Day Fit India CPR — Le Meridien, New Delhi',
+      year: 'New Delhi',
+      category: 'Bharat Lifesaver',
       excerpt:
-        'Representing ethical healthcare leadership alongside FitIndia 2.0 and the Grant Thornton Bharat workplace safety White Paper.',
+        'Leading live Fit India Train-the-Trainer CPR demonstrations alongside medical dignitaries on National Doctors’ Day.',
       image: 'assets/images/mosaic-16.jpg',
-      placeholderLabel: 'National Speaking Appearance'
+      placeholderLabel: 'Doctors Day CPR Training New Delhi'
+    },
+    {
+      id: 'm17',
+      featured: false,
+      tone: 'saffron',
+      title: 'Fit Maharashtra Statewide Launch (34 Districts)',
+      year: '7 Apr 2022',
+      category: 'Fit Maharashtra',
+      excerpt:
+        'World Health Day launch at Gateway of India alongside Maharashtra cabinet ministers championing preventive wellness across 34 districts.',
+      image: 'assets/images/mosaic-17.jpg',
+      placeholderLabel: 'Fit Maharashtra Launch Stage'
+    },
+    {
+      id: 'm18',
+      featured: false,
+      tone: 'emerald',
+      title: 'Presenting We Doctors to Union Health Minister',
+      year: '2020–2021',
+      category: 'Policy & COVID-19',
+      excerpt:
+        'Submitting We Doctors frontline findings and healthcare safety recommendations with Union Health Minister Dr. Harsh Vardhan.',
+      image: 'assets/images/mosaic-18.jpg',
+      placeholderLabel: 'With Union Health Minister Dr. Harsh Vardhan'
+    },
+    {
+      id: 'm19',
+      featured: false,
+      tone: 'obsidian',
+      title: 'Fit India Outreach with Indian Army & Territorial Army',
+      year: 'Rajasthan',
+      category: 'Defence & Fit India',
+      excerpt:
+        'Conducting preventive health and emergency readiness sessions alongside Indian Army personnel in Jaisalmer, Rajasthan.',
+      image: 'assets/images/mosaic-19.jpg',
+      placeholderLabel: 'Fit India with Indian Army'
+    },
+    {
+      id: 'm20',
+      featured: false,
+      tone: 'indigo',
+      title: '#RedFlag & Doctors’ Assault Bill Signature Drive',
+      year: '2023–2026',
+      category: 'Safe Healthcare',
+      excerpt:
+        'Uniting 62+ medical bodies, 8,000+ institutions, and 100+ MPs behind central protection law and the 2026 National Charter.',
+      image: 'assets/images/mosaic-20.jpg',
+      placeholderLabel: 'Doctors Assault Bill Signature Drive'
     }
   ],
 
@@ -674,114 +755,146 @@ window.ARCHIVE_DATA = {
     {
       id: 'medscapeindia',
       name: 'MedscapeIndia',
-      sub: '21 Medical Specialties',
+      sub: '21 Medical Bodies · Est. 2007',
       icon: 'caduceus',
       dossierId: 'medscape-awards',
-      logoImage: '' // Drop original file at assets/logos/medscapeindia.png
-    },
-    {
-      id: 'aryan-hospital',
-      name: 'Aryan Hospital',
-      sub: 'Medical Centre · Est. 2003',
-      icon: 'hospital',
-      dossierId: 'aryan-hospital',
-      logoImage: '' // Drop original file at assets/logos/aryan-hospital.png
-    },
-    {
-      id: 'amet-trust',
-      name: 'Aryan Trust (AMET)',
-      sub: 'Medical & Educational Trust',
-      icon: 'seal',
-      dossierId: 'aryan-hospital',
-      logoImage: '' // Drop original file at assets/logos/amet-trust.png
-    },
-    {
-      id: 'dolphiin-healthcare',
-      name: 'Dolphiin Healthcare',
-      sub: 'Medical Industry Solutions',
-      icon: 'pulse',
-      dossierId: 'biography',
-      logoImage: '' // Drop original file at assets/logos/dolphiin-healthcare.png
-    },
-    {
-      id: 'save-girl-child',
-      name: 'Save the Girl Child',
-      sub: 'Balshiksha · Womb to Tomb',
-      icon: 'shield',
-      dossierId: 'save-girl-child',
-      logoImage: '' // Drop original file at assets/logos/save-girl-child.png
+      logoImage: 'assets/logos/medscapeindia.png'
     },
     {
       id: 'fit-india-2',
-      name: 'Fit India 2.0',
-      sub: 'National Conclave & CPR',
+      name: '9th Fit India Conclave',
+      sub: 'FitIndia 2.0 · Doctors’ Day',
+      icon: 'flame',
+      dossierId: 'fit-india',
+      logoImage: 'assets/logos/fit-india-conclave.jpg'
+    },
+    {
+      id: 'bharat-lifesaver',
+      name: 'Bharat Lifesaver (12 Yrs)',
+      sub: '25 Lakh+ CPR · Target 25%',
+      icon: 'heart',
+      dossierId: 'fit-india',
+      logoImage: 'assets/logos/fit-india-12yr.jpg'
+    },
+    {
+      id: 'fit-maharashtra',
+      name: 'Fit Maharashtra',
+      sub: '34 Districts · Govt. Partner',
       icon: 'flame',
       dossierId: 'fit-india',
       logoImage: 'assets/logos/fit-india.png'
     },
     {
-      id: 'we-doctors',
-      name: 'We Doctors',
-      sub: 'FightCorona · Digi Health Card',
-      icon: 'heart',
+      id: 'fit-kashmir-uttarakhand',
+      name: 'Fit Kashmir & Uttarakhand',
+      sub: 'Peace · Char Dham Camps',
+      icon: 'mountain',
       dossierId: 'fit-india',
-      logoImage: '' // Drop original file at assets/logos/we-doctors.png
+      logoImage: 'assets/logos/fit-india.png'
     },
     {
-      id: 'million-smiles',
-      name: 'Million Smiles',
-      sub: 'Women’s Health & Cancer Care',
-      icon: 'ribbon',
-      dossierId: 'fit-india',
-      logoImage: '' // Drop original file at assets/logos/million-smiles.png
-    },
-    {
-      id: 'anokhee-pahal',
-      name: 'Anokhee Pahal',
-      sub: 'Sanitation & Rural Outreach',
-      icon: 'hands',
+      id: 'aryan-hospital',
+      name: 'Aryan Hospital',
+      sub: 'Kurla East · Est. 2003',
+      icon: 'hospital',
       dossierId: 'aryan-hospital',
-      logoImage: '' // Drop original file at assets/logos/anokhee-pahal.png
+      logoImage: ''
+    },
+    {
+      id: 'amet-trust',
+      name: 'Aryan Trust (AMET)',
+      sub: '1,000+ Camps · Since 2006',
+      icon: 'seal',
+      dossierId: 'aryan-hospital',
+      logoImage: ''
+    },
+    {
+      id: 'dolphiin-healthcare',
+      name: 'Dolphiin Healthcare',
+      sub: 'Diagnostic Solutions',
+      icon: 'pulse',
+      dossierId: 'biography',
+      logoImage: ''
+    },
+    {
+      id: 'save-girl-child',
+      name: 'Save the Girl Child',
+      sub: '17 Districts · Womb to Tomb',
+      icon: 'shield',
+      dossierId: 'save-girl-child',
+      logoImage: ''
     },
     {
       id: 'red-flag',
       name: '#RedFlag · Medical Sainik',
-      sub: 'One Nation, One Safety',
+      sub: '62+ Bodies · 100+ MPs',
       icon: 'flag',
       dossierId: 'honors-press',
-      logoImage: '' // Drop original file at assets/logos/red-flag.png
+      logoImage: ''
+    },
+    {
+      id: 'we-doctors',
+      name: 'We Doctors & Tele-ICU',
+      sub: '17 States · Digi Health Card',
+      icon: 'heart',
+      dossierId: 'fit-india',
+      logoImage: ''
+    },
+    {
+      id: 'fight-corona',
+      name: 'Fight Corona Relief',
+      sub: 'Patient Aid · Migrants · GiveIndia',
+      icon: 'hands',
+      dossierId: 'aryan-hospital',
+      logoImage: ''
+    },
+    {
+      id: 'tara-cancer',
+      name: 'TARA Cancer AI',
+      sub: 'Early Detection · Nutrition 360',
+      icon: 'ribbon',
+      dossierId: 'save-girl-child',
+      logoImage: ''
+    },
+    {
+      id: 'amrit-dhara',
+      name: 'Amrit Dhara',
+      sub: 'Rural Student Telemedicine',
+      icon: 'compass',
+      dossierId: 'save-girl-child',
+      logoImage: ''
+    },
+    {
+      id: 'radiology-msi',
+      name: 'Radiology MSI · Thu. Insight',
+      sub: '6,000+ Radiologists Network',
+      icon: 'pulse',
+      dossierId: 'biography',
+      logoImage: ''
+    },
+    {
+      id: 'anokhee-pahal',
+      name: 'Anokhee Pahal & Million Smiles',
+      sub: 'Slum Hygiene · Mask & Aid',
+      icon: 'hands',
+      dossierId: 'aryan-hospital',
+      logoImage: ''
+    },
+    {
+      id: 'grd-10',
+      name: 'GRD 10 Legacy Awards',
+      sub: 'Shri Ghanshyam Raj N. Dube',
+      icon: 'seal',
+      dossierId: 'aryan-hospital',
+      logoImage: ''
     },
     {
       id: 'hiv-go-away',
-      name: 'HIV Go Away',
-      sub: '5,000-Doctor AIDS Rally',
+      name: 'HIV Go Away · Statue of Immunity',
+      sub: '5,000-Doctor March · NACO',
       icon: 'globe',
       dossierId: 'aryan-hospital',
-      logoImage: '' // Drop original file at assets/logos/hiv-go-away.png
-    },
-    {
-      id: 'wellness-2030',
-      name: 'Wellness Mission 2030',
-      sub: 'Preventive Health Vision',
-      icon: 'compass',
-      dossierId: 'medscape-awards',
-      logoImage: '' // Drop original file at assets/logos/wellness-2030.png
-    },
-    {
-      id: 'doctors-anthem',
-      name: 'The Doctors’ Anthem',
-      sub: 'World’s First Medical Anthem',
-      icon: 'note',
-      dossierId: 'medscape-awards',
-      logoImage: '' // Drop original file at assets/logos/doctors-anthem.png
-    },
-    {
-      id: 'fit-india-wheels',
-      name: 'Fit India on Wheels',
-      sub: 'Fit Kids · High-Altitude Aid',
-      icon: 'mountain',
-      dossierId: 'fit-india',
-      logoImage: 'assets/logos/fit-india.png'
+      logoImage: ''
     }
   ],
 
@@ -789,7 +902,7 @@ window.ARCHIVE_DATA = {
     title: 'Archive, Media & Institutional Inquiries',
     eyebrow: 'OFFICIAL CONTACTS & AFFILIATED INSTITUTIONS',
     lead:
-      'Connect with the offices of Dr. Sunita Dube, MedscapeIndia, and the Aryan Medical & Educational Trust for archival materials, speaking invitations, medical outreach collaborations, and press inquiries.',
+      'Connect with the offices of Dr. Sunita Dube, MedscapeIndia–AMET, Aryan Hospital, and the #RedFlag Healthcare Safety Secretariat for archival materials, speaking invitations, medical outreach collaborations, and press inquiries.',
     sections: [
       {
         heading: 'Mumbai Office & Helpline',
@@ -799,19 +912,19 @@ window.ARCHIVE_DATA = {
       {
         heading: 'Official Portals & Social Channels',
         text:
-          'drsunitadube.com · medscapeindia.com · aryanhospitals.com · Instagram (@drsunitadube_official) · LinkedIn (/in/drsunitadube) · Facebook (Dr.sunita.dube.31).'
+          'drsunitadube.com · medscapeindia.com · awards.medscapeindia.com · redflagcampaign.org · aryanhospitals.com · Instagram (@drsunitadube_official & @redflag_platform) · LinkedIn (/in/drsunitadube) · X (@SunitaDube & @MedscapeIndia) · Facebook (Dr.sunita.dube.31).'
       },
       {
-        heading: 'Contributing Archival Photographs',
+        heading: 'Archive Media Status',
         text:
-          'Nine core photographs from drsunitadube.com are already loaded. Remaining optional archival slots are listed in IMAGE_CHECKLIST.md.'
+          'Populated with verified primary records and original archival photography across all 15 timeline milestones, 6 dossiers, and 20 mosaic gallery tiles.'
       }
     ],
     facts: [
       { label: 'Mumbai Office', value: '1102, Sri Krishna Complex, Andheri (West), Mumbai 400053' },
       { label: 'Telephone', value: '+91 - (022) 26740000' },
       { label: 'Instagram & LinkedIn', value: '@drsunitadube_official · /in/drsunitadube' },
-      { label: 'Facebook & Web', value: 'Dr.sunita.dube.31 · drsunitadube.com' }
+      { label: 'Portals & Advocacy', value: 'drsunitadube.com · medscapeindia.com · redflagcampaign.org' }
     ]
   },
 
@@ -820,97 +933,121 @@ window.ARCHIVE_DATA = {
       id: 'sp-1',
       platform: 'instagram',
       author: 'Dr. Sunita Dube',
-      handle: '@drsunitadube_official',
-      date: 'Pinned Highlight',
-      timestamp: '2026-11-20T10:00:00Z',
+      handle: '@redflag_platform · redflagcampaign.org',
+      date: 'National Charter 2026',
+      timestamp: '2026-12-13T01:06:00Z',
       caption:
-        'Remembering the guiding encouragement of Prof. A.P.J. Abdul Kalam—whose vision inspired our nationwide CPR readiness drives and preventive health mission across India.',
-      image: 'assets/images/mosaic-01.jpg',
-      url: 'https://www.instagram.com/drsunitadube_official/'
+        'Safe Doctors · Safe Healthcare · Safer Patients — uniting 62+ medical bodies, 8,000+ institutions, and 100+ MPs under the #RedFlag Campaign and July 2026 Grant Thornton Bharat National Charter.',
+      image: 'assets/images/mosaic-20.jpg',
+      url: 'https://www.instagram.com/redflag_platform'
     },
     {
       id: 'sp-2',
       platform: 'linkedin',
       author: 'Dr. Sunita Dube',
-      handle: 'MD Radiologist · Chairperson, MedscapeIndia',
-      date: 'Featured Update',
-      timestamp: '2026-11-18T09:30:00Z',
+      handle: '/in/drsunitadube · Public Health Policy',
+      date: 'Policy Leadership',
+      timestamp: '2026-11-28T09:30:00Z',
       caption:
-        'Leading Fit India conversations with national thought leaders—strengthening preventive wellness, community health screenings, and Wellness Mission 2030.',
-      image: 'assets/images/mosaic-07.jpg',
-      url: 'https://www.linkedin.com/in/drsunitadube/'
+        'Collaborating with Union Health Ministers Dr. Mansukh Mandaviya & Dr. Harsh Vardhan to advance preventive health policy, Tele-ICU access, and central legal protection for doctors.',
+      image: 'assets/images/mosaic-18.jpg',
+      url: 'https://www.linkedin.com/posts/drsunitadube_publichealth-publicpolicy-health-activity-7042829476686106624-NmFx'
     },
     {
       id: 'sp-3',
       platform: 'facebook',
       author: 'Dr. Sunita Dube',
-      handle: 'Dr.sunita.dube.31 · MedscapeIndia & AMET',
-      date: 'Community Drive',
-      timestamp: '2026-11-15T14:15:00Z',
+      handle: 'Fit Maharashtra · The Times of India',
+      date: '34 Districts',
+      timestamp: '2026-11-20T14:15:00Z',
       caption:
-        'Empowering young citizens with life-saving CPR training in Kurla East, Mumbai—building a CPR-ready, Fit India community together.',
-      image: 'assets/images/mosaic-05.jpg',
-      url: 'https://www.facebook.com/Dr.sunita.dube.31'
+        'Fit Maharashtra Balloon Festival launched on World Health Day at Gateway of India—spanning 34 districts with state leadership to build preventive wellness.',
+      image: 'assets/images/mosaic-17.jpg',
+      url: 'https://timesofindia.indiatimes.com/entertainment/events/mumbai/aditya-thackeray-rajesh-tope-ajit-pawar-launch-fit-maharashtra-balloon-festival-on-world-health-day/articleshow/90702412.cms'
     },
     {
       id: 'sp-4',
-      platform: 'instagram',
+      platform: 'linkedin',
       author: 'Dr. Sunita Dube',
-      handle: '@drsunitadube_official',
-      date: 'Fit India',
-      timestamp: '2026-11-10T07:00:00Z',
+      handle: 'TOI Voices · AI in Radiology',
+      date: 'Published Op-Ed',
+      timestamp: '2026-11-15T10:00:00Z',
       caption:
-        'From hospital corridors to the Tata Mumbai Marathon—fitness and preventive healthcare start with every step we take for our communities.',
-      image: 'assets/images/mosaic-03.jpg',
-      url: 'https://www.instagram.com/drsunitadube_official/'
+        'Writing in The Times of India Voices on AI in Radiology—how computer-assisted diagnostics and Radiology MSI (6,000+ radiologists) accelerate early detection across India.',
+      image: 'assets/images/mosaic-04.jpg',
+      url: 'https://timesofindia.indiatimes.com/blogs/voices/ai-in-radiology/'
     },
     {
       id: 'sp-5',
-      platform: 'linkedin',
+      platform: 'instagram',
       author: 'Dr. Sunita Dube',
-      handle: 'Managing Director, Aryan Hospital & Dolphiin Healthcare',
-      date: 'Frontline Legacy',
-      timestamp: '2026-11-05T11:20:00Z',
+      handle: 'Hindustan Times · TARA Cancer AI',
+      date: 'Breast Cancer Awareness',
+      timestamp: '2026-11-10T08:00:00Z',
       caption:
-        'Saluting the dedication of our doctors and frontline staff under the We Doctors & FightCorona initiatives—delivering Helpline Seva and 1 Million Mask outreach.',
-      image: 'assets/images/mosaic-08.jpg',
-      url: 'https://www.linkedin.com/in/drsunitadube/'
+        'With 1 in 22 urban women facing breast cancer risk, timely sonomammography and TARA Cancer AI + Nutrition 360 make early detection life-saving.',
+      image: 'assets/images/mosaic-15.jpg',
+      url: 'https://www.hindustantimes.com/lifestyle/health/expert-on-how-to-manage-breast-cancer-prevention-tips-to-keep-it-away-101671762969048.html'
     },
     {
       id: 'sp-6',
-      platform: 'facebook',
+      platform: 'linkedin',
       author: 'Dr. Sunita Dube',
-      handle: 'Dr.sunita.dube.31 · Fit India',
-      date: 'Marathon Launch',
-      timestamp: '2026-10-28T08:45:00Z',
+      handle: 'Express Healthcare · Women’s Diagnostics',
+      date: 'Featured Interview',
+      timestamp: '2026-11-04T11:20:00Z',
       caption:
-        'Launching the Tata Mumbai Marathon movement with physicians, runners, and wellness advocates committed to preventive cardiology and fitness.',
-      image: 'assets/images/mosaic-06.jpg',
-      url: 'https://www.facebook.com/Dr.sunita.dube.31'
+        'Express Healthcare feature on women’s health diagnostics coming of age—honoring mentors like Dr. A.P.J. Abdul Kalam who inspired preventive screening for every citizen.',
+      image: 'assets/images/mosaic-01.jpg',
+      url: 'https://www.expresshealthcare.in/news/diagnostics-for-womens-health-coming-of-age/438383/'
     },
     {
       id: 'sp-7',
-      platform: 'linkedin',
+      platform: 'facebook',
       author: 'Dr. Sunita Dube',
-      handle: 'MD, DMRE · Healthcare Entrepreneur',
-      date: 'Press Feature',
-      timestamp: '2026-10-20T16:00:00Z',
+      handle: 'Deccan Herald · We Doctors Tele-ICU',
+      date: '17 States Response',
+      timestamp: '2026-10-28T08:45:00Z',
       caption:
-        'Sharing clear, science-backed public health guidance in Navbharat Times—combating misinformation with practical preventive precautions.',
-      image: 'assets/images/mosaic-12.jpg',
-      url: 'https://www.linkedin.com/in/drsunitadube/'
+        'Launching Maharashtra’s first tech-backed Tele-ICU at Bhiwandi Hospital alongside the 17-state We Doctors network and Fight Corona relief drives.',
+      image: 'assets/images/mosaic-08.jpg',
+      url: 'https://www.deccanherald.com/national/west/maharashtras-first-tele-icu-unit-starts-873295.html'
     },
     {
       id: 'sp-8',
       platform: 'instagram',
       author: 'Dr. Sunita Dube',
-      handle: '@drsunitadube_official',
-      date: 'Mission',
+      handle: '@drsunitadube_official · Bharat Lifesaver',
+      date: '25 Lakh+ Trained',
+      timestamp: '2026-10-22T07:00:00Z',
+      caption:
+        'Every Citizen Can Be a Lifesaver: training over 25 lakh citizens across schools, universities, and Defence campuses toward raising India’s CPR literacy to 25% by 2030.',
+      image: 'assets/images/mosaic-16.jpg',
+      url: 'https://www.instagram.com/drsunitadube_official/'
+    },
+    {
+      id: 'sp-9',
+      platform: 'linkedin',
+      author: 'Dr. Sunita Dube',
+      handle: 'ANI News · We Doctors Digi Health Card',
+      date: 'Digital Health ID',
+      timestamp: '2026-10-18T16:00:00Z',
+      caption:
+        'Introducing the We Doctors Digi Health Card with 5,000+ doctors and advancing Wellness Mission 2030 across national thought-leadership forums.',
+      image: 'assets/images/mosaic-07.jpg',
+      url: 'https://www.aninews.in/news/business/dr-sunita-dube-introduces-we-doctors-digi-health-card20200814141711/'
+    },
+    {
+      id: 'sp-10',
+      platform: 'facebook',
+      author: 'Dr. Sunita Dube',
+      handle: 'Dr.sunita.dube.31 · Save the Girl Child',
+      date: 'Since 2008',
       timestamp: '2026-10-12T12:00:00Z',
       caption:
-        'Uniting 21 medical specialties under MedscapeIndia and Aryan Medical & Educational Trust for ethical healthcare, maternal dignity, and a healthier India.',
-      image: 'assets/images/mosaic-04.jpg',
-      url: 'https://www.instagram.com/drsunitadube_official/'
+        'From Womb to Tomb across 17 districts of Maharashtra—continuing Save the Girl Child, Anokhee Pahal slum clinics, and Amrit Dhara rural student telemedicine.',
+      image: 'assets/images/mosaic-02.jpg',
+      url: 'https://www.facebook.com/Dr.sunita.dube.31'
     }
   ]
 };
