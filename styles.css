@@ -538,10 +538,10 @@ img {
 
 @media (min-width: 992px) {
   .hero-photo {
-    top: 138px;
+    top: 158px;
     right: 0;
     width: 100%;
-    height: calc(100% - 138px);
+    height: calc(100% - 158px);
     object-fit: cover;
     object-position: 78% 12%;
   }
@@ -1114,42 +1114,7 @@ img {
   border: 1px solid #E1DDD2;
 }
 
-/* Timeline Mode Switcher & Inline Press Coverage List */
-.tl-mode-bar {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  padding: 12px 16px;
-  background-color: var(--surface-card-plate);
-  border-bottom: 1px solid var(--border-tl);
-}
-
-.tl-mode-btn {
-  padding: 7px 15px;
-  font-family: var(--font-sans);
-  font-size: 0.74rem;
-  font-weight: 700;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--accent-primary);
-  background-color: #ffffff;
-  border: 1px solid var(--border-tl);
-  cursor: pointer;
-  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
-}
-
-.tl-mode-btn:hover {
-  border-color: var(--accent-primary);
-}
-
-.tl-mode-btn.is-active {
-  background-color: var(--accent-primary);
-  border-color: var(--accent-primary);
-  color: #ffffff;
-}
-
+/* Inline Press Coverage List & Direct Article CTA */
 .tl-article-cta {
   display: inline-flex;
   align-items: center;
@@ -1363,10 +1328,10 @@ img {
   }
 }
 
-/* Lower TimelineJS Proportional Scrubber (184px) */
+/* Lower TimelineJS Proportional Scrubber (198px) */
 .tl-timenav {
   position: relative;
-  height: 184px;
+  height: 198px;
   background-color: var(--surface-timeline-nav);
   border-top: 1px solid var(--border-tl-dark);
   display: flex;
@@ -1488,8 +1453,8 @@ img {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  width: 146px;
-  height: 30px;
+  width: 154px;
+  height: 28px;
   padding: 2px 7px 2px 3px;
   background-color: #ffffff;
   border: 1px solid #D3CEC2;
@@ -1557,13 +1522,23 @@ img {
 }
 
 .tl-timemarker-flag.is-press-flag {
-  width: 152px;
-  height: 26px;
+  width: 146px;
+  height: 24px;
   padding: 2px 6px;
+  border-left: 3px solid var(--accent-secondary);
+  background-color: #FCFBF8;
 }
 
-.tl-timenav.is-press-mode {
-  height: 192px;
+.tl-press-flag-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: var(--accent-secondary);
+}
+
+.tl-timemarker.is-active .tl-press-flag-icon {
+  color: #ffffff;
 }
 
 .tl-timemarker.is-active {

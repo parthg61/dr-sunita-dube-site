@@ -45,7 +45,6 @@
   const tlTags = document.getElementById('tl-tags');
 
   const tlTrackContainer = document.getElementById('tl-track-container');
-  const tlTimenav = document.querySelector('.tl-timenav');
   const tlTimenavSlider = document.getElementById('tl-timenav-slider');
   const tlEraBands = document.getElementById('tl-era-bands');
   const tlMarkersRow = document.getElementById('tl-markers-row');
@@ -53,8 +52,6 @@
   const tlZoomIn = document.getElementById('tl-zoom-in');
   const tlZoomOut = document.getElementById('tl-zoom-out');
   const tlReset = document.getElementById('tl-reset');
-  const tlModeMilestonesBtn = document.getElementById('tl-mode-milestones');
-  const tlModePressBtn = document.getElementById('tl-mode-press');
   const tlSlidePress = document.getElementById('tl-slide-press');
   const tlSlidePressLabel = document.getElementById('tl-slide-press-label');
   const tlSlidePressList = document.getElementById('tl-slide-press-list');
@@ -75,8 +72,7 @@
   const mobileSearchInput = document.getElementById('mobile-search-input');
 
   let activeTimelineIndex = 0;
-  let timelineMode = 'milestones';
-  let zoomLevel = 1.25;
+  let zoomLevel = 1.0;
   let mosaicVisibleCount = 12;
   let lastModalTrigger = null;
 
@@ -433,18 +429,16 @@
   }
 
   const pressTimelineItems = buildPressTimelineItems();
-  if (tlModePressBtn) {
-    tlModePressBtn.textContent = `Press & Media Timeline (${pressTimelineItems.length})`;
-  }
-
-  function getActiveTimelineItems() {
-    return timelineMode === 'press' ? pressTimelineItems : data.timeline;
-  }
+  const unifiedTimelineItems = [
+    ...data.timeline.map((m) => Object.assign({}, m, { isPressArticle: false })),
+    ...pressTimelineItems
+  ].sort(
+    (a, b) => a.startYear - b.startYear || (a.isPressArticle ? 1 : 0) - (b.isPressArticle ? 1 : 0)
+  );
 
   function getCanvasWidth() {
     const viewportW = tlTrackContainer ? tlTrackContainer.clientWidth : 1680;
-    const minBase = timelineMode === 'press' ? 4200 : 1680;
-    const baseWidth = Math.max(viewportW, minBase);
+    const baseWidth = Math.max(viewportW, 4600);
     return Math.round(baseWidth * zoomLevel);
   }
 
@@ -459,7 +453,6 @@
   function renderTimelineScrubber() {
     const canvasWidth = getCanvasWidth();
     tlTimenavSlider.style.width = `${canvasWidth}px`;
-    if (tlTimenav) tlTimenav.classList.toggle('is-press-mode', timelineMode === 'press');
 
     // 1. Era background bands positioned proportionally
     tlEraBands.innerHTML = '';
@@ -476,16 +469,17 @@
       tlEraBands.appendChild(band);
     });
 
-    // 2. Proportional staggered markers across vertical rows (collision-free)
+    // 2. Proportional staggered markers across 4 collision-free rows (milestones + press articles)
     tlMarkersRow.innerHTML = '';
-    const isPress = timelineMode === 'press';
-    const items = getActiveTimelineItems();
-    const flagWidth = isPress ? 152 : 146;
-    const flagGap = isPress ? 8 : 10;
-    const rowTops = isPress ? [2, 32, 62, 92] : [4, 42, 80];
+    const rowTops = [2, 34, 66, 98];
     const rowLastRight = rowTops.map(() => -Infinity);
+    const pressGlyphSvg =
+      '<svg viewBox="0 0 16 16" width="11" height="11" aria-hidden="true"><rect x="2" y="2.5" width="12" height="11" rx="1.2" fill="none" stroke="currentColor" stroke-width="1.3"/><line x1="4.5" y1="6" x2="11.5" y2="6" stroke="currentColor" stroke-width="1.3"/><line x1="4.5" y1="8.8" x2="11.5" y2="8.8" stroke="currentColor" stroke-width="1.3"/><line x1="4.5" y1="11.4" x2="8.5" y2="11.4" stroke="currentColor" stroke-width="1.3"/></svg>';
 
-    items.forEach((item, idx) => {
+    unifiedTimelineItems.forEach((item, idx) => {
+      const isPress = Boolean(item.isPressArticle);
+      const flagWidth = isPress ? 146 : 154;
+      const flagGap = 8;
       const eraColor = (ERA_MAP[item.era] && ERA_MAP[item.era].color) || '#164E46';
       const x = yearToX(item.startYear, canvasWidth);
 
@@ -504,7 +498,7 @@
 
       const line = document.createElement('div');
       line.className = 'tl-timemarker-line';
-      const lineHeight = 124 - rowTops[chosenRow] - 2;
+      const lineHeight = 138 - rowTops[chosenRow] - 2;
       line.style.height = `${lineHeight}px`;
 
       const dot = document.createElement('div');
@@ -516,7 +510,13 @@
       flag.style.top = `${rowTops[chosenRow]}px`;
       flag.setAttribute('aria-label', `${item.dateLabel}: ${item.title}`);
 
-      if (!isPress) {
+      if (isPress) {
+        const iconSpan = document.createElement('span');
+        iconSpan.className = 'tl-press-flag-icon';
+        iconSpan.setAttribute('aria-hidden', 'true');
+        iconSpan.innerHTML = pressGlyphSvg;
+        flag.appendChild(iconSpan);
+      } else {
         const mediaBox = document.createElement('span');
         mediaBox.className = 'tl-timemarker-media';
         mediaBox.innerHTML =
@@ -571,12 +571,10 @@
       const isMajor = majorYears.has(yr);
       tick.className = 'tl-axis-tick' + (isMajor ? ' is-major' : '');
       tick.style.left = `${tickX}px`;
-      if (isMajor || isPress) {
-        const label = document.createElement('span');
-        label.className = 'tl-axis-label';
-        label.textContent = String(yr);
-        tick.appendChild(label);
-      }
+      const label = document.createElement('span');
+      label.className = 'tl-axis-label';
+      label.textContent = String(yr);
+      tick.appendChild(label);
       tlTimeaxisBar.appendChild(tick);
     }
   }
@@ -627,7 +625,7 @@
   }
 
   function setActiveTimeline(index, direction) {
-    const items = getActiveTimelineItems();
+    const items = unifiedTimelineItems;
     const total = items.length;
     if (index < 0 || index >= total) return;
 
@@ -714,31 +712,7 @@
     centerActiveMarker(true);
   }
 
-  function switchTimelineMode(nextMode) {
-    if (nextMode !== 'milestones' && nextMode !== 'press') return;
-    if (timelineMode === nextMode) return;
-    timelineMode = nextMode;
-    activeTimelineIndex = 0;
-
-    if (tlModeMilestonesBtn && tlModePressBtn) {
-      const isMilestones = timelineMode === 'milestones';
-      tlModeMilestonesBtn.classList.toggle('is-active', isMilestones);
-      tlModeMilestonesBtn.setAttribute('aria-selected', isMilestones ? 'true' : 'false');
-      tlModePressBtn.classList.toggle('is-active', !isMilestones);
-      tlModePressBtn.setAttribute('aria-selected', !isMilestones ? 'true' : 'false');
-    }
-
-    renderTimelineScrubber();
-    setActiveTimeline(0, 'next');
-  }
-
   function initTimelineInteractions() {
-    if (tlModeMilestonesBtn) {
-      tlModeMilestonesBtn.addEventListener('click', () => switchTimelineMode('milestones'));
-    }
-    if (tlModePressBtn) {
-      tlModePressBtn.addEventListener('click', () => switchTimelineMode('press'));
-    }
     if (tlPrevBtn && tlNextBtn) {
       tlPrevBtn.addEventListener('click', () => setActiveTimeline(activeTimelineIndex - 1, 'prev'));
       tlNextBtn.addEventListener('click', () => setActiveTimeline(activeTimelineIndex + 1, 'next'));
@@ -746,17 +720,17 @@
 
     if (tlZoomIn && tlZoomOut && tlReset) {
       tlZoomIn.addEventListener('click', () => {
-        zoomLevel = Math.min(2.2, Number((zoomLevel + 0.25).toFixed(2)));
+        zoomLevel = Math.min(2.0, Number((zoomLevel + 0.25).toFixed(2)));
         renderTimelineScrubber();
         centerActiveMarker(false);
       });
       tlZoomOut.addEventListener('click', () => {
-        zoomLevel = Math.max(1.0, Number((zoomLevel - 0.25).toFixed(2)));
+        zoomLevel = Math.max(0.75, Number((zoomLevel - 0.25).toFixed(2)));
         renderTimelineScrubber();
         centerActiveMarker(false);
       });
       tlReset.addEventListener('click', () => {
-        zoomLevel = 1.25;
+        zoomLevel = 1.0;
         renderTimelineScrubber();
         setActiveTimeline(0, 'prev');
       });
@@ -1573,7 +1547,7 @@
 
     const results = [];
 
-    data.timeline.forEach((item, idx) => {
+    data.timeline.forEach((item) => {
       const hay = `${item.year} ${item.title} ${item.subtitle} ${item.body} ${item.tags.join(' ')}`.toLowerCase();
       if (hay.includes(q)) {
         results.push({
@@ -1582,8 +1556,10 @@
           snippet: item.body.slice(0, 150) + '…',
           action: () => {
             closeModal(searchModal);
-            if (timelineMode !== 'milestones') switchTimelineMode('milestones');
-            setActiveTimeline(idx);
+            const targetIdx = unifiedTimelineItems.findIndex(
+              (u) => !u.isPressArticle && u.id === item.id
+            );
+            setActiveTimeline(targetIdx >= 0 ? targetIdx : 0);
             document.getElementById('timeline-section').scrollIntoView({ behavior: 'smooth' });
           }
         });
@@ -1627,10 +1603,18 @@
         results.push({
           type: `Press · ${p.publication} · ${p.year}`,
           title: p.title,
-          snippet: `Published ${p.date || p.year} — click to open external article.`,
+          snippet: `Published ${p.date || p.year} — click to view on Timeline or open article.`,
           action: () => {
             closeModal(searchModal);
-            window.open(p.url, '_blank', 'noopener');
+            const targetIdx = unifiedTimelineItems.findIndex(
+              (u) => u.isPressArticle && u.id === p.id
+            );
+            if (targetIdx >= 0) {
+              setActiveTimeline(targetIdx);
+              document.getElementById('timeline-section').scrollIntoView({ behavior: 'smooth' });
+            } else {
+              window.open(p.url, '_blank', 'noopener');
+            }
           }
         });
       }
