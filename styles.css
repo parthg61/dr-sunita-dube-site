@@ -3103,3 +3103,193 @@ img {
     padding: 20px;
   }
 }
+
+/* ==========================================================================
+   Editorial Motion System (Hero Choreography, Scroll Progress & Reveals)
+   ========================================================================== */
+.scroll-progress-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(90deg, var(--accent-primary, #176A61), #B58946);
+  transform-origin: left center;
+  transform: scaleX(0);
+  z-index: 2000;
+  pointer-events: none;
+  will-change: transform;
+}
+
+@keyframes heroPhotoSettle {
+  0% {
+    opacity: 0.72;
+    transform: scale(1.045);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes heroQuoteRise {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes heroSignatureDraw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes arrowFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(5px);
+  }
+}
+
+@keyframes modalRiseIn {
+  0% {
+    opacity: 0;
+    transform: translateY(14px) scale(0.975);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.hero-photo {
+  animation: heroPhotoSettle 1.35s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.hero-quote-wrap blockquote {
+  animation: heroQuoteRise 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.12s both;
+}
+
+.hero-signature svg path {
+  stroke-dasharray: 920;
+  stroke-dashoffset: 920;
+  animation: heroSignatureDraw 1.35s cubic-bezier(0.22, 1, 0.36, 1) 0.38s forwards;
+}
+
+.down-arrow svg {
+  animation: arrowFloat 2.8s ease-in-out infinite;
+}
+
+/* Scroll-triggered reveals */
+.reveal-on-scroll {
+  opacity: 0;
+  transform: translateY(20px);
+  transition:
+    opacity 0.72s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.72s cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+
+.reveal-on-scroll.is-revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.mosaic-tile.reveal-on-scroll {
+  transform: translateY(12px) scale(0.985);
+}
+
+.mosaic-tile.reveal-on-scroll.is-revealed {
+  transform: translateY(0) scale(1);
+}
+
+/* Refined tactile hover micro-interactions */
+.main-nav a {
+  position: relative;
+}
+
+.main-nav a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -4px;
+  height: 1px;
+  background-color: #B58946;
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.main-nav a:hover::after,
+.main-nav a.active::after {
+  transform: scaleX(1);
+}
+
+.collection-card,
+.social-card,
+.archived-site-preview {
+  transition:
+    transform 0.42s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.42s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.3s ease;
+}
+
+.collection-card:hover,
+.social-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 38px rgba(13, 21, 19, 0.14);
+}
+
+.collection-card img,
+.social-card-media img {
+  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.collection-card:hover img,
+.social-card:hover .social-card-media img {
+  transform: scale(1.045);
+}
+
+.press-archive-item {
+  transition:
+    transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.28s ease,
+    box-shadow 0.28s ease;
+}
+
+.press-archive-item:hover {
+  transform: translateX(4px);
+}
+
+.archive-modal.is-open .archive-modal-dialog {
+  animation: modalRiseIn 0.32s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scroll-progress-bar {
+    display: none;
+  }
+  .hero-photo,
+  .hero-quote-wrap blockquote,
+  .hero-signature svg path,
+  .down-arrow svg,
+  .archive-modal.is-open .archive-modal-dialog {
+    animation: none !important;
+  }
+  .hero-signature svg path {
+    stroke-dashoffset: 0;
+  }
+  .reveal-on-scroll {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
