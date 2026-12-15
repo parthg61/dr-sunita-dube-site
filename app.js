@@ -45,6 +45,7 @@
   const tlTags = document.getElementById('tl-tags');
 
   const tlTrackContainer = document.getElementById('tl-track-container');
+  const tlTimenav = document.querySelector('.tl-timenav');
   const tlTimenavSlider = document.getElementById('tl-timenav-slider');
   const tlEraBands = document.getElementById('tl-era-bands');
   const tlMarkersRow = document.getElementById('tl-markers-row');
@@ -52,6 +53,11 @@
   const tlZoomIn = document.getElementById('tl-zoom-in');
   const tlZoomOut = document.getElementById('tl-zoom-out');
   const tlReset = document.getElementById('tl-reset');
+  const tlModeMilestonesBtn = document.getElementById('tl-mode-milestones');
+  const tlModePressBtn = document.getElementById('tl-mode-press');
+  const tlSlidePress = document.getElementById('tl-slide-press');
+  const tlSlidePressLabel = document.getElementById('tl-slide-press-label');
+  const tlSlidePressList = document.getElementById('tl-slide-press-list');
 
   // Portal & Mosaic elements
   const portalGrid = document.getElementById('portal-grid');
@@ -69,6 +75,7 @@
   const mobileSearchInput = document.getElementById('mobile-search-input');
 
   let activeTimelineIndex = 0;
+  let timelineMode = 'milestones';
   let zoomLevel = 1.25;
   let mosaicVisibleCount = 12;
   let lastModalTrigger = null;
@@ -325,9 +332,119 @@
   /* --------------------------------------------------------------------------
      Band 2: Authentic Proportional TimelineJS Scrubber & Story Slider
      -------------------------------------------------------------------------- */
+  const MILESTONE_YEAR_RANGES = {
+    'aryan-hospital-2003': [2003, 2005],
+    'amet-trust-2007': [2006, 2007],
+    'save-girl-child-2008': [2008, 2008],
+    'state-honors-2009': [2009, 2010],
+    'medscapeindia-2011': [2011, 2011],
+    'aids-rally-2012': [2012, 2013],
+    'bharat-lifesaver-2014': [2014, 2015],
+    'fit-india-2016': [2016, 2017],
+    'mumbai-marathon-2019': [2018, 2019],
+    'we-doctors-2020': [2020, 2020],
+    'fit-india-conclave-2021': [2021, 2021],
+    'digi-health-2022': [2022, 2022],
+    'vigyan-bhavan-2023': [2023, 2023],
+    'red-flag-2024': [2024, 2025],
+    'fit-india-2026': [2026, 2027]
+  };
+
+  const TOPIC_LABELS = {
+    policy: 'Policy & Healthcare Budget',
+    safety: 'Doctors’ Safety & Legal Protection',
+    'womens-health': 'Women’s Health, Radiology & Early Detection',
+    'fit-india': 'Fit India & Preventive Wellness',
+    covid: 'COVID-19 Response, Tele-ICU & Digi Health',
+    profiles: 'Leadership Profiles & Columns'
+  };
+
+  function getArticlesForMilestone(milestone) {
+    const articles = Array.isArray(data.pressArchive) ? data.pressArchive : [];
+    const range = MILESTONE_YEAR_RANGES[milestone.id];
+    if (!range) return [];
+    const [minY, maxY] = range;
+    return articles.filter((a) => {
+      const y = parseInt(a.year, 10);
+      return !Number.isNaN(y) && y >= minY && y <= maxY;
+    });
+  }
+
+  function findMilestoneForYear(yearNum) {
+    const found = data.timeline.find((m) => {
+      const r = MILESTONE_YEAR_RANGES[m.id];
+      return r && yearNum >= r[0] && yearNum <= r[1];
+    });
+    return found || data.timeline[data.timeline.length - 1];
+  }
+
+  function parseArticleNumericYear(article) {
+    const y = parseInt(article.year, 10) || 2020;
+    const months = {
+      jan: 0, feb: 1, mar: 2, apr: 3, may: 4, jun: 5,
+      jul: 6, aug: 7, sep: 8, oct: 9, nov: 10, dec: 11
+    };
+    const dLow = (article.date || '').toLowerCase();
+    let mIdx = 5;
+    Object.keys(months).forEach((k) => {
+      if (dLow.includes(k)) mIdx = months[k];
+    });
+    return y + (mIdx + 0.4) / 12;
+  }
+
+  function buildPressTimelineItems() {
+    const rawArticles = Array.isArray(data.pressArchive) ? data.pressArchive : [];
+    const enriched = rawArticles.map((article, origIdx) => {
+      const numY = parseInt(article.year, 10) || 2020;
+      const baseStart = parseArticleNumericYear(article);
+      const refMilestone = findMilestoneForYear(numY);
+      return {
+        isPressArticle: true,
+        id: article.id,
+        year: article.year,
+        dateLabel: `${article.date || article.year} · ${article.publication}`,
+        startYear: baseStart,
+        origIdx,
+        era: refMilestone ? refMilestone.era : 'leadership',
+        shortTitle: article.publication,
+        title: article.title,
+        subtitle: TOPIC_LABELS[article.topic] || 'Press Coverage',
+        body: `Published in ${article.publication} (${article.date || article.year}) as part of Dr. Sunita Dube’s public health, policy, and clinical advocacy archive.`,
+        image: refMilestone ? refMilestone.image : 'assets/images/timeline-2026-fit-india-2.jpg',
+        placeholderLabel: article.publication,
+        caption: `Archival context photo (${refMilestone ? refMilestone.dateLabel : article.year}) — ${article.publication}`,
+        credit: article.publication,
+        url: article.url,
+        publication: article.publication,
+        topic: article.topic
+      };
+    });
+
+    enriched.sort((a, b) => a.startYear - b.startYear || b.origIdx - a.origIdx);
+    // Spread same-month articles gently so every timeline flag is cleanly spaced
+    const bucketCounts = {};
+    enriched.forEach((item) => {
+      const key = item.startYear.toFixed(3);
+      const count = bucketCounts[key] || 0;
+      bucketCounts[key] = count + 1;
+      item.startYear = Math.min(MAX_YEAR - 0.1, item.startYear + count * 0.045);
+    });
+    return enriched;
+  }
+
+  const pressTimelineItems = buildPressTimelineItems();
+  if (tlModePressBtn) {
+    tlModePressBtn.textContent = `Press & Media Timeline (${pressTimelineItems.length})`;
+  }
+
+  function getActiveTimelineItems() {
+    return timelineMode === 'press' ? pressTimelineItems : data.timeline;
+  }
+
   function getCanvasWidth() {
     const viewportW = tlTrackContainer ? tlTrackContainer.clientWidth : 1680;
-    const baseWidth = Math.max(viewportW, 1680);
+    const minBase = timelineMode === 'press' ? 4200 : 1680;
+    const baseWidth = Math.max(viewportW, minBase);
     return Math.round(baseWidth * zoomLevel);
   }
 
@@ -342,6 +459,7 @@
   function renderTimelineScrubber() {
     const canvasWidth = getCanvasWidth();
     tlTimenavSlider.style.width = `${canvasWidth}px`;
+    if (tlTimenav) tlTimenav.classList.toggle('is-press-mode', timelineMode === 'press');
 
     // 1. Era background bands positioned proportionally
     tlEraBands.innerHTML = '';
@@ -358,15 +476,16 @@
       tlEraBands.appendChild(band);
     });
 
-    // 2. Proportional staggered markers across 3 vertical rows (collision-free)
+    // 2. Proportional staggered markers across vertical rows (collision-free)
     tlMarkersRow.innerHTML = '';
-    const flagWidth = 146;
-    const flagGap = 10;
-    // Top offsets inside the 124px markers track (3 crisp rows)
-    const rowTops = [4, 42, 80];
-    const rowLastRight = [-Infinity, -Infinity, -Infinity];
+    const isPress = timelineMode === 'press';
+    const items = getActiveTimelineItems();
+    const flagWidth = isPress ? 152 : 146;
+    const flagGap = isPress ? 8 : 10;
+    const rowTops = isPress ? [2, 32, 62, 92] : [4, 42, 80];
+    const rowLastRight = rowTops.map(() => -Infinity);
 
-    data.timeline.forEach((item, idx) => {
+    items.forEach((item, idx) => {
       const eraColor = (ERA_MAP[item.era] && ERA_MAP[item.era].color) || '#164E46';
       const x = yearToX(item.startYear, canvasWidth);
 
@@ -385,7 +504,6 @@
 
       const line = document.createElement('div');
       line.className = 'tl-timemarker-line';
-      // Markers row height is 124px; line rises from bottom (0) up to flag top
       const lineHeight = 124 - rowTops[chosenRow] - 2;
       line.style.height = `${lineHeight}px`;
 
@@ -394,35 +512,44 @@
 
       const flag = document.createElement('button');
       flag.type = 'button';
-      flag.className = 'tl-timemarker-flag';
+      flag.className = 'tl-timemarker-flag' + (isPress ? ' is-press-flag' : '');
       flag.style.top = `${rowTops[chosenRow]}px`;
-      flag.setAttribute('aria-label', `${item.year}: ${item.title}`);
+      flag.setAttribute('aria-label', `${item.dateLabel}: ${item.title}`);
 
-      const mediaBox = document.createElement('span');
-      mediaBox.className = 'tl-timemarker-media';
-      mediaBox.innerHTML =
-        '<svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true"><rect x="2" y="3" width="12" height="10" fill="none" stroke="currentColor" stroke-width="1.3"/><circle cx="5.5" cy="6.5" r="1.1" fill="currentColor"/><path d="M3 11.5l3-3 2.3 2 1.8-1.5L13 11.5" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>';
+      if (!isPress) {
+        const mediaBox = document.createElement('span');
+        mediaBox.className = 'tl-timemarker-media';
+        mediaBox.innerHTML =
+          '<svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true"><rect x="2" y="3" width="12" height="10" fill="none" stroke="currentColor" stroke-width="1.3"/><circle cx="5.5" cy="6.5" r="1.1" fill="currentColor"/><path d="M3 11.5l3-3 2.3 2 1.8-1.5L13 11.5" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>';
 
-      const thumbImg = document.createElement('img');
-      thumbImg.src = item.image;
-      thumbImg.alt = '';
-      thumbImg.decoding = 'async';
-      thumbImg.addEventListener('load', () => {
-        mediaBox.innerHTML = '';
-        mediaBox.appendChild(thumbImg);
-      });
-      thumbImg.addEventListener('error', () => {
-        // Keep clean vector archival glyph
-      });
+        const thumbImg = document.createElement('img');
+        thumbImg.src = item.image;
+        thumbImg.alt = '';
+        thumbImg.decoding = 'async';
+        thumbImg.addEventListener('load', () => {
+          mediaBox.innerHTML = '';
+          mediaBox.appendChild(thumbImg);
+        });
+        flag.appendChild(mediaBox);
+      }
 
       const textWrap = document.createElement('span');
       textWrap.className = 'tl-timemarker-text';
       const titleSpan = document.createElement('span');
       titleSpan.className = 'tl-timemarker-title';
-      titleSpan.textContent = item.shortTitle || item.title;
+      titleSpan.textContent = isPress ? `${item.year} · ${item.publication}` : (item.shortTitle || item.title);
       textWrap.appendChild(titleSpan);
 
-      flag.appendChild(mediaBox);
+      if (!isPress) {
+        const count = getArticlesForMilestone(item).length;
+        if (count > 0) {
+          const pill = document.createElement('span');
+          pill.className = 'tl-marker-press-pill';
+          pill.textContent = `${count} press`;
+          textWrap.appendChild(pill);
+        }
+      }
+
       flag.appendChild(textWrap);
       flag.addEventListener('click', () => {
         const direction = idx >= activeTimelineIndex ? 'next' : 'prev';
@@ -444,7 +571,7 @@
       const isMajor = majorYears.has(yr);
       tick.className = 'tl-axis-tick' + (isMajor ? ' is-major' : '');
       tick.style.left = `${tickX}px`;
-      if (isMajor) {
+      if (isMajor || isPress) {
         const label = document.createElement('span');
         label.className = 'tl-axis-label';
         label.textContent = String(yr);
@@ -464,17 +591,53 @@
     });
   }
 
+  function renderTimelineInlinePress(articles, headingLabel) {
+    if (!tlSlidePress || !tlSlidePressList || !tlSlidePressLabel) return;
+    tlSlidePressList.innerHTML = '';
+    if (!articles || articles.length === 0) {
+      tlSlidePress.hidden = true;
+      return;
+    }
+    tlSlidePress.hidden = false;
+    tlSlidePressLabel.textContent = headingLabel;
+
+    articles.forEach((article) => {
+      const li = document.createElement('li');
+      li.className = 'tl-slide-press-item';
+
+      const link = document.createElement('a');
+      link.className = 'tl-slide-press-link';
+      link.href = article.url;
+      link.target = '_blank';
+      link.rel = 'noopener';
+
+      const meta = document.createElement('span');
+      meta.className = 'tl-slide-press-meta';
+      meta.textContent = `${article.publication} · ${article.date || article.year}`;
+
+      const title = document.createElement('span');
+      title.className = 'tl-slide-press-title';
+      title.textContent = `${article.title} ↗`;
+
+      link.appendChild(meta);
+      link.appendChild(title);
+      li.appendChild(link);
+      tlSlidePressList.appendChild(li);
+    });
+  }
+
   function setActiveTimeline(index, direction) {
-    const total = data.timeline.length;
+    const items = getActiveTimelineItems();
+    const total = items.length;
     if (index < 0 || index >= total) return;
 
     const dir = direction || (index >= activeTimelineIndex ? 'next' : 'prev');
     activeTimelineIndex = index;
-    const item = data.timeline[index];
+    const item = items[index];
 
     if (tlSlideViewport && dir) {
       tlSlideViewport.classList.remove('is-entering-next', 'is-entering-prev');
-      void tlSlideViewport.offsetWidth; // trigger reflow for animation
+      void tlSlideViewport.offsetWidth;
       tlSlideViewport.classList.add(dir === 'next' ? 'is-entering-next' : 'is-entering-prev');
     }
 
@@ -487,19 +650,42 @@
     tlBody.textContent = item.body;
 
     tlTags.innerHTML = '';
-    item.tags.forEach((tag) => {
-      const span = document.createElement('span');
-      span.className = 'tl-tag';
-      span.textContent = tag;
-      tlTags.appendChild(span);
-    });
+    if (item.isPressArticle) {
+      const cta = document.createElement('a');
+      cta.className = 'tl-article-cta';
+      cta.href = item.url;
+      cta.target = '_blank';
+      cta.rel = 'noopener';
+      cta.textContent = `Read Full Article (${item.publication}) ↗`;
+      tlTags.appendChild(cta);
 
-    // Update adjacent prev/next buttons
+      const siblings = (data.pressArchive || []).filter(
+        (a) => a.year === item.year && a.id !== item.id
+      );
+      renderTimelineInlinePress(
+        siblings,
+        siblings.length > 0 ? `More Press from ${item.year} (${siblings.length})` : ''
+      );
+    } else {
+      (item.tags || []).forEach((tag) => {
+        const span = document.createElement('span');
+        span.className = 'tl-tag';
+        span.textContent = tag;
+        tlTags.appendChild(span);
+      });
+
+      const periodArticles = getArticlesForMilestone(item);
+      renderTimelineInlinePress(
+        periodArticles,
+        periodArticles.length > 0 ? `Media Coverage from This Period (${periodArticles.length})` : ''
+      );
+    }
+
     if (index > 0) {
-      const prev = data.timeline[index - 1];
+      const prev = items[index - 1];
       tlPrevBtn.disabled = false;
       tlPrevTitle.textContent = prev.title;
-      tlPrevDate.textContent = prev.year;
+      tlPrevDate.textContent = prev.isPressArticle ? `${prev.year} · ${prev.publication}` : prev.year;
     } else {
       tlPrevBtn.disabled = true;
       tlPrevTitle.textContent = '';
@@ -507,17 +693,16 @@
     }
 
     if (index < total - 1) {
-      const next = data.timeline[index + 1];
+      const next = items[index + 1];
       tlNextBtn.disabled = false;
       tlNextTitle.textContent = next.title;
-      tlNextDate.textContent = next.year;
+      tlNextDate.textContent = next.isPressArticle ? `${next.year} · ${next.publication}` : next.year;
     } else {
       tlNextBtn.disabled = true;
       tlNextTitle.textContent = '';
       tlNextDate.textContent = '';
     }
 
-    // Highlight active scrubber marker
     const markers = tlMarkersRow.querySelectorAll('.tl-timemarker');
     markers.forEach((m, i) => {
       const isActive = i === index;
@@ -529,7 +714,31 @@
     centerActiveMarker(true);
   }
 
+  function switchTimelineMode(nextMode) {
+    if (nextMode !== 'milestones' && nextMode !== 'press') return;
+    if (timelineMode === nextMode) return;
+    timelineMode = nextMode;
+    activeTimelineIndex = 0;
+
+    if (tlModeMilestonesBtn && tlModePressBtn) {
+      const isMilestones = timelineMode === 'milestones';
+      tlModeMilestonesBtn.classList.toggle('is-active', isMilestones);
+      tlModeMilestonesBtn.setAttribute('aria-selected', isMilestones ? 'true' : 'false');
+      tlModePressBtn.classList.toggle('is-active', !isMilestones);
+      tlModePressBtn.setAttribute('aria-selected', !isMilestones ? 'true' : 'false');
+    }
+
+    renderTimelineScrubber();
+    setActiveTimeline(0, 'next');
+  }
+
   function initTimelineInteractions() {
+    if (tlModeMilestonesBtn) {
+      tlModeMilestonesBtn.addEventListener('click', () => switchTimelineMode('milestones'));
+    }
+    if (tlModePressBtn) {
+      tlModePressBtn.addEventListener('click', () => switchTimelineMode('press'));
+    }
     if (tlPrevBtn && tlNextBtn) {
       tlPrevBtn.addEventListener('click', () => setActiveTimeline(activeTimelineIndex - 1, 'prev'));
       tlNextBtn.addEventListener('click', () => setActiveTimeline(activeTimelineIndex + 1, 'next'));
@@ -1373,6 +1582,7 @@
           snippet: item.body.slice(0, 150) + '…',
           action: () => {
             closeModal(searchModal);
+            if (timelineMode !== 'milestones') switchTimelineMode('milestones');
             setActiveTimeline(idx);
             document.getElementById('timeline-section').scrollIntoView({ behavior: 'smooth' });
           }
