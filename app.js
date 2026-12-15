@@ -73,7 +73,7 @@
 
   let activeTimelineIndex = 0;
   let zoomLevel = 1.0;
-  let mosaicVisibleCount = 12;
+  let mosaicVisibleCount = data.mosaic.length;
   let lastModalTrigger = null;
 
   /* --------------------------------------------------------------------------
@@ -990,16 +990,10 @@
       const inner = document.createElement('div');
       inner.className = 'mosaic-tile-inner';
 
-      // Front face (Photo + badge + hover caption)
+      // Front face (Photo + hover caption)
       const front = document.createElement('div');
       front.className = 'mosaic-face mosaic-face-front';
       mountArchivalImage(front, item.image, item.title, item.placeholderLabel);
-
-      const badge = document.createElement('span');
-      badge.className = 'mosaic-tile-badge';
-      badge.setAttribute('aria-hidden', 'true');
-      badge.innerHTML =
-        '<svg viewBox="0 0 24 24" width="13" height="13"><rect x="3" y="3" width="18" height="18" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/></svg>';
 
       const hover = document.createElement('div');
       hover.className = 'mosaic-tile-hover';
@@ -1007,7 +1001,6 @@
       hover.querySelector('small').textContent = `${item.category} · ${item.year}`;
       hover.querySelector('strong').textContent = item.title;
 
-      front.appendChild(badge);
       front.appendChild(hover);
 
       // Back face (Windows Live-Tile archival card)

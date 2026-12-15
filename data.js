@@ -707,6 +707,18 @@ window.ARCHIVE_DATA = {
         'World Health Day balloon release at Mumbai’s Gateway of India inspiring preventive fitness across 34 districts.',
       image: 'assets/images/mosaic-01.jpg',
       placeholderLabel: 'Fit Maharashtra Gateway of India Gatherings'
+    },
+    {
+      id: 'm18',
+      featured: false,
+      tone: 'saffron',
+      title: 'Assam Flood Relief Coordination',
+      year: 'Disaster Aid',
+      category: 'Humanitarian Relief',
+      excerpt:
+        'Coordinating emergency medicines, relief packets, and volunteer medical support for flood-affected families in Assam.',
+      image: 'assets/images/mosaic-17.jpg',
+      placeholderLabel: 'Assam Flood Relief Coordination'
     }
   ],
 
