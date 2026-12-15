@@ -508,13 +508,13 @@ window.ARCHIVE_DATA = {
       id: 'm1',
       featured: true,
       tone: 'emerald',
-      title: 'Fit Maharashtra Launch — Gateway of India',
-      year: '7 Apr 2022',
-      category: 'Statewide Wellness',
+      title: 'Greeting Former President Dr. A.P.J. Abdul Kalam',
+      year: '2016',
+      category: 'Dignitary Archive',
       excerpt:
-        'World Health Day balloon release at Mumbai’s Gateway of India inspiring preventive fitness across 34 districts.',
-      image: 'assets/images/mosaic-01.jpg',
-      placeholderLabel: 'Fit Maharashtra Gateway of India Gatherings (2×2 Feature)'
+        'Mentored by Former President Dr. A.P.J. Abdul Kalam—inspiring the Bharat Lifesaver CPR mission and youth preventive health drives.',
+      image: 'assets/images/timeline-2016-fit-india-cpr.jpg',
+      placeholderLabel: 'With Former President Dr. A.P.J. Abdul Kalam (2×2 Feature)'
     },
     {
       id: 'm2',
@@ -695,6 +695,18 @@ window.ARCHIVE_DATA = {
         'Teaching rhythmic chest compressions directly from the conclave stage so every citizen can save a life.',
       image: 'assets/images/mosaic-16.jpg',
       placeholderLabel: 'Live Audience CPR Demonstration'
+    },
+    {
+      id: 'm17',
+      featured: false,
+      tone: 'emerald',
+      title: 'Fit Maharashtra Launch — Gateway of India',
+      year: '7 Apr 2022',
+      category: 'Statewide Wellness',
+      excerpt:
+        'World Health Day balloon release at Mumbai’s Gateway of India inspiring preventive fitness across 34 districts.',
+      image: 'assets/images/mosaic-01.jpg',
+      placeholderLabel: 'Fit Maharashtra Gateway of India Gatherings'
     }
   ],
 

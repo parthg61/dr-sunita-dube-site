@@ -417,13 +417,23 @@
     });
 
     enriched.sort((a, b) => a.startYear - b.startYear || b.origIdx - a.origIdx);
-    // Spread same-month articles gently so every timeline flag is cleanly spaced
-    const bucketCounts = {};
+    // Spread same-year articles evenly inside their own calendar year so none bleed into the next year
+    const byYear = {};
     enriched.forEach((item) => {
-      const key = item.startYear.toFixed(3);
-      const count = bucketCounts[key] || 0;
-      bucketCounts[key] = count + 1;
-      item.startYear = Math.min(MAX_YEAR - 0.1, item.startYear + count * 0.045);
+      const y = Math.floor(item.startYear);
+      if (!byYear[y]) byYear[y] = [];
+      byYear[y].push(item);
+    });
+    Object.keys(byYear).forEach((yk) => {
+      const y = Number(yk);
+      const list = byYear[yk];
+      if (list.length === 1) {
+        list[0].startYear = Math.min(y + 0.85, Math.max(y + 0.15, list[0].startYear));
+      } else {
+        list.forEach((item, i) => {
+          item.startYear = y + 0.08 + (i / (list.length - 1)) * 0.84;
+        });
+      }
     });
     return enriched;
   }
@@ -436,6 +446,26 @@
     (a, b) => a.startYear - b.startYear || (a.isPressArticle ? 1 : 0) - (b.isPressArticle ? 1 : 0)
   );
 
+  // Dynamic density-weighted timeline scale: compresses empty years & expands dense years
+  const SCALE_MIN_Y = 2002;
+  const SCALE_MAX_Y = 2028;
+  const yearScaleStops = (() => {
+    const counts = {};
+    for (let y = SCALE_MIN_Y; y < SCALE_MAX_Y; y += 1) counts[y] = 0;
+    unifiedTimelineItems.forEach((item) => {
+      const y = Math.max(SCALE_MIN_Y, Math.min(SCALE_MAX_Y - 1, Math.floor(item.startYear)));
+      counts[y] += 1;
+    });
+    const stops = [0];
+    let total = 0;
+    for (let y = SCALE_MIN_Y; y < SCALE_MAX_Y; y += 1) {
+      const weight = 0.6 + 0.95 * counts[y];
+      total += weight;
+      stops.push(total);
+    }
+    return { stops, total };
+  })();
+
   function getCanvasWidth() {
     const viewportW = tlTrackContainer ? tlTrackContainer.clientWidth : 1680;
     const baseWidth = Math.max(viewportW, 4600);
@@ -446,7 +476,13 @@
     const padLeft = 28;
     const padRight = 172;
     const usable = Math.max(400, canvasWidth - padLeft - padRight);
-    const ratio = (year - MIN_YEAR) / YEAR_SPAN;
+    const clamped = Math.max(SCALE_MIN_Y, Math.min(SCALE_MAX_Y - 0.001, year));
+    const idx = Math.floor(clamped) - SCALE_MIN_Y;
+    const frac = clamped - Math.floor(clamped);
+    const startW = yearScaleStops.stops[idx];
+    const endW = yearScaleStops.stops[idx + 1];
+    const interp = startW + frac * (endW - startW);
+    const ratio = interp / yearScaleStops.total;
     return Math.round(padLeft + ratio * usable);
   }
 
@@ -562,19 +598,23 @@
       tlMarkersRow.appendChild(marker);
     });
 
-    // 3. Proportional chronological year ticks along the bottom axis
+    // 3. Proportional chronological year ticks along the bottom axis (collision-free labels)
     tlTimeaxisBar.innerHTML = '';
     const majorYears = new Set([2003, 2006, 2009, 2012, 2015, 2018, 2021, 2024, 2026]);
+    let lastLabelRight = -Infinity;
     for (let yr = 2003; yr <= 2026; yr += 1) {
       const tickX = yearToX(yr, canvasWidth);
       const tick = document.createElement('div');
       const isMajor = majorYears.has(yr);
       tick.className = 'tl-axis-tick' + (isMajor ? ' is-major' : '');
       tick.style.left = `${tickX}px`;
-      const label = document.createElement('span');
-      label.className = 'tl-axis-label';
-      label.textContent = String(yr);
-      tick.appendChild(label);
+      if (tickX >= lastLabelRight) {
+        const label = document.createElement('span');
+        label.className = 'tl-axis-label';
+        label.textContent = String(yr);
+        tick.appendChild(label);
+        lastLabelRight = tickX + 42;
+      }
       tlTimeaxisBar.appendChild(tick);
     }
   }
