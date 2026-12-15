@@ -111,13 +111,17 @@
     <!-- Band 1: Full-Viewport Editorial Hero -->
     <section id="hero" class="hero-section" aria-label="Featured Portrait and Mission Statement">
       <div class="hero-media">
-        <img
-          id="hero-img"
-          src="assets/images/hero-portrait.jpg"
-          alt="Archival portrait of Dr. Sunita Dube"
-          class="hero-photo"
-          decoding="async"
-        />
+        <picture class="hero-picture">
+          <source media="(max-width: 560px)" srcset="assets/images/hero-portrait-mobile.jpg" />
+          <source media="(max-width: 991px)" srcset="assets/images/hero-portrait-tablet.jpg" />
+          <img
+            id="hero-img"
+            src="assets/images/hero-portrait.jpg"
+            alt="Archival portrait of Dr. Sunita Dube"
+            class="hero-photo"
+            decoding="async"
+          />
+        </picture>
         <div class="hero-placeholder-overlay" id="hero-placeholder" aria-hidden="true">
           <div class="placeholder-frame">
             <span class="placeholder-kicker">RIGHT-WEIGHTED HERO PHOTOGRAPH SLOT</span>
