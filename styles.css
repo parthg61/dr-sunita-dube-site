@@ -78,12 +78,15 @@ a:hover {
 }
 
 #anchor-section,
+#impact-ledger,
 #initiatives-marquee,
 #timeline-section,
 #collections,
 #gallery,
 #social-gallery,
-#medscape-banner {
+#press-archive,
+#medscape-banner,
+#footer-contact {
   scroll-margin-top: 136px;
 }
 

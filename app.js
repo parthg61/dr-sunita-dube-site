@@ -182,10 +182,13 @@
   function initScrollSpy() {
     if (!('IntersectionObserver' in window) || !mainMenu) return;
     const sectionMap = [
+      { id: 'initiatives-marquee', href: '#initiatives-marquee' },
       { id: 'timeline-section', href: '#timeline-section' },
       { id: 'collections', href: '#collections' },
       { id: 'gallery', href: '#gallery' },
-      { id: 'medscape-banner', href: '#medscape-banner' }
+      { id: 'press-archive', href: '#press-archive' },
+      { id: 'medscape-banner', href: '#medscape-banner' },
+      { id: 'footer-contact', href: '#footer-contact' }
     ];
 
     const navLinks = Array.from(mainMenu.querySelectorAll('a'));
