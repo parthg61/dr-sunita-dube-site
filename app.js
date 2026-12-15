@@ -869,6 +869,8 @@
         return '<svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-4 1.7-4 4v2H7v4h3v6h4v-6h3l.6-4H14V8c0-.6.3-1 1-1z" fill="currentColor"/></svg>';
       case 'linkedin':
         return '<svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true"><path d="M6.5 8.5A1.8 1.8 0 1 1 6.5 5a1.8 1.8 0 0 1 0 3.5zM5 10h3v9H5v-9zm5.5 0h2.9v1.3h.1c.5-.8 1.5-1.6 3-1.6 3 0 3.5 1.9 3.5 4.4V19h-3v-4.2c0-1.1 0-2.4-1.5-2.4s-1.7 1.1-1.7 2.3V19h-3v-9z" fill="currentColor"/></svg>';
+      case 'press':
+        return '<svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><line x1="7" y1="9" x2="17" y2="9" stroke="currentColor" stroke-width="2"/><line x1="7" y1="13" x2="17" y2="13" stroke="currentColor" stroke-width="2"/><line x1="7" y1="17" x2="12" y2="17" stroke="currentColor" stroke-width="2"/></svg>';
       default:
         return '';
     }
@@ -907,7 +909,7 @@
           item.image ||
           item.enclosure?.link ||
           item.attachments?.[0]?.url ||
-          'assets/images/mosaic-04.jpg';
+          'assets/images/card-biography.jpg';
         const rawTime = item.timestamp || item.source_created_at || item.date_published || item.pubDate || '';
         const profiles = (window.SOCIAL_FEED_CONFIG && window.SOCIAL_FEED_CONFIG.profiles) || {};
         return {
@@ -995,7 +997,7 @@
         link.target = '_blank';
         link.rel = 'noopener';
         const labelPlatform = post.platform.charAt(0).toUpperCase() + post.platform.slice(1);
-        link.textContent = `View on ${labelPlatform} ↗`;
+        link.textContent = post.ctaLabel || (post.platform === 'press' ? 'Read Article ↗' : `View on ${labelPlatform} ↗`);
 
         body.appendChild(meta);
         body.appendChild(handle);
@@ -1210,7 +1212,7 @@
     mountArchivalImage(mediaEl, item.image, item.title, item.placeholderLabel);
     document.getElementById('lightbox-meta').textContent = `${item.category} · ${item.year}`;
     document.getElementById('lightbox-title').textContent = item.title;
-    document.getElementById('lightbox-filename').textContent = `Photo file: ${item.image}`;
+    document.getElementById('lightbox-filename').textContent = item.excerpt || '';
     openModal(lightboxModal, triggerEl);
   }
 
