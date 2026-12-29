@@ -195,9 +195,9 @@ img {
 
 .site-header.shrink {
   top: 0;
-  background-color: #0D1513;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
-  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
+  background-color: #12231E;
+  border-bottom: 1px solid rgba(201, 164, 92, 0.25);
+  box-shadow: 0 6px 22px rgba(10, 20, 17, 0.42);
 }
 
 .header-top-row {
@@ -618,19 +618,19 @@ img {
   background:
     linear-gradient(
       180deg,
-      #0D1513 0%,
-      #0D1513 20%,
-      rgba(13, 21, 19, 0.45) 28%,
-      rgba(13, 21, 19, 0) 40%
+      #12231E 0%,
+      #12231E 20%,
+      rgba(18, 35, 30, 0.48) 28%,
+      rgba(18, 35, 30, 0) 40%
     ),
     linear-gradient(
       90deg,
-      #0D1513 0%,
-      #0D1513 48%,
-      rgba(13, 21, 19, 0.72) 56%,
-      rgba(13, 21, 19, 0.12) 72%,
-      rgba(13, 21, 19, 0.18) 95%,
-      #0D1513 98%
+      #12231E 0%,
+      #12231E 50%,
+      rgba(18, 35, 30, 0.78) 59%,
+      rgba(18, 35, 30, 0.14) 74%,
+      rgba(18, 35, 30, 0.22) 95%,
+      #12231E 99%
     );
   pointer-events: none;
 }
@@ -980,7 +980,7 @@ img {
 .timeline-story-slider {
   position: relative;
   min-height: 535px;
-  background-color: #ffffff;
+  background-color: #FAF9F5;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -1735,9 +1735,9 @@ img {
    Band 4: Full-Bleed Windows Live-Tile Archival Photo Mosaic
    ========================================================================== */
 .mosaic-section {
-  padding-top: 16px;
+  padding-top: 28px;
   padding-bottom: 64px;
-  background-color: #ffffff;
+  background-color: #FAF9F5;
   overflow: hidden;
 }
 
@@ -1867,19 +1867,19 @@ img {
 }
 
 .mosaic-face-back.tone-emerald {
-  background: linear-gradient(155deg, #164E46 0%, #0F3A34 100%);
+  background: linear-gradient(155deg, #1C4A3E 0%, #122F27 100%);
 }
 
 .mosaic-face-back.tone-obsidian {
-  background: linear-gradient(155deg, #1A2824 0%, #0D1513 100%);
+  background: linear-gradient(155deg, #12231E 0%, #0B1713 100%);
 }
 
 .mosaic-face-back.tone-saffron {
-  background: linear-gradient(155deg, #9A5413 0%, #733C0A 100%);
+  background: linear-gradient(155deg, #8D6B2A 0%, #634918 100%);
 }
 
 .mosaic-face-back.tone-indigo {
-  background: linear-gradient(155deg, #4B3F72 0%, #342B52 100%);
+  background: linear-gradient(155deg, #254A52 0%, #183138 100%);
 }
 
 .mosaic-back-eyebrow {
@@ -2709,13 +2709,13 @@ img {
 .banner-preview-card {
   position: relative;
   width: 290px;
-  height: 108px;
-  margin-top: -31px;
+  height: 100px;
+  margin-top: 0;
   flex-shrink: 0;
-  background: #ffffff;
-  border: 3px solid #ffffff;
-  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
-  transform: rotate(-1.6deg);
+  background: #FAF9F5;
+  border: 2px solid rgba(201, 164, 92, 0.72);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.25);
+  transform: rotate(-1deg);
   overflow: hidden;
   transition: transform 0.25s ease;
 }
@@ -3935,10 +3935,79 @@ img {
 
 .impact-stat-label {
   color: #1C4A3E;
+  min-height: 2.55em;
 }
 
 .impact-stat-sub {
   color: #5F726A;
+}
+
+/* Audit polish: portrait framing, hero breathing room, timeline axis & mobile filters */
+.mosaic-face-front img,
+.portal-card img {
+  object-position: center 18%;
+}
+
+@media (min-width: 992px) {
+  .down-arrow {
+    bottom: 54px;
+  }
+  .hero-caption {
+    max-width: 680px;
+    white-space: nowrap;
+  }
+  .tl-timenav {
+    height: 214px;
+  }
+}
+
+.portal-card h2,
+.portal-card-label {
+  min-height: 2.5em;
+  display: flex;
+  align-items: center;
+}
+
+.social-profile-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+}
+
+.copyright-legal {
+  display: inline-block;
+  margin-top: 6px;
+  font-size: 0.78rem;
+  color: rgba(201, 164, 92, 0.88);
+}
+
+.footer-site .social-icons a {
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.footer-site .social-icons a:hover svg {
+  color: #12231E;
+}
+
+@media (max-width: 600px) {
+  .press-topic-filters,
+  .social-filters {
+    flex-wrap: wrap;
+    overflow-x: visible;
+    gap: 6px;
+  }
+  .press-topic-btn,
+  .social-filter-btn {
+    font-size: 0.68rem;
+    padding: 6px 10px;
+    min-height: 34px;
+  }
 }
 
 .impact-secondary-strip {

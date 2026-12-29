@@ -192,15 +192,29 @@
     ];
 
     const navLinks = Array.from(mainMenu.querySelectorAll('a'));
+    const clearActiveAtTop = () => {
+      if ((window.scrollY || window.pageYOffset) < 180) {
+        navLinks.forEach((a) => a.classList.remove('is-current'));
+      }
+    };
+    window.addEventListener('scroll', clearActiveAtTop, { passive: true });
+    clearActiveAtTop();
 
     const observer = new IntersectionObserver(
       (entries) => {
+        if ((window.scrollY || window.pageYOffset) < 180) return;
         entries.forEach((entry) => {
           if (!entry.isIntersecting) return;
           const match = sectionMap.find((s) => s.id === entry.target.id);
           if (!match) return;
+          let highlightedOne = false;
           navLinks.forEach((a) => {
-            const isMatch = a.getAttribute('href') === match.href && !a.dataset.openDossier && !a.dataset.openContact;
+            const isMatch =
+              !highlightedOne &&
+              a.getAttribute('href') === match.href &&
+              !a.dataset.openDossier &&
+              !a.dataset.openContact;
+            if (isMatch) highlightedOne = true;
             a.classList.toggle('is-current', isMatch);
           });
         });
