@@ -4,30 +4,32 @@
    ========================================================================== */
 
 :root {
-  --bg-page: #ffffff;
-  --surface-card-plate: #F7F4EE;
-  --surface-footer: #F1EFEA;
-  --surface-timeline-nav: #EFECE6;
-  --surface-search: #23302D;
-  --surface-search-hover: #1A2523;
-  --surface-placeholder: #EAE6DC;
-  --surface-placeholder-dark: #151F1C;
+  /* Botanical Sage & Champagne — Serene Editorial Wellness Palette */
+  --bg-page: #FAF9F5;
+  --surface-card-plate: #ECF2EE;
+  --surface-footer: #12231E;
+  --surface-timeline-nav: #E6EDE8;
+  --surface-search: #1F352E;
+  --surface-search-hover: #172822;
+  --surface-placeholder: #E3EAE5;
+  --surface-placeholder-dark: #12231E;
 
-  --ink-body: #3A3D3B;
-  --ink-card: #18201E;
-  --ink-muted: #66665C;
-  --ink-white: #ffffff;
+  --ink-body: #4A5D56;
+  --ink-card: #182923;
+  --ink-muted: #5F726A;
+  --ink-white: #FAF9F5;
 
-  --accent-primary: #164E46;
-  --accent-primary-hover: #0F3A34;
-  --accent-secondary: #9A5413;
-  --accent-secondary-soft: #C8843B;
-  --accent-indigo: #4B3F72;
+  --accent-primary: #1C4A3E;
+  --accent-primary-hover: #13362D;
+  --accent-secondary: #9F7A35;
+  --accent-secondary-soft: #C9A45C;
+  --accent-terracotta: #C97B6B;
+  --accent-indigo: #3B5B64;
 
-  --border-header: #5E6B67;
-  --border-scrim: #DFD8C8;
-  --border-tl: #E2DDD2;
-  --border-tl-dark: #D2CCC0;
+  --border-header: #566E66;
+  --border-scrim: #DDD6C5;
+  --border-tl: #D9E2DC;
+  --border-tl-dark: #C3D0C8;
 
   --font-serif: 'Merriweather', Georgia, serif;
   --font-sans: 'Source Sans Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
@@ -3620,5 +3622,465 @@ img {
 
   .modal-dialog {
     max-height: 92vh;
+  }
+}
+
+/* ==========================================================================
+   Botanical Sage & Champagne — Alive Atmosphere & Motion Upgrade
+   ========================================================================== */
+
+/* Hero: Forest Charcoal sanctuary with drifting aurora orbs, bokeh & ECG line */
+.hero-section {
+  background-color: #12231E;
+}
+
+.hero-aurora {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.hero-aurora-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+  opacity: 0.42;
+  will-change: transform;
+}
+
+.hero-aurora-orb.orb-1 {
+  width: 52vw;
+  height: 52vw;
+  max-width: 680px;
+  max-height: 680px;
+  top: -12%;
+  left: -10%;
+  background: radial-gradient(circle, rgba(28, 74, 62, 0.95) 0%, rgba(18, 35, 30, 0) 72%);
+  animation: auroraDriftA 18s ease-in-out infinite alternate;
+}
+
+.hero-aurora-orb.orb-2 {
+  width: 38vw;
+  height: 38vw;
+  max-width: 520px;
+  max-height: 520px;
+  top: 18%;
+  right: 8%;
+  background: radial-gradient(circle, rgba(201, 164, 92, 0.48) 0%, rgba(18, 35, 30, 0) 70%);
+  animation: auroraDriftB 22s ease-in-out infinite alternate;
+}
+
+.hero-aurora-orb.orb-3 {
+  width: 30vw;
+  height: 30vw;
+  max-width: 400px;
+  max-height: 400px;
+  bottom: -8%;
+  left: 34%;
+  background: radial-gradient(circle, rgba(201, 123, 107, 0.3) 0%, rgba(18, 35, 30, 0) 72%);
+  animation: auroraDriftC 20s ease-in-out infinite alternate;
+}
+
+@keyframes auroraDriftA {
+  0% { transform: translate(0, 0) scale(1); }
+  100% { transform: translate(60px, 40px) scale(1.12); }
+}
+
+@keyframes auroraDriftB {
+  0% { transform: translate(0, 0) scale(1); }
+  100% { transform: translate(-50px, 32px) scale(1.15); }
+}
+
+@keyframes auroraDriftC {
+  0% { transform: translate(0, 0) scale(1); }
+  100% { transform: translate(36px, -36px) scale(1.08); }
+}
+
+.hero-bokeh {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.hero-bokeh-dot {
+  position: absolute;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(232, 206, 148, 0.75) 0%, rgba(201, 164, 92, 0) 70%);
+  animation: bokehFloat 14s ease-in-out infinite;
+}
+
+.hero-bokeh-dot.b1 { width: 10px; height: 10px; left: 12%; top: 72%; animation-duration: 13s; }
+.hero-bokeh-dot.b2 { width: 14px; height: 14px; left: 26%; top: 58%; animation-duration: 16s; animation-delay: -4s; }
+.hero-bokeh-dot.b3 { width: 8px; height: 8px; left: 44%; top: 76%; animation-duration: 12s; animation-delay: -2s; }
+.hero-bokeh-dot.b4 { width: 12px; height: 12px; left: 56%; top: 32%; animation-duration: 17s; animation-delay: -6s; }
+.hero-bokeh-dot.b5 { width: 9px; height: 9px; left: 84%; top: 64%; animation-duration: 15s; animation-delay: -3s; }
+.hero-bokeh-dot.b6 { width: 16px; height: 16px; left: 68%; top: 82%; animation-duration: 19s; animation-delay: -8s; }
+
+@keyframes bokehFloat {
+  0%, 100% { transform: translateY(0) scale(0.9); opacity: 0.25; }
+  50% { transform: translateY(-38px) scale(1.2); opacity: 0.7; }
+}
+
+.hero-halo-ring {
+  position: absolute;
+  right: 9%;
+  top: 24%;
+  width: min(46vw, 560px);
+  height: min(46vw, 560px);
+  border-radius: 50%;
+  border: 1px solid rgba(201, 164, 92, 0.28);
+  box-shadow: 0 0 80px rgba(201, 164, 92, 0.14);
+  pointer-events: none;
+  z-index: 1;
+  animation: haloPulse 6.5s ease-in-out infinite;
+}
+
+@keyframes haloPulse {
+  0%, 100% { transform: scale(0.97); opacity: 0.45; }
+  50% { transform: scale(1.04); opacity: 0.85; }
+}
+
+.hero-picture {
+  position: relative;
+  z-index: 2;
+}
+
+.hero-ecg-line {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 44px;
+  z-index: 4;
+  pointer-events: none;
+  opacity: 0.75;
+}
+
+.hero-ecg-path {
+  stroke-dasharray: 1600;
+  stroke-dashoffset: 1600;
+  animation: ecgPulseDraw 5.5s ease-in-out infinite;
+}
+
+@keyframes ecgPulseDraw {
+  0% { stroke-dashoffset: 1600; opacity: 0.25; }
+  45% { stroke-dashoffset: 0; opacity: 0.95; }
+  75% { stroke-dashoffset: 0; opacity: 0.6; }
+  100% { stroke-dashoffset: -1600; opacity: 0.25; }
+}
+
+/* Organic Curved Wave Dividers */
+.wave-divider {
+  width: 100%;
+  overflow: hidden;
+  line-height: 0;
+  margin-top: -1px;
+  margin-bottom: -1px;
+}
+
+.wave-divider svg {
+  display: block;
+  width: 100%;
+  height: 44px;
+}
+
+.wave-hero-to-impact {
+  background-color: #12231E;
+}
+
+.wave-impact-to-cream {
+  background-color: #ECF2EE;
+}
+
+@media (max-width: 600px) {
+  .wave-divider svg {
+    height: 26px;
+  }
+  .hero-halo-ring {
+    display: none;
+  }
+}
+
+/* Impact Ledger — Mist Sage Sanctuary with Animated SVG Rings */
+.impact-ledger {
+  background: linear-gradient(180deg, #ECF2EE 0%, #E7EFEA 100%);
+  color: #182923;
+  border-top: 0;
+  border-bottom: 0;
+  padding: 28px 0 38px;
+}
+
+.impact-ledger-header {
+  border-bottom-color: rgba(28, 74, 62, 0.14);
+}
+
+.impact-ledger-eyebrow {
+  color: #9F7A35;
+}
+
+.impact-ledger-note {
+  color: #4A5D56;
+}
+
+.impact-ledger-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 14px;
+  background-color: transparent;
+  border: 0;
+}
+
+.impact-stat-card {
+  position: relative;
+  background: rgba(250, 249, 245, 0.88);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(28, 74, 62, 0.12);
+  border-radius: 12px;
+  padding: 20px 16px;
+  box-shadow: 0 8px 24px rgba(18, 35, 30, 0.05);
+  overflow: hidden;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.3s ease;
+}
+
+.impact-stat-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(125deg, rgba(201, 164, 92, 0) 35%, rgba(201, 164, 92, 0.14) 50%, rgba(201, 164, 92, 0) 65%);
+  transform: translateX(-110%);
+  transition: transform 0.65s ease;
+  pointer-events: none;
+}
+
+.impact-stat-card:hover {
+  background-color: #FFFFFF;
+  border-color: rgba(201, 164, 92, 0.6);
+  transform: translateY(-4px);
+  box-shadow: 0 16px 34px rgba(18, 35, 30, 0.1);
+}
+
+.impact-stat-card:hover::after {
+  transform: translateX(110%);
+}
+
+.impact-ring-wrap {
+  position: relative;
+  width: 44px;
+  height: 44px;
+  margin-bottom: 12px;
+}
+
+.impact-ring-svg {
+  width: 44px;
+  height: 44px;
+  transform: rotate(-90deg);
+}
+
+.impact-ring-track {
+  fill: none;
+  stroke: rgba(28, 74, 62, 0.12);
+  stroke-width: 4;
+}
+
+.impact-ring-progress {
+  fill: none;
+  stroke: #1C4A3E;
+  stroke-width: 4;
+  stroke-linecap: round;
+  stroke-dasharray: 169.6;
+  stroke-dashoffset: 169.6;
+  transition: stroke-dashoffset 1.35s cubic-bezier(0.22, 1, 0.36, 1) 0.18s;
+}
+
+.impact-stat-card.is-revealed .impact-ring-progress {
+  stroke-dashoffset: calc(169.6 * (1 - var(--ring-progress, 0.85)));
+}
+
+.impact-ring-dot {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background-color: #1C4A3E;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 0 0 4px rgba(28, 74, 62, 0.14);
+}
+
+.impact-ring-dot.is-gold {
+  background-color: #C9A45C;
+  box-shadow: 0 0 0 4px rgba(201, 164, 92, 0.22);
+}
+
+.impact-ring-dot.is-terracotta {
+  background-color: #C97B6B;
+  box-shadow: 0 0 0 4px rgba(201, 123, 107, 0.22);
+}
+
+.impact-num {
+  color: #182923;
+}
+
+.impact-stat-alt {
+  color: #9F7A35;
+}
+
+.impact-stat-label {
+  color: #1C4A3E;
+}
+
+.impact-stat-sub {
+  color: #5F726A;
+}
+
+.impact-secondary-strip {
+  border-top-color: rgba(28, 74, 62, 0.12);
+}
+
+.impact-pill {
+  background: rgba(250, 249, 245, 0.72);
+  border: 1px solid rgba(28, 74, 62, 0.12);
+  border-radius: 999px;
+  padding: 5px 12px;
+  color: #4A5D56;
+}
+
+.impact-pill::before {
+  background-color: #C97B6B;
+}
+
+.impact-pill strong {
+  color: #182923;
+}
+
+@media (max-width: 1120px) {
+  .impact-ledger-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .impact-ledger-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+}
+
+/* Marquee Warm Sage Glow */
+.initiatives-marquee {
+  background-color: #FAF9F5;
+  border-top: 0;
+  border-bottom-color: rgba(28, 74, 62, 0.12);
+}
+
+/* Timeline Retained & Enhanced with Champagne Pulse Dot */
+.timeline-section {
+  background-color: #FAF9F5;
+}
+
+.tl-timemarker.is-active .tl-timemarker-dot {
+  animation: tlDotPulse 2.4s ease-in-out infinite;
+}
+
+@keyframes tlDotPulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(201, 164, 92, 0.65); }
+  50% { box-shadow: 0 0 0 7px rgba(201, 164, 92, 0); }
+}
+
+/* Glossy Champagne Sheen Sweep & 3D Tilt Ready on Collection Cards */
+.portal-card {
+  position: relative;
+  overflow: hidden;
+  transform-style: preserve-3d;
+  border-radius: 8px;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.portal-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(120deg, rgba(255, 255, 255, 0) 30%, rgba(250, 244, 228, 0.28) 50%, rgba(255, 255, 255, 0) 70%);
+  transform: translateX(-120%);
+  transition: transform 0.7s ease;
+  pointer-events: none;
+  z-index: 3;
+}
+
+.portal-card:hover::after {
+  transform: translateX(120%);
+}
+
+/* Shimmering Champagne Top Border on MedscapeIndia Banner */
+.archived-site-banner {
+  position: relative;
+  background: linear-gradient(120deg, #1C4A3E 0%, #12231E 60%, #1B4237 100%);
+  border-top: 2px solid transparent;
+  border-image: linear-gradient(90deg, #1C4A3E, #C9A45C, #C97B6B, #C9A45C, #1C4A3E) 1;
+}
+
+/* Forest Charcoal Sanctuary Footer with Crisp Ivory & Champagne Links */
+.footer-site {
+  background-color: #12231E;
+  color: rgba(250, 249, 245, 0.78);
+  border-top: 1px solid rgba(201, 164, 92, 0.28);
+}
+
+.footer-site .menu--footer a {
+  color: #FAF9F5;
+}
+
+.footer-site .menu--footer a:hover {
+  color: #C9A45C;
+}
+
+.footer-site .copyright-block {
+  color: rgba(250, 249, 245, 0.65);
+}
+
+.footer-site .connect-heading {
+  color: #C9A45C;
+}
+
+.footer-site .social-icons a {
+  color: #FAF9F5;
+  border-color: rgba(201, 164, 92, 0.35);
+}
+
+.footer-site .social-icons a:hover {
+  color: #12231E;
+  background-color: #C9A45C;
+  border-color: #C9A45C;
+}
+
+.footer-seal-link svg text {
+  fill: rgba(250, 249, 245, 0.72);
+}
+
+.footer-seal-link svg circle,
+.footer-seal-link svg path {
+  stroke: #C9A45C;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-aurora-orb,
+  .hero-bokeh-dot,
+  .hero-halo-ring,
+  .hero-ecg-path,
+  .tl-timemarker.is-active .tl-timemarker-dot {
+    animation: none !important;
+  }
+  .impact-ring-progress {
+    transition: none !important;
+    stroke-dashoffset: calc(169.6 * (1 - var(--ring-progress, 0.85)));
   }
 }
